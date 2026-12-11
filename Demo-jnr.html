@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Roast Co. | Premium Digital Experience Concept</title>
+    <meta name="description" content="Concept demonstration of a cinematic premium website by JNR Studio. Not affiliated with any real brand.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- GSAP for cinematic animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Reset & Typography */
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Prevent horizontal scroll only */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+        
+        /* Hero Overlay Gradient */
+        .hero-overlay {
+            background: linear-gradient(
+                to bottom,
+                rgba(10, 10, 10, 0.4) 0%,
+                rgba(10, 10, 10, 0.6) 50%,
+                rgba(10, 10, 10, 0.95) 100%
+            );
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        
+        /* Image Mask with Hover Effect */
+        .image-mask {
+            overflow: hidden;
+            position: relative;
+        }
+        .image-mask img {
+            transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .image-mask:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Reveal animation helper */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        /* Smooth anchor scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Navigation link hover effect */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: currentColor;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* Card hover effect */
+        .feature-card {
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION -->
+    <!-- ============================================ -->
+    <nav class="fixed top-0 left-0 w-full z-50 px-6 md:px-12 py-6 flex justify-between items-center mix-blend-difference text-white">
+        <a href="#top" class="text-xl md:text-2xl font-semibold tracking-widest serif">AETHER ROAST CO.</a>
+        <div class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.2em]">
+            <a href="#story" class="nav-link hover:text-gray-300 transition-colors">Our Story</a>
+            <a href="#products" class="nav-link hover:text-gray-300 transition-colors">Single Origin</a>
+            <a href="#subscription" class="nav-link hover:text-gray-300 transition-colors">Subscription</a>
+        </div>
+        <a href="#subscription" class="border border-white px-5 py-2 text-xs uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300">
+            Shop Now
+        </a>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION -->
+    <!-- ============================================ -->
+    <header id="top" class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=2071&auto=format&fit=crop" 
+                 alt="Premium coffee brewing process" 
+                 class="w-full h-full object-cover opacity-80" 
+                 id="hero-image">
+        </div>
+        <div class="hero-overlay absolute inset-0 z-10"></div>
+        
+        <div class="relative z-20 text-center px-6 max-w-5xl mx-auto">
+            <p class="text-xs md:text-sm uppercase tracking-[0.3em] mb-6 text-gray-300 reveal-item">
+                Est. 2024 • Specialty Coffee Roasters
+            </p>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-normal leading-tight mb-8 reveal-item">
+                The Art of the<br>
+                <span class="italic text-gray-300">Perfect Brew</span>
+            </h1>
+            <p class="text-base md:text-lg lg:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light reveal-item">
+                Ethically sourced, small-batch roasted, and delivered to your door. Experience coffee as it was meant to be.
+            </p>
+            <div class="reveal-item">
+                <a href="#story" class="inline-block border-b border-white pb-1 text-xs uppercase tracking-[0.2em] hover:text-gray-300 hover:border-gray-300 transition-all">
+                    Discover Our Process
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 text-white text-xs uppercase tracking-widest animate-bounce">
+            Scroll
+        </div>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- BRAND STORY SECTION -->
+    <!-- ============================================ -->
+    <section id="story" class="py-24 md:py-32 px-6 md:px-12 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                
+                <!-- Image Column -->
+                <div class="image-mask aspect-[4/5] gsap-reveal">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1000&auto=format&fit=crop" 
+                         alt="Coffee beans close-up" 
+                         class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Text Column -->
+                <div class="gsap-reveal">
+                    <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-6">Our Philosophy</p>
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl mb-8 leading-tight">
+                        From Seed <br>
+                        <span class="italic text-gray-400">to Cup</span>
+                    </h2>
+                    <p class="text-gray-400 mb-6 font-light leading-relaxed text-base md:text-lg">
+                        We believe great coffee begins with respect — for the farmers who cultivate it, the land that nurtures it, and the craft that transforms it. Every bean we source tells a story of dedication, terroir, and tradition.
+                    </p>
+                    <p class="text-gray-400 mb-10 font-light leading-relaxed text-base md:text-lg">
+                        Our roastery in the heart of the city is where science meets intuition. We roast in small batches, listening to the crack of each bean, ensuring every profile reaches its fullest expression.
+                    </p>
+                    <a href="#products" class="inline-block text-xs uppercase tracking-[0.2em] border-b border-gray-600 pb-1 hover:border-white hover:text-white transition-colors">
+                        Explore Our Coffees
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- PRODUCT SHOWCASE SECTION -->
+    <!-- ============================================ -->
+    <section id="products" class="py-24 md:py-32 px-6 md:px-12 bg-[#0f0f0f]">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="text-center mb-20 gsap-reveal">
+                <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-6">What We Offer</p>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl">
+                    Crafted for <span class="italic text-gray-400">Connoisseurs</span>
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Product Card 1: Single Origin -->
+                <div class="feature-card bg-[#0a0a0a] gsap-reveal">
+                    <div class="image-mask aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1559525839-d9acfd0268cb?q=80&w=1000&auto=format&fit=crop" 
+                             alt="Single origin coffee beans" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 md:p-12">
+                        <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-4">Collection</p>
+                        <h3 class="text-3xl md:text-4xl mb-4">Single Origin</h3>
+                        <p class="text-gray-400 mb-8 font-light leading-relaxed">
+                            We travel to the highest altitudes to source beans with distinct, vibrant flavor profiles. Each batch is roasted to highlight its unique terroir.
+                        </p>
+                        <a href="#" class="text-xs uppercase tracking-[0.2em] border-b border-gray-600 pb-1 hover:border-white hover:text-white transition-colors">
+                            Explore Coffees
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2: Subscription -->
+                <div class="feature-card bg-[#0a0a0a] gsap-reveal">
+                    <div class="image-mask aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1000&auto=format&fit=crop" 
+                             alt="Coffee subscription delivery" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 md:p-12 flex flex-col justify-center">
+                        <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-4">Membership</p>
+                        <h3 class="text-3xl md:text-4xl mb-4">Curated Subscription</h3>
+                        <p class="text-gray-400 mb-8 font-light leading-relaxed">
+                            Never run out of your favorite roast. Customize your delivery frequency, grind size, and explore new flavors every month.
+                        </p>
+                        <a href="#subscription" class="text-xs uppercase tracking-[0.2em] border-b border-gray-600 pb-1 hover:border-white hover:text-white transition-colors">
+                            Build Your Plan
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SUBSCRIPTION CTA SECTION -->
+    <!-- ============================================ -->
+    <section id="subscription" class="relative py-32 md:py-40 px-6 md:px-12 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=2071&auto=format&fit=crop" 
+                 alt="Atmospheric coffee shop" 
+                 class="w-full h-full object-cover opacity-40">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0a0a0a] via-transparent to-[#0a0a0a] z-10"></div>
+        
+        <div class="relative z-20 max-w-4xl mx-auto text-center">
+            <p class="text-xs uppercase tracking-[0.3em] text-gray-400 mb-6 gsap-reveal">Join the Ritual</p>
+            <h2 class="text-4xl md:text-6xl lg:text-7xl mb-8 leading-tight gsap-reveal">
+                Coffee, <span class="italic text-gray-300">Delivered</span><br>
+                With Intention
+            </h2>
+            <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto mb-12 font-light gsap-reveal">
+                Start your subscription today and receive freshly roasted beans, curated by our head roaster, straight to your door.
+            </p>
+            <div class="gsap-reveal">
+                <a href="#" class="inline-block bg-white text-black px-10 py-4 text-xs uppercase tracking-[0.2em] hover:bg-gray-200 transition-colors">
+                    Start Subscription
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================ -->
+    <footer class="border-t border-gray-800 py-16 px-6 md:px-12 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                
+                <div>
+                    <p class="serif text-2xl mb-4">Aether Roast Co.</p>
+                    <p class="text-sm text-gray-500 font-light">
+                        Specialty coffee roasters dedicated to the craft of exceptional brewing.
+                    </p>
+                </div>
+                
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4">Explore</p>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#story" class="hover:text-white transition-colors">Our Story</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Single Origin</a></li>
+                        <li><a href="#subscription" class="hover:text-white transition-colors">Subscription</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4">Connect</p>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Wholesale</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-xs text-gray-600 uppercase tracking-widest">
+                    Concept Demonstration by JNR Studio<br>
+                    <span class="text-gray-700">Not affiliated with any real brand. For portfolio use only.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- GSAP ANIMATIONS -->
+    <!-- ============================================ -->
+    <script>
+        // Register ScrollTrigger plugin
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Image subtle zoom on load
+        gsap.fromTo("#hero-image", 
+            { scale: 1.1 },
+            { 
+                scale: 1, 
+                duration: 2.5, 
+                ease: "power2.out" 
+            }
+        );
+
+        // Hero Text Reveal
+        gsap.to(".reveal-item", {
+            y: 0,
+            opacity: 1,
+            duration: 1.2,
+            stagger: 0.2,
+            ease: "power3.out",
+            delay: 0.5
+        });
+
+        // Scroll-triggered reveals for sections
+        gsap.utils.toArray('.gsap-reveal').forEach(element => {
+            gsap.from(element, {
+                scrollTrigger: {
+                    trigger: element,
+                    start: "top 85%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                ease: "power3.out"
+            });
+        });
+
+        // Image mask reveal on scroll
+        gsap.utils.toArray('.image-mask img').forEach(img => {
+            gsap.from(img, {
+                scrollTrigger: {
+                    trigger: img,
+                    start: "top 90%",
+                },
+                scale: 1.15,
+                duration: 1.5,
+                ease: "power2.out"
+            });
+        });
+
+        // Parallax effect on hero image (subtle)
+        gsap.to("#hero-image", {
+            scrollTrigger: {
+                trigger: "header",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            },
+            y: 150,
+            ease: "none"
+        });
+    </script>
+
+</body>
+</html>
