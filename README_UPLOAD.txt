@@ -1,0 +1,1 @@
+JNR Studio website package. Upload the CONTENTS of this folder to the root of the GitHub Pages repository (not the folder itself). Includes approved JNR monogram logo, favicon files, portfolio images embedded in index.html, and the 05_Video folder.
