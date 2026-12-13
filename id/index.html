@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#050d1a">
 <meta name="description" content="JNR Studio — premium product imagery and cinematic visuals. Remote-first production for brands in Indonesia and worldwide. Made to sell.">
-<title>JNR Studio — Product Visuals</title>
+<title>JNR Studio — Product visuals. Made to sell.</title>
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="%23061426"/><circle cx="32" cy="32" r="21" fill="none" stroke="%235de4ff" stroke-width="4"/><path d="M32 11 L43 32 L32 32Z" fill="%235de4ff"/><path d="M50 22 L39 43 L33 33Z" fill="%232f7bff"/><path d="M50 42 L26 42 L32 32Z" fill="%23f5c26b"/><path d="M32 53 L21 32 L32 32Z" fill="%235de4ff"/><path d="M14 42 L25 21 L31 31Z" fill="%232f7bff"/><path d="M14 22 L38 22 L32 32Z" fill="%23f5c26b"/></svg>'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,7 @@ main,footer,header{position:relative;z-index:2}
 .navlinks a.act{color:var(--cyan)}
 .navlinks a.act::after{content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--blue))}
 .nav-right{display:flex;align-items:center;gap:12px}
-.lang{display:none;border:1px solid var(--line);border-radius:100px;padding:3px;background:rgba(8,20,36,.7)}
+.lang{display:flex;border:1px solid var(--line);border-radius:100px;padding:3px;background:rgba(8,20,36,.7)}
 .lang button{border:0;background:transparent;color:var(--dim);font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:5px 11px;border-radius:100px;cursor:pointer;transition:.3s}
 .lang button.act{background:linear-gradient(110deg,#3fd4f5,#2f7bff);color:#041323}
 .nav .btn{padding:11px 18px}
@@ -131,7 +131,7 @@ main,footer,header{position:relative;z-index:2}
 .frame-bar .rec{display:flex;align-items:center;gap:6px;color:var(--cyan)}
 .frame-bar .rec i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan);animation:pulse 1.6s infinite}
 .frame-art{border-radius:10px;overflow:hidden;position:relative}
-.frame-art svg,.frame-art img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.frame-art img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .frame-meta{display:flex;justify-content:space-between;padding:12px 6px 3px;font-size:9.5px;letter-spacing:.2em;color:var(--dim);font-weight:600}
 .frame-meta b{color:var(--gold);font-weight:700}
 .float-chip{position:absolute;display:flex;align-items:center;gap:9px;background:rgba(6,17,31,.88);border:1px solid var(--line);backdrop-filter:blur(12px);padding:11px 15px;border-radius:10px;font-size:11px;font-weight:600;color:#d9edfb;box-shadow:0 16px 44px rgba(0,0,0,.4);white-space:nowrap}
@@ -166,8 +166,8 @@ main,footer,header{position:relative;z-index:2}
 .card{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--panel);border-radius:12px;cursor:zoom-in;transition:transform .5s var(--ease),border-color .4s,box-shadow .4s;margin:0}
 .card:hover{transform:translateY(-5px);border-color:rgba(93,228,255,.5);box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 34px rgba(53,190,255,.1)}
 .card .art{overflow:hidden}
-.card .art svg,.card .art img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .7s var(--ease),filter .7s}
-.card:hover .art svg,.card:hover .art img{transform:scale(1.05);filter:brightness(1.07)}
+.card .art img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .7s var(--ease),filter .7s}
+.card:hover .art img{transform:scale(1.05);filter:brightness(1.07)}
 .card .tag{position:absolute;top:12px;left:12px;font-size:8.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#0a1a2c;background:linear-gradient(100deg,var(--gold),var(--amber));padding:5px 9px;border-radius:4px}
 .card .zoom{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(5,14,26,.75);border:1px solid var(--line);display:grid;place-items:center;opacity:0;transform:translateY(-6px);transition:.4s var(--ease)}
 .card:hover .zoom{opacity:1;transform:none}
@@ -186,7 +186,7 @@ main,footer,header{position:relative;z-index:2}
 .lb-box{width:min(1060px,100%);max-height:92vh;display:grid;grid-template-columns:1.15fr .85fr;border:1px solid rgba(120,210,255,.25);border-radius:16px;background:linear-gradient(160deg,#0b2036,#060f1d);overflow:hidden;box-shadow:0 60px 160px rgba(0,0,0,.6);animation:lbIn .45s var(--ease)}
 @keyframes lbIn{from{opacity:0;transform:translateY(24px) scale(.98)}}
 .lb-media{position:relative;background:#04090f;display:flex;align-items:center;justify-content:center;min-height:0}
-.lb-media svg,.lb-media img{width:100%;height:100%;max-height:92vh;object-fit:contain}
+.lb-media img{width:100%;height:100%;max-height:92vh;object-fit:contain}
 .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(5,14,26,.8);color:var(--cyan);font-size:18px;cursor:pointer;transition:.3s;display:grid;place-items:center}
 .lb-nav:hover{border-color:var(--cyan);box-shadow:0 0 20px rgba(53,190,255,.25)}
 .lb-prev{left:14px}.lb-next{right:14px}
@@ -211,7 +211,7 @@ main,footer,header{position:relative;z-index:2}
 .tf-note{margin-top:22px;font-size:11px;color:var(--dim);line-height:1.7;border-left:2px solid rgba(245,194,107,.4);padding-left:12px}
 .cmp{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(245,194,107,.3);box-shadow:0 34px 90px rgba(0,0,0,.5);aspect-ratio:4/5;touch-action:none;cursor:ew-resize;user-select:none;--pos:52%}
 .cmp .layer{position:absolute;inset:0}
-.cmp .layer svg,.cmp .layer img{width:100%;height:100%;object-fit:cover;display:block}.cmp .before-photo{filter:grayscale(.72) brightness(.78) contrast(.82) saturate(.65)}
+.cmp .layer img{width:100%;height:100%;object-fit:cover}
 .cmp .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
 .cmp .divider{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:linear-gradient(180deg,var(--gold),var(--cyan));transform:translateX(-1px);box-shadow:0 0 18px rgba(245,194,107,.5)}
 .cmp .grip{position:absolute;top:50%;left:var(--pos);transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:linear-gradient(120deg,var(--gold),var(--amber));display:grid;place-items:center;color:#241302;font-weight:800;font-size:14px;box-shadow:0 8px 26px rgba(0,0,0,.5),0 0 0 5px rgba(245,194,107,.18);cursor:ew-resize;border:0}
@@ -225,7 +225,7 @@ main,footer,header{position:relative;z-index:2}
 .vcard{border:1px solid var(--line);background:linear-gradient(165deg,#0b1e33,#071223);border-radius:12px;padding:12px;transition:transform .5s var(--ease),border-color .4s}
 .vcard:hover{transform:translateY(-5px);border-color:rgba(139,123,255,.5)}
 .vcard .vwrap{border-radius:8px;overflow:hidden;position:relative;background:#04090f}
-.vcard .vwrap svg,.vcard .vwrap img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.vcard .vwrap video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#030914}
 .vcard .loop{position:absolute;top:10px;left:10px;display:flex;align-items:center;gap:6px;font-size:8.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#cfc7ff;background:rgba(20,14,44,.8);border:1px solid rgba(139,123,255,.4);padding:5px 9px;border-radius:4px}
 .vcard .loop i{width:6px;height:6px;border-radius:50%;background:var(--violet);box-shadow:0 0 8px var(--violet);animation:pulse 1.8s infinite}
 .vfoot{display:flex;justify-content:space-between;align-items:center;padding:13px 5px 3px;gap:10px}
@@ -266,8 +266,9 @@ main,footer,header{position:relative;z-index:2}
 .step p{color:var(--muted);font-size:13px;line-height:1.8;max-width:480px}
 /* ============ PRICING ============ */
 #pricing{--acc:var(--gold);background:linear-gradient(180deg,rgba(30,22,8,.16),rgba(5,13,26,0) 30%,rgba(5,13,26,0) 70%,rgba(30,22,8,.12));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.market-fixed{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:100px;padding:10px 15px;color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.16em;background:rgba(245,194,107,.06)}.market-fixed i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
 .market-row{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:30px}
-.market{display:none;border:1px solid rgba(245,194,107,.35);border-radius:100px;padding:4px;background:rgba(20,16,8,.5)}
+.market{display:flex;border:1px solid rgba(245,194,107,.35);border-radius:100px;padding:4px;background:rgba(20,16,8,.5)}
 .market button{border:0;background:transparent;color:var(--dim);font-family:var(--disp);font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:9px 18px;border-radius:100px;cursor:pointer;transition:.3s;display:flex;gap:8px;align-items:center}
 .market button i{width:7px;height:7px;border-radius:50%;background:#3a4a5c;transition:.3s}
 .market button.act{background:linear-gradient(110deg,var(--gold),var(--amber));color:#241302}
@@ -399,7 +400,7 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
   .vgrid{grid-template-columns:1fr;max-width:480px;margin:auto}
   .sec-head{display:block}.sec-head .lead{margin-top:16px}
   .lb-box{grid-template-columns:1fr;max-height:94vh;overflow-y:auto}
-  .lb-media svg{max-height:56vh}
+  .lb-media img{max-height:56vh}
   .lb-info{overflow:visible}
   .ft-grid{grid-template-columns:1fr 1fr}
 }
@@ -423,7 +424,6 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
   .rv,[data-stag]{opacity:1;transform:none}
   .mq-track{animation:none;flex-wrap:wrap;width:auto}
 }
-.hero-photo{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;border-radius:8px}.vwrap img{border-radius:8px}\n.market-fixed{display:inline-flex;align-items:center;border:1px solid rgba(93,228,255,.28);background:rgba(93,228,255,.07);color:var(--cyan);padding:8px 14px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.market-row{justify-content:space-between;gap:16px}
 </style>
 </head>
 <body>
@@ -435,7 +435,7 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="JNR Studio — home">
-      <img src="../assets/brand/jnr-logo.webp" alt="JNR Studio logo" width="42" height="42">
+      <img src="../assets/brand/jnr-logo.webp" alt="JNR Studio" width="42" height="42">
       <span><b>JNR</b><small>STUDIO</small></span>
     </a>
     <nav class="navlinks" aria-label="Primary">
@@ -446,10 +446,6 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
       <a href="#faq" data-spy="faq" data-i18n="nav_faq">FAQ</a>
     </nav>
     <div class="nav-right">
-      <div class="lang" role="group" aria-label="Language">
-        <button id="langEn" class="act" type="button">EN</button>
-        <button id="langId" type="button">ID</button>
-      </div>
       <a class="btn primary cta" href="#contact"><span data-i18n="nav_cta">Start a project</span> <span class="ar">↗</span></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     </div>
@@ -565,18 +561,6 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
       <p class="lead" data-i18n="mo_lead">Looping concept studies for short-form product films. Final films are delivered as edited, sound-designed video in your agreed aspect ratio.</p>
     </div>
     <div class="vgrid" id="vgrid"></div>
-    <div class="real-film" style="margin-top:28px;border:1px solid rgba(120,210,255,.22);border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#0b2036,#060f1d);box-shadow:0 24px 70px rgba(0,0,0,.35)">
-      <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);align-items:center">
-        <video controls playsinline preload="metadata" poster="../assets/samples/serum-hero.webp" style="display:block;width:100%;height:100%;min-height:260px;max-height:520px;object-fit:cover;background:#020812" aria-label="JNR Studio serum product film">
-          <source src="../05_Video/Serum_Product_Video_10s.mp4" type="video/mp4">
-        </video>
-        <div style="padding:clamp(22px,4vw,42px)">
-          <span style="display:inline-flex;align-items:center;gap:8px;color:#5de4ff;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase">JNR STUDIO · PRODUCT FILM</span>
-          <h3 style="font-size:clamp(22px,3vw,32px);line-height:1.15;margin:14px 0 12px">Serum in motion</h3>
-          <p style="color:#9db4c9;font-size:13px;line-height:1.85">A real video sample from JNR’s product-visual workflow. Press play to watch the product film.</p>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -627,12 +611,11 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
       <p class="lead" data-i18n="pc_lead">Introductory launch pricing for Indonesia and international clients. Final quotes are confirmed after reviewing your product, source materials, complexity and intended usage.</p>
     </div>
     <div class="market-row rv">
-      <div class="market-fixed">INDONESIA · IDR</div>
-      
+      <span class="market-fixed"><i></i> INDONESIA · IDR</span>
       <span class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/></svg><span data-i18n="pc_pay">50% deposit to book · balance before clean-file delivery</span></span>
     </div>
-    <div class="pkg-grid" id="pkgGrid"><article class="pkg rv " style="--d:0s"><span class="tag">01 · STILL</span><h3>Product Photography</h3><p class="desc">Foto produk premium untuk e-commerce, website, dan media sosial.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp500.000</span><span class="per">per project</span></div><ul><li>5 gambar produk final</li><li>1 produk / SKU</li><li>Hingga 2 ronde revisi</li><li>5–7 hari kerja</li></ul><a class="btn ghost" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Product%20Photography%20package%20(Rp500.000)." target="_blank" rel="noopener">Request this package ↗</a></article><article class="pkg rv " style="--d:0.08s"><span class="tag">02 · MOTION</span><h3>Cinematic Product Video</h3><p class="desc">Film produk sinematik pendek, lengkap dengan editing dan sound design.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp1.500.000</span><span class="per">per project</span></div><ul><li>1 film produk hingga 15 detik</li><li>3–5 scene visual</li><li>Hingga 2 ronde revisi</li><li>7–10 hari kerja</li></ul><a class="btn ghost" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Cinematic%20Product%20Video%20package%20(Rp1.500.000)." target="_blank" rel="noopener">Request this package ↗</a></article><article class="pkg rv feat" style="--d:0.16s"><span class="tag">03 · COMPLETE</span><span class="ribbon">★ BEST VALUE</span><h3>Photo + Video Bundle</h3><p class="desc">Paket foto dan video produk dalam satu arah visual.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp1.800.000</span><span class="per">per project</span></div><ul><li>5 gambar produk final</li><li>1 film produk hingga 15 detik</li><li>Hingga 2 ronde revisi</li><li>10–14 hari kerja</li></ul><a class="btn gold" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Photo%20%2B%20Video%20Bundle%20package%20(Rp1.800.000)." target="_blank" rel="noopener">Request this package ↗</a></article></div>
-    <p class="price-disc rv" data-i18n="pc_disc">Launch offer prices are introductory rates for standard product briefs. Crossed-out prices are the regular rates applicable after the launch offer. Prices are shown in IDR for Indonesia and USD for international projects. Additional SKUs, complex packaging reconstruction, advanced compositing, extra formats, rush delivery, extensive revisions or expanded usage requirements may require a separate quote. Applicable taxes and third-party costs, if any, are quoted separately.</p>
+    <div class="pkg-grid" id="pkgGrid"></div>
+    <p class="price-disc rv" data-i18n="pc_disc">Launch rates apply to standard briefs. Additional SKUs, complex reconstruction, compositing, extra formats, rush delivery, extensive revisions or expanded usage may require a separate quote. Applicable taxes and third-party costs are quoted separately.</p>
   </div>
 </section>
 
@@ -774,7 +757,7 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const state={lang:"id", market:"idr", filter:"all", lbList:[], lbPos:0, lbOpen:false};
+const state={lang:"id", market:"id", filter:"all", lbList:[], lbPos:0, lbOpen:false};
 const WA="https://wa.me/6285700585687";
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 function hash(s){let h=1779033703;for(let i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19}return h>>>0}
@@ -791,8 +774,8 @@ tf_eyebrow:"The JNR difference",tf_t1:"From snapshot",tf_t2:"to story.",tf_lead:
 mo_eyebrow:"Motion & atmosphere",mo_title:"Made to move",mo_lead:"Looping concept studies for short-form product films. Final films are delivered as edited, sound-designed video in your agreed aspect ratio.",mo_loop:"Loop · concept",mo_pause:"Pause",mo_play:"Play",
 sv_eyebrow:"Services & deliverables",sv_t1:"Focused production.",sv_t2:"Built around your product.",sv_lead:"Remote-first creative production for product brands in Indonesia and worldwide. Every project starts from your references and an agreed direction.",sv1_t:"Product Photography",sv1_d:"Premium product imagery for e-commerce, websites and social content. Includes art direction, AI-assisted scene creation where appropriate, manual finishing, retouching and export-ready files.",sv1_m:"5 final frames · 1 SKU · 5–7 business days",sv2_t:"Cinematic Product Video",sv2_d:"Short product films built around details, texture, lighting and atmosphere. Includes motion design, editing, sound design and one agreed output format.",sv2_m:"Up to 15 s · 3–5 scenes · 7–10 business days",sv3_t:"Visual Campaign",sv3_d:"A coordinated set of still and motion assets developed under one creative direction, helping your product keep a consistent visual identity across channels.",sv3_m:"Stills + film · shared direction · 10–14 days",sv_link:"See pricing",
 pr_eyebrow:"How we work",pr_t1:"A calm,",pr_t2:"controlled pipeline.",pr_lead:"You approve the direction before production and the preview before delivery. No surprises, no scope drift.",pr_chip:"Written scope & timeline before any payment",pr1_w:"YOU",pr1_t:"Share your product",pr1_d:"Send 2–3 clear photos from multiple angles, label close-ups, brand assets and any references you love.",pr2_w:"JNR + YOU",pr2_t:"Direction proposal",pr2_d:"Before you commit, we suggest 1–2 written visual directions. You pick one — or walk away, no pressure.",pr3_t:"Production",pr3_d:"Scenes are built AI-assisted where appropriate, then relit, retouched and finished manually. Labels reconstructed, materials corrected.",pr4_w:"YOU + JNR",pr4_t:"Review rounds",pr4_d:"Two consolidated revision rounds inside the approved direction. You approve the final preview before the balance is due.",pr5_t:"Delivery",pr5_d:"After the balance, you receive clean high-resolution files with web and social-ready exports for your agreed usage.",
-pc_eyebrow:"Launch offer · limited introductory pricing",pc_title:"Choose your starting point",pc_lead:"Harga khusus klien Indonesia. Penawaran akhir dikonfirmasi setelah kami meninjau produk, foto sumber, tingkat kompleksitas, dan kebutuhan penggunaan.",mkt_id:"Indonesia · IDR",mkt_intl:"International · USD",pc_pay:"50% deposit to book · balance before clean-file delivery",pc_promo:"Launch offer",pc_best:"Best value",pc_cta:"Request this package",pc_per:"per project",
-pc_disc:"Harga berlaku untuk brief produk standar. SKU tambahan, rekonstruksi kemasan kompleks, compositing lanjutan, format ekstra, pengerjaan kilat, revisi di luar paket, atau perluasan hak guna dapat memerlukan penawaran terpisah. Pajak dan biaya pihak ketiga, bila ada, akan diinformasikan sebelum proyek dimulai.",
+pc_eyebrow:"Launch offer · limited introductory pricing",pc_title:"Choose your starting point",pc_lead:"Introductory launch pricing for Indonesia and international clients. Final quotes are confirmed after reviewing your product, source materials, complexity and intended usage.",mkt_id:"Indonesia · IDR",mkt_intl:"International · USD",pc_pay:"50% deposit to book · balance before clean-file delivery",pc_promo:"Launch offer",pc_best:"Best value",pc_cta:"Request this package",pc_per:"per project",
+pc_disc:"Launch offer prices are introductory rates for standard product briefs. Crossed-out prices are the regular rates applicable after the launch offer. Prices are shown in IDR for Indonesia and USD for international projects. Additional SKUs, complex packaging reconstruction, advanced compositing, extra formats, rush delivery, extensive revisions or expanded usage requirements may require a separate quote. Applicable taxes and third-party costs, if any, are quoted separately.",
 st_eyebrow:"Studio standards",st_title:"Clear terms. Professional handling",st1_t:"Remote production requirements",st1_d:"Send clear, high-resolution photos from multiple angles, readable packaging/label references, brand assets and visual references. No physical shipping or on-location attendance is required for these packages.",st2_t:"Payment & project start",st2_d:"A 50% deposit reserves your production slot. The remaining 50% is due after you approve the final preview, before clean high-resolution files are delivered. Written scope and timeline are confirmed before any payment.",st3_t:"Revisions & scope",st3_d:"Two consolidated revision rounds are included within the approved direction and brief. A new concept, changed product, new deliverable or change of direction is additional scope, quoted separately.",st4_t:"Usage & concept disclosure",st4_d:"Commissioned assets include digital commercial usage for your own brand channels, per the agreed quote. Portfolio pieces are illustrative concept studies — not commissioned client work. AI-assisted elements are reviewed and manually finished.",
 fq_eyebrow:"Before you ask",fq_title:"Questions, answered",
 ct_eyebrow:"Have a product in mind?",ct_t1:"Let’s create its",ct_t2:"next visual story.",ct_lead:"Share 2–3 product photos and your brand references. We can suggest 1–2 written visual direction ideas before you decide whether to commission a project. This introductory direction is not free visual production.",ct_direct:"Prefer direct?",ct_loc:"Remote studio · Based in Indonesia (WIB) · Serving worldwide",
@@ -800,7 +783,7 @@ bf_title:"Build your brief",bf_hint:"Fill this in — we compose the message, yo
 lb_deliver:"Typical deliverables",lb_cta:"Commission a similar visual",
 ft_tag:"Product visuals. Made to sell. Premium imagery and cinematic motion for brands in Indonesia and worldwide — produced entirely remote.",ft_explore:"Explore",ft_contact:"Contact",ft_rights:"All rights reserved.",ft_disc:"All portfolio pieces are illustrative concept studies, not commissioned client work. AI-assisted elements are reviewed and manually finished.",
 toast_copy:"Message copied — paste it anywhere ✓",toast_err:"Complete the highlighted fields",toast_lang:"Language: English",
-mq:["Product Visuals","Beauty & Skincare","Jewelry & Accessories","Cosmetics","Food & Hospitality","E-commerce","Campaign Motion"],
+mq:["Product Visuals","Beauty & Skincare","Jewelry & Accessories","Fashion & Hijab","Food & Hospitality","E-commerce","Campaign Motion"],
 wa_pkg:(p,pr)=>`Hello JNR Studio! I'm interested in the ${p} package (${pr}). Could you share the next available slot and what photos you need from me?`,
 wa_sim:t=>`Hello JNR Studio! I'd like a visual similar to "${t}" for my own product. I can send product photos — what do you need from me?`,
 wa_brief:d=>`Hello JNR Studio! I'd like to start a project.\n\n• Name: ${d.name}\n• Brand: ${d.brand||"—"}\n• Category: ${d.cat}\n• Package: ${d.pkg}\n• Notes: ${d.notes||"—"}\n\nI can attach 2–3 product photos in this chat.`},
@@ -813,8 +796,8 @@ tf_eyebrow:"Perbedaan JNR",tf_t1:"Dari foto biasa",tf_t2:"jadi cerita.",tf_lead:
 mo_eyebrow:"Motion & suasana",mo_title:"Dibuat untuk bergerak",mo_lead:"Studi konsep berulang untuk film produk short-form. Film final dikirim sebagai video hasil editing dan sound design sesuai rasio aspek yang disepakati.",mo_loop:"Loop · konsep",mo_pause:"Jeda",mo_play:"Putar",
 sv_eyebrow:"Layanan & deliverables",sv_t1:"Produksi terfokus.",sv_t2:"Dibangun di sekitar produkmu.",sv_lead:"Produksi kreatif remote-first untuk brand produk di Indonesia dan seluruh dunia. Setiap proyek dimulai dari referensimu dan arah visual yang disepakati.",sv1_t:"Product Photography",sv1_d:"Citra produk premium untuk e-commerce, website, dan konten media sosial. Termasuk art direction, pembuatan scene berbasis AI bila sesuai, finishing manual, retouching, dan file siap ekspor.",sv1_m:"5 frame final · 1 SKU · 5–7 hari kerja",sv2_t:"Cinematic Product Video",sv2_d:"Film produk pendek yang dibangun dari detail, tekstur, pencahayaan, dan suasana. Termasuk motion design, editing, sound design, dan satu format output yang disepakati.",sv2_m:"Hingga 15 dtk · 3–5 scene · 7–10 hari kerja",sv3_t:"Visual Campaign",sv3_d:"Set aset foto dan motion yang terkoordinasi dalam satu arah kreatif, menjaga identitas visual produkmu konsisten di semua kanal.",sv3_m:"Foto + film · arah bersama · 10–14 hari",sv_link:"Lihat harga",
 pr_eyebrow:"Cara kerja",pr_t1:"Alur kerja yang",pr_t2:"tenang & terkontrol.",pr_lead:"Kamu menyetujui arah sebelum produksi dan preview sebelum pengiriman. Tanpa kejutan, tanpa pelebaran scope.",pr_chip:"Scope & timeline tertulis sebelum pembayaran",pr1_w:"KAMU",pr1_t:"Kirim produkmu",pr1_d:"Kirim 2–3 foto jelas dari berbagai sudut, close-up label, aset brand, dan referensi yang kamu suka.",pr2_w:"JNR + KAMU",pr2_t:"Proposal arah visual",pr2_d:"Sebelum berkomitmen, kami mengusulkan 1–2 arah visual tertulis. Kamu pilih salah satu — atau mundur, tanpa tekanan.",pr3_t:"Produksi",pr3_d:"Scene dibangun berbasis AI bila sesuai, lalu di-relight, retouch, dan diselesaikan manual. Label direkonstruksi, material dikoreksi.",pr4_w:"KAMU + JNR",pr4_t:"Ronde review",pr4_d:"Dua ronde revisi terkoordinasi dalam arah yang disetujui. Kamu menyetujui preview final sebelum pelunasan.",pr5_t:"Pengiriman",pr5_d:"Setelah pelunasan, kamu menerima file bersih resolusi tinggi dengan ekspor siap web dan media sosial sesuai penggunaan yang disepakati.",
-pc_eyebrow:"Penawaran launch · harga perkenalan terbatas",pc_title:"Pilih titik mulaimu",pc_lead:"Harga khusus klien Indonesia. Penawaran akhir dikonfirmasi setelah kami meninjau produk, foto sumber, tingkat kompleksitas, dan kebutuhan penggunaan.",mkt_id:"Indonesia · IDR",mkt_intl:"Internasional · USD",pc_pay:"DP 50% untuk booking · pelunasan sebelum file bersih dikirim",pc_promo:"Harga launch",pc_best:"Nilai terbaik",pc_cta:"Ajukan paket ini",pc_per:"per proyek",
-pc_disc:"Harga berlaku untuk brief produk standar. SKU tambahan, rekonstruksi kemasan kompleks, compositing lanjutan, format ekstra, pengerjaan kilat, revisi di luar paket, atau perluasan hak guna dapat memerlukan penawaran terpisah. Pajak dan biaya pihak ketiga, bila ada, akan diinformasikan sebelum proyek dimulai.",
+pc_eyebrow:"Penawaran launch · harga perkenalan terbatas",pc_title:"Pilih titik mulaimu",pc_lead:"Harga launch perkenalan untuk klien Indonesia dan internasional. Quote final dikonfirmasi setelah meninjau produk, materi sumber, kompleksitas, dan tujuan penggunaan.",mkt_id:"Indonesia · IDR",mkt_intl:"Internasional · USD",pc_pay:"DP 50% untuk booking · pelunasan sebelum file bersih dikirim",pc_promo:"Harga launch",pc_best:"Nilai terbaik",pc_cta:"Ajukan paket ini",pc_per:"per proyek",
+pc_disc:"Harga launch adalah tarif perkenalan untuk brief produk standar. Harga yang dicoret adalah tarif normal yang berlaku setelah masa launch. Harga ditampilkan dalam IDR untuk Indonesia dan USD untuk proyek internasional. SKU tambahan, rekonstruksi kemasan kompleks, compositing lanjutan, format ekstra, pengerjaan kilat, revisi ekstensif, atau perluasan hak guna dapat memerlukan quote terpisah. Pajak dan biaya pihak ketiga, bila ada, di-quote terpisah.",
 st_eyebrow:"Standar studio",st_title:"Ketentuan jelas. Penanganan profesional",st1_t:"Kebutuhan produksi remote",st1_d:"Kirim foto resolusi tinggi yang jelas dari berbagai sudut, referensi kemasan/label yang terbaca, aset brand, dan referensi visual. Paket ini tidak memerlukan pengiriman fisik produk atau kehadiran di lokasi.",st2_t:"Pembayaran & mulai proyek",st2_d:"DP 50% mengamankan slot produksimu. Sisa 50% jatuh tempo setelah kamu menyetujui preview final, sebelum file bersih resolusi tinggi dikirim. Scope dan timeline tertulis dikonfirmasi sebelum pembayaran apa pun.",st3_t:"Revisi & scope",st3_d:"Dua ronde revisi terkoordinasi termasuk dalam arah dan brief yang disetujui. Konsep baru, pergantian produk, deliverable baru, atau perubahan arah adalah scope tambahan yang di-quote terpisah.",st4_t:"Hak guna & keterbukaan konsep",st4_d:"Aset yang dipesan mencakup hak guna komersial digital untuk kanal brand-mu sendiri, sesuai quote yang disepakati. Karya portofolio adalah studi konsep ilustratif — bukan proyek klien. Elemen berbasis AI ditinjau dan diselesaikan secara manual.",
 fq_eyebrow:"Sebelum kamu bertanya",fq_title:"Pertanyaan, terjawab",
 ct_eyebrow:"Punya produk di pikiran?",ct_t1:"Mari ciptakan",ct_t2:"cerita visual berikutnya.",ct_lead:"Kirim 2–3 foto produk dan referensi brand-mu. Kami bisa mengusulkan 1–2 ide arah visual tertulis sebelum kamu memutuskan untuk memesan proyek. Arah perkenalan ini bukan produksi visual gratis.",ct_direct:"Lebih suka langsung?",ct_loc:"Studio remote · Berbasis di Indonesia (WIB) · Melayani seluruh dunia",
@@ -1008,378 +991,10 @@ return{shadow:{cx:440,rx:235},defs:`
 body:`${hex}
 <path d="M320 520 L480 520 L500 562 L500 740 Q500 780 460 780 L340 780 Q300 780 300 740 L300 562 Z" fill="url(#${u}-hg)" stroke="#ffd98f" stroke-opacity=".4" stroke-width="1.5"/>
 <path d="M310 574 L490 574 L492 740 Q492 772 458 772 L342 772 Q308 772 308 740 Z" fill="url(#${u}-hn)" opacity=".95"/>
-<ellipse cx="400" cy="575" rx="90" ry="10" fill="#ffe3a0" opacity=".85"/><rect x="312" y="468" width="176" height="56" rx="11" fill="url(#${u}-wd)"/>
+<ellipse cx="400" cy="575" rx="90" ry="10" fill="#ffe3a0" opacity=".85"/>
+<rect x="312" y="468" width="176" height="56" rx="11" fill="url(#${u}-wd)"/>
 <path d="M320 482 q80 8 160 0 M320 498 q80 -8 160 0 M320 512 q80 6 160 0" stroke="#5e3f22" stroke-width="1.6" fill="none" opacity=".6"/>
 <polygon points="400,606 434,626 434,664 400,684 366,664 366,626" fill="#0e1a2b" opacity=".92" stroke="#f5c26b" stroke-opacity=".65"/>
 <text x="400" y="642" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="15" letter-spacing="2" fill="#f2d9a0">GOLDEN</text>
 <text x="400" y="660" text-anchor="middle" font-family="Sora,sans-serif" font-size="7" letter-spacing="2" fill="#c9a86a">RAW HONEY</text>
 <rect x="316" y="584" width="10" height="160" rx="5" fill="#fff" opacity=".28"/>
-<rect x="569" y="474" width="12" height="298" rx="6" fill="url(#${u}-wd)"/>
-<ellipse cx="575" cy="436" rx="24" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="450" rx="29" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="464" rx="25" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="477" rx="19" ry="8" fill="url(#${u}-wd)"/>
-<path d="M575 484 C570 540 581 600 575 660 C572 706 580 744 575 772" stroke="url(#${u}-hn)" stroke-width="10" fill="none" stroke-linecap="round"/>
-<path d="M597 560 C603 570 604 576 604 581 A8 8 0 1 1 588 581 C588 576 591 570 597 560Z" fill="url(#${u}-hn)"/>
-<ellipse cx="575" cy="777" rx="38" ry="8" fill="#e09a1f" opacity=".85"/>
-${star(490,500,8,.6)}`}}
-function pFlat(u){return{defs:"",body:`
-<rect x="0" y="0" width="800" height="780" fill="#c3c9ce"/>
-<rect x="0" y="700" width="800" height="300" fill="#9a9186"/>
-<line x1="0" y1="700" x2="800" y2="700" stroke="#7d766c" stroke-width="3"/>
-<radialGradient id="${u}-fl2"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<ellipse cx="230" cy="180" rx="260" ry="220" fill="url(#${u}-fl2)"/>
-<ellipse cx="470" cy="712" rx="170" ry="22" fill="#3a352e" opacity=".55"/>
-<g transform="rotate(-3 400 600)">
-<rect x="290" y="430" width="220" height="280" rx="20" fill="#dde3e7" stroke="#aab3ba" stroke-width="2"/>
-<rect x="301" y="470" width="198" height="230" rx="14" fill="#d99a3f"/>
-<path d="M320 430 C320 405 350 390 372 386 L428 386 C450 390 480 405 480 430 Z" fill="#dde3e7" stroke="#aab3ba" stroke-width="2"/>
-<rect x="372" y="352" width="56" height="36" fill="#cfd6db"/>
-<rect x="362" y="276" width="76" height="80" rx="8" fill="#caa14e"/>
-<rect x="330" y="520" width="140" height="100" rx="4" fill="#f4f4f2"/>
-<text x="400" y="562" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="4" fill="#8a8f94">AURUM</text>
-<text x="400" y="590" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#a4a9ae">EAU DE PARFUM</text>
-<rect x="310" y="446" width="26" height="240" fill="#fff" opacity=".55"/>
-</g>
-<path d="M40 760 C140 720 200 790 320 758" stroke="#5c564d" stroke-width="9" fill="none" opacity=".8"/>
-<polygon points="600,730 700,712 726,760 640,782" fill="#e8e6e1"/><polygon points="640,782 726,760 700,796 620,798" fill="#d5d2cb"/>
-<rect x="620" y="120" width="120" height="160" rx="6" fill="#b3b9bf"/><rect x="632" y="132" width="96" height="136" fill="#a7adb4"/>
-<text x="30" y="52" font-family="Arial,sans-serif" font-size="22" fill="#7d848b">IMG_2041 · auto</text>`}}
-
-const BUILD={perfume:pPerfume,bag:pBag,silk:pSilk,cream:pCream,serum:pSerum,ring:pRing,watch:pWatch,coffee:pCoffee,honey:pHoney};
-function makeScene(key,u,opts={}){
- const gels={perfume:["#1f7fae","#c98a2e"],bag:["#b07a2e","#2f6fae"],silk:["#c95f82","#d9a05a"],cream:["#c95f82","#c9834a"],serum:["#1f9fbf","#2f6fdf"],ring:["#6b4fd8","#1f8fbf"],watch:["#1f8fbf","#3a5fd8"],coffee:["#c97a2e","#a04a1f"],honey:["#d8a02e","#c97a2e"]}[key]||["#1f7fae","#c98a2e"];
- const p=BUILD[key](u,!!opts.anim);
- const arcs=opts.hero?`<circle cx="400" cy="470" r="300" fill="none" stroke="#5de4ff" stroke-opacity=".09" stroke-dasharray="3 7"/><circle cx="400" cy="470" r="345" fill="none" stroke="#8b7bff" stroke-opacity=".07" stroke-dasharray="2 9"/>`:"";
- return `<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${key} concept visual"><defs>${commonDefs(u,gels[0],gels[1])}${p.defs}</defs>
-<rect width="800" height="1000" fill="url(#${u}-bg)"/>
-<ellipse cx="150" cy="300" rx="360" ry="330" fill="url(#${u}-ga)"/><ellipse cx="670" cy="430" rx="360" ry="330" fill="url(#${u}-gb)"/>${arcs}
-<rect y="${FLOOR}" width="800" height="220" fill="url(#${u}-fl)"/>
-<line x1="0" y1="${FLOOR}" x2="800" y2="${FLOOR}" stroke="#96dcff" stroke-opacity=".13"/>
-<ellipse cx="${p.shadow.cx}" cy="${FLOOR+3}" rx="${p.shadow.rx}" ry="26" fill="url(#${u}-sh)"/>
-<g id="${u}-p">${p.body}</g>
-<g mask="url(#${u}-rm)" opacity=".17"><use href="#${u}-p" transform="translate(0,${FLOOR*2}) scale(1,-1)"/></g>
-${dustStr(u,key)}
-<rect width="800" height="1000" fill="url(#${u}-vg)"/></svg>`}
-function makeFlat(u){const p=pFlat(u);return `<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Client snapshot illustration"><defs>${p.defs}</defs>${p.body}<radialGradient id="${u}-fv" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#20242a" stop-opacity=".35"/></radialGradient><rect width="800" height="1000" fill="url(#${u}-fv)"/></svg>`}
-
-/* ================= DATA ================= */
-const CATS={pv:"cat_pv",bs:"cat_bs",ja:"cat_ja",fh:"cat_fh"};
-const SCENES=[
-{key:"perfume",image:"../assets/samples/perfume-amber.webp",cat:"pv",title:"Aurum — Amber Parfum",brief:{en:"Amber-glass parfum study with cinematic reflections and warm highlights.",id:"Studi parfum kaca amber dengan refleksi sinematik dan highlight hangat."},deliver:{en:["5-frame still set","15 s concept film"],id:["Set foto 5 frame","Film konsep 15 dtk"]}},
-{key:"serum",image:"../assets/samples/serum-hero.webp",cat:"bs",title:"Lumière — Hydration Serum",brief:{en:"A clean clinical serum concept with cool reflections and a fresh water atmosphere.",id:"Konsep serum klinis dengan refleksi dingin dan suasana air yang segar."},deliver:{en:["5-frame still set","Web + social exports"],id:["Set foto 5 frame","Ekspor web + sosial"]}},
-{key:"cream",image:"../assets/samples/cream-lumiera.webp",cat:"bs",title:"Velora — Botanical Face Cream",brief:{en:"A premium cream concept focused on tactile texture and soft highlights.",id:"Konsep krim premium yang menonjolkan tekstur dan highlight lembut."},deliver:{en:["5-frame still set","Texture macro frames"],id:["Set foto 5 frame","Frame makro tekstur"]}},
-{key:"ring",image:"../assets/samples/gold-jewelry.webp",cat:"ja",title:"Solstice — Gold Jewellery",brief:{en:"Gold jewellery editorial with warm daylight and sculptural stone.",id:"Editorial perhiasan emas dengan cahaya hangat dan batu bertekstur."},deliver:{en:["5-frame still set","Macro detail frames"],id:["Set foto 5 frame","Frame detail makro"]}},
-{key:"coffee",image:"../assets/samples/coffee-product.webp",cat:"fh",title:"First Pour — Specialty Coffee",brief:{en:"Specialty coffee product study with rich tones and warm light.",id:"Studi produk kopi specialty dengan tone kaya dan cahaya hangat."},deliver:{en:["5-frame still set","15 s steam film"],id:["Set foto 5 frame","Film uap 15 dtk"]}},
-{key:"honey",image:"../assets/samples/food-hospitality.webp",cat:"fh",title:"Table Stories — Food & Hospitality",brief:{en:"Food and hospitality concept with rich texture and an appetising editorial finish.",id:"Konsep kuliner dan hospitality dengan tekstur kaya dan finishing editorial."},deliver:{en:["5-frame still set","Web + social exports"],id:["Set foto 5 frame","Ekspor web + sosial"]}}
-];
-const PKGS=[
-{id:"p1",tag:{en:"01 · Still imagery",id:"01 · Citra diam"},t:"sv1_t",desc:{en:"A focused visual refresh for one product or SKU.",id:"Refresh visual terfokus untuk satu produk atau SKU."},
- feat:{en:["5 final product images","1 product / SKU","1 approved visual direction","Web and social-ready exports","Up to 2 revision rounds","Delivery: 5–7 business days"],id:["5 gambar produk final","1 produk / SKU","1 arah visual disetujui","Ekspor siap web & media sosial","Hingga 2 ronde revisi","Pengiriman: 5–7 hari kerja"]},
- idr:{now:"Rp500.000",was:""}},
-{id:"p2",tag:{en:"02 · Motion",id:"02 · Motion"},t:"sv2_t",desc:{en:"A short cinematic film that brings your product’s details and character to life.",id:"Film sinematik pendek yang menghidupkan detail dan karakter produkmu."},
- feat:{en:["1 product film, up to 15 seconds","1 product / SKU","3–5 visual scenes, per brief","Editing and sound design","1 agreed aspect ratio","Up to 2 revision rounds","Delivery: 7–10 business days"],id:["1 film produk, hingga 15 detik","1 produk / SKU","3–5 scene visual, sesuai brief","Editing dan sound design","1 rasio aspek disepakati","Hingga 2 ronde revisi","Pengiriman: 7–10 hari kerja"]},
- idr:{now:"Rp1.500.000",was:""}},
-{id:"p3",feat:true,tag:{en:"03 · Complete set",id:"03 · Set lengkap"},t:"sv3_t",desc:{en:"A cohesive photo and motion set produced under one visual direction.",id:"Set foto dan motion yang kohesif, diproduksi dalam satu arah visual."},
- feat:{en:["5 final product images","1 product film, up to 15 seconds","1 product / SKU","Shared campaign visual direction","Web and social-ready exports","Up to 2 revision rounds","Delivery: 10–14 business days"],id:["5 gambar produk final","1 film produk, hingga 15 detik","1 produk / SKU","Arah visual kampanye bersama","Ekspor siap web & media sosial","Hingga 2 ronde revisi","Pengiriman: 10–14 hari kerja"]},
- idr:{now:"Rp1.800.000",was:""}}
-];
-const FAQ=[
-{q:{en:"Do I need to ship my product to you?",id:"Apakah saya perlu mengirim produk fisik?"},a:{en:"No. The entire pipeline is remote. You send clear, high-resolution photos from multiple angles plus readable label close-ups — no courier, no studio visit, no risk to your stock.",id:"Tidak. Seluruh alur kerja remote. Kamu cukup mengirim foto resolusi tinggi yang jelas dari berbagai sudut plus close-up label yang terbaca — tanpa kurir, tanpa kunjungan studio, tanpa risiko pada stokmu."}},
-{q:{en:"What photos do you need from me?",id:"Foto seperti apa yang dibutuhkan?"},a:{en:"2–3 sharp photos of the product from different angles, close-ups of packaging and labels, your brand assets (logo, colours) and any visual references you like. Phone photos are fine if they’re sharp and well-lit.",id:"2–3 foto tajam produk dari berbagai sudut, close-up kemasan dan label, aset brand (logo, warna), serta referensi visual yang kamu suka. Foto HP pun bisa selama tajam dan cukup cahaya."}},
-{q:{en:"Is this AI-generated imagery?",id:"Apakah ini gambar buatan AI?"},a:{en:"Scenes are AI-assisted where appropriate, then every element is reviewed, relit, retouched and manually finished. Portfolio pieces are openly labelled as concept studies — your commissioned work is built from your real product photos.",id:"Scene dibuat berbasis AI bila sesuai, lalu setiap elemen ditinjau, di-relight, retouch, dan diselesaikan manual. Karya portofolio dilabeli terbuka sebagai studi konsep — proyekmu dibangun dari foto produk aslimu."}},
-{q:{en:"Who owns the final files?",id:"Siapa yang memiliki file final?"},a:{en:"Commissioned assets include digital commercial usage for your own brand channels, per the agreed quote. Expanded usage (paid ads at scale, retail, licensing) is quoted separately so terms stay clear.",id:"Aset yang dipesan mencakup hak guna komersial digital untuk kanal brand-mu sendiri, sesuai quote. Penggunaan yang diperluas (iklan berbayar skala besar, retail, lisensi) di-quote terpisah agar ketentuannya jelas."}},
-{q:{en:"How does payment work?",id:"Bagaimana sistem pembayarannya?"},a:{en:"A 50% deposit reserves your production slot after the written scope and timeline are confirmed. The remaining 50% is due only after you approve the final preview — before clean high-resolution files are delivered.",id:"DP 50% mengamankan slot produksi setelah scope dan timeline tertulis dikonfirmasi. Sisa 50% jatuh tempo hanya setelah kamu menyetujui preview final — sebelum file bersih resolusi tinggi dikirim."}},
-{q:{en:"What if I want changes?",id:"Bagaimana jika saya ingin perubahan?"},a:{en:"Two consolidated revision rounds are included within the approved direction. A new concept, different product or changed direction is treated as additional scope and quoted separately — no surprise invoices.",id:"Dua ronde revisi terkoordinasi termasuk dalam arah yang disetujui. Konsep baru, produk berbeda, atau perubahan arah diperlakukan sebagai scope tambahan dan di-quote terpisah — tanpa tagihan kejutan."}},
-{q:{en:"Do you work with international brands?",id:"Apakah melayani brand internasional?"},a:{en:"Yes. The studio is remote-first with international USD pricing, English communication and export-ready deliverables. Time-zone friendly async updates keep projects moving wherever you are.",id:"Ya. Studio ini remote-first dengan harga USD internasional, komunikasi bahasa Inggris, dan deliverables siap ekspor. Update async yang ramah zona waktu menjaga proyek tetap berjalan di mana pun kamu berada."}},
-{q:{en:"Can you handle multiple SKUs?",id:"Bisa menangani banyak SKU?"},a:{en:"Yes — additional SKUs are quoted separately, and a Visual Campaign keeps every product under one shared visual direction so your catalog stays consistent.",id:"Bisa — SKU tambahan di-quote terpisah, dan Visual Campaign menjaga semua produk dalam satu arah visual bersama agar katalogmu konsisten."}}
-];
-
-/* ================= RENDER: STATIC I18N ================= */
-function applyI18n(){
- document.documentElement.lang=state.lang;
- document.title=state.lang==="id"?"JNR Studio — Visual produk. Dibuat untuk menjual.":"JNR Studio — Product visuals. Made to sell.";
- $$("[data-i18n]").forEach(el=>{el.textContent=t(el.dataset.i18n)});
- $$("[data-i18n-ph]").forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
- $("#langEn").classList.toggle("act",state.lang==="en");
- $("#langId").classList.toggle("act",state.lang==="id");
- renderMarquee();renderGalleryInfo();renderFilters();renderPackages();renderMotionCaptions();renderFaq();updateBrief();
- if(state.lbOpen)renderLbInfo();
-}
-function renderMarquee(){const items=t("mq");const one=items.map(x=>`<span>${esc(x)}</span>`).join("");$("#mq").innerHTML=one+one}
-
-/* ================= RENDER: GALLERY / FILTERS ================= */
-function buildGallery(){
- $("#gallery").innerHTML=SCENES.map((s,i)=>`
- <figure class="card rv" style="--d:${(i%3)*.08}s" data-idx="${i}" data-cat="${s.cat}" tabindex="0" role="button" aria-label="${esc(s.title)}">
-   <div class="art">${s.image?`<img src="${s.image}" alt="${esc(s.title)} product visual" loading="lazy">`:makeScene(s.key,"g"+i)}</div>
-   <span class="tag" data-role="concept">${esc(t("concept"))}</span>
-   <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
-   <figcaption class="card-info"><span><small data-role="cat">${esc(t(CATS[s.cat]))}</small><strong>${esc(s.title)}</strong></span><span class="go">→</span></figcaption>
- </figure>`).join("");
- $$("#gallery .card").forEach(c=>{
-   c.addEventListener("click",()=>openLb(+c.dataset.idx));
-   c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(+c.dataset.idx)}});
-   io.observe(c);
- });
-}
-function renderGalleryInfo(){$$("#gallery .card").forEach(c=>{const s=SCENES[+c.dataset.idx];c.querySelector('[data-role="cat"]').textContent=t(CATS[s.cat]);c.querySelector('[data-role="concept"]').textContent=t("concept")})}
-function renderFilters(){
- const counts={all:SCENES.length};SCENES.forEach(s=>counts[s.cat]=(counts[s.cat]||0)+1);
- const defs=[["all","f_all"],["pv","cat_pv"],["bs","cat_bs"],["ja","cat_ja"],["fh","cat_fh"]];
- $("#filters").innerHTML=defs.map(([k,lab])=>`<button type="button" data-f="${k}" class="${state.filter===k?"act":""}">${esc(t(lab))} <b>${counts[k]||0}</b></button>`).join("");
- $$("#filters button").forEach(b=>b.addEventListener("click",()=>{state.filter=b.dataset.f;renderFilters();applyFilter()}));
-}
-function applyFilter(){
- $$("#gallery .card").forEach(c=>{
-   const show=state.filter==="all"||c.dataset.cat===state.filter;
-   c.classList.toggle("hide",!show);
-   if(show){c.classList.remove("on");requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.add("on")))}
- });
-}
-
-/* ================= LIGHTBOX ================= */
-const lb=$("#lb");let lastFocus=null;
-function filteredIdx(){return SCENES.map((s,i)=>i).filter(i=>state.filter==="all"||SCENES[i].cat===state.filter)}
-function openLb(idx){
- state.lbList=filteredIdx();state.lbPos=Math.max(0,state.lbList.indexOf(idx));state.lbOpen=true;lastFocus=document.activeElement;
- renderLbScene();renderLbInfo();
- lb.classList.add("open");lockScroll(true);$("#lbClose").focus();
-}
-function renderLbScene(){const s=SCENES[state.lbList[state.lbPos]];$("#lbArt").innerHTML=s.image?`<img src="${s.image}" alt="${esc(s.title)} product visual">`:makeScene(s.key,"lb");$("#lbCount").textContent=String(state.lbPos+1).padStart(2,"0")+" / "+String(state.lbList.length).padStart(2,"0")}
-function renderLbInfo(){
- const s=SCENES[state.lbList[state.lbPos]];
- $("#lbCat").textContent=t(CATS[s.cat])+" · "+t("concept");
- $("#lbTitle").textContent=s.title;
- $("#lbBrief").textContent=s.brief[state.lang];
- $("#lbChips").innerHTML=s.deliver[state.lang].map(d=>`<span>${esc(d)}</span>`).join("");
- $("#lbCta").href=WA+"?text="+encodeURIComponent(I18N[state.lang].wa_sim(s.title));
-}
-function lbStep(d){state.lbPos=(state.lbPos+d+state.lbList.length)%state.lbList.length;renderLbScene();renderLbInfo()}
-function closeLb(){lb.classList.remove("open");state.lbOpen=false;lockScroll(false);if(lastFocus)lastFocus.focus()}
-$("#lbClose").addEventListener("click",closeLb);
-$("#lbPrev").addEventListener("click",()=>lbStep(-1));
-$("#lbNext").addEventListener("click",()=>lbStep(1));
-lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
-lb.addEventListener("keydown",e=>{
- if(e.key==="Tab"){const f=[...lb.querySelectorAll("button,a")].filter(x=>x.offsetParent!==null);const i=f.indexOf(document.activeElement);
-   if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}
-});
-
-/* ================= TRANSFORM SLIDER ================= */
-$("#heroArt").innerHTML=`<img src="../assets/samples/perfume-amber.webp" alt="Foto produk parfum amber dengan pencahayaan studio" class="hero-photo">`;
-$("#cmpAfter").innerHTML=`<img src="../assets/samples/perfume-amber.webp" alt="Hasil foto produk parfum setelah finishing JNR">`;
-$("#cmpBefore").innerHTML=`<img src="../assets/samples/perfume-amber.webp" alt="Foto produk sumber sebelum finishing JNR" class="before-photo">`;
-const cmp=$("#cmp"),grip=$("#grip");let dragging=false;
-function setPos(pct){pct=Math.max(3,Math.min(97,pct));cmp.style.setProperty("--pos",pct+"%");grip.setAttribute("aria-valuenow",Math.round(pct))}
-function posFromEvent(e){const r=cmp.getBoundingClientRect();setPos((e.clientX-r.left)/r.width*100)}
-cmp.addEventListener("pointerdown",e=>{dragging=true;cmp.setPointerCapture(e.pointerId);posFromEvent(e)});
-cmp.addEventListener("pointermove",e=>{if(dragging)posFromEvent(e)});
-cmp.addEventListener("pointerup",()=>dragging=false);
-cmp.addEventListener("pointercancel",()=>dragging=false);
-grip.addEventListener("keydown",e=>{
- const cur=parseFloat(getComputedStyle(cmp).getPropertyValue("--pos"))||52;
- if(e.key==="ArrowLeft"){e.preventDefault();setPos(cur-4)}
- if(e.key==="ArrowRight"){e.preventDefault();setPos(cur+4)}
- if(e.key==="Home"){e.preventDefault();setPos(3)}
- if(e.key==="End"){e.preventDefault();setPos(97)}
-});
-setPos(52);
-
-/* ================= MOTION ================= */
-const MOTION=[{key:"watch",t:{en:"Meridian — sweep second",id:"Meridian — jarum detik"}},{key:"serum",t:{en:"Dew Nº04 — drop & ripple",id:"Dew Nº04 — tetes & riak"}},{key:"coffee",t:{en:"First Pour — steam study",id:"First Pour — studi uap"}}];
-const motionRefs=[];
-function buildMotion(){
- const motionImages=["../assets/samples/gold-jewelry.webp","../assets/samples/serum-hero.webp","../assets/samples/coffee-product.webp"];
- $("#vgrid").innerHTML=MOTION.map((m,i)=>`
- <article class="vcard rv" style="--d:${i*.1}s">
-   <div class="vwrap"><img src="${motionImages[i]}" alt="${esc(m.t[state.lang])} — foto produk realistis" loading="lazy"><span class="loop"><i></i><span>STUDI VISUAL</span></span></div>
-   <div class="vfoot"><div><h3 data-mo="${i}">${esc(m.t[state.lang])}</h3><p>Product photography concept</p></div></div>
- </article>`).join("");
- $("#vgrid .vcard").forEach(c=>io.observe(c));
-}
-function toggleMotion(i,forcePause){
- const m=motionRefs[i];m.paused=forcePause===true?true:!m.paused;
- try{m.paused?m.svg.pauseAnimations():m.svg.unpauseAnimations()}catch(e){}
- setMotionUI(i);
-}
-function setMotionUI(i){
- const m=motionRefs[i];if(!m)return;
- m.btn.innerHTML=m.paused?'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>':'<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
- m.btn.setAttribute("aria-pressed",String(m.paused));
- m.btn.setAttribute("aria-label",m.paused?t("mo_play"):t("mo_pause"));
- const st=m.btn.closest(".vcard").querySelector('[data-role="state"]');
- st.textContent=(m.paused?t("mo_play"):t("mo_pause"))+" · 0"+(i+1);
-}
-function renderMotionCaptions(){MOTION.forEach((m,i)=>{const h=$(`[data-mo="${i}"]`);if(h)h.textContent=m.t[state.lang];setMotionUI(i)})}
-
-/* ================= PRICING ================= */
-const check='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg>';
-function priceOf(p){return p.idr}
-function renderPackages(){
- $("#pkgGrid").innerHTML=PKGS.map((p,i)=>{const pr=priceOf(p);return `
- <article class="pkg rv ${p.feat?"feat":""}" style="--d:${i*.08}s">
-   ${p.feat?`<span class="ribbon">★ ${esc(t("pc_best")).toUpperCase()}</span>`:""}
-   <span class="tag">${esc(p.tag[state.lang])}</span>
-   <h3>${esc(t(p.t))}</h3>
-   <p class="desc">${esc(p.desc[state.lang])}</p>
-   <span class="promo">${esc(t("pc_promo"))}</span>
-   <div class="price">${pr.was?`<span class="was">${esc(pr.was)}</span>`:""}<span class="now">${esc(pr.now)}</span><span class="per">${esc(t("pc_per"))}</span></div>
-   <ul>${p.feat[state.lang].map(f=>`<li>${check}<span>${esc(f)}</span></li>`).join("")}</ul>
-   <a class="btn ${p.feat?"gold":"ghost"}" data-pkg-cta="${p.id}" href="#" target="_blank" rel="noopener">${esc(t("pc_cta"))} ↗</a>
- </article>`}).join("");
- $$("#pkgGrid .pkg").forEach(el=>io.observe(el));
- $$("#pkgGrid [data-pkg-cta]").forEach(a=>{
-   const p=PKGS.find(x=>x.id===a.dataset.pkgCta);const pr=priceOf(p);
-   a.href=WA+"?text="+encodeURIComponent(I18N[state.lang].wa_pkg(t(p.t),pr.now));
- });
- 
- 
-}
-
-
-
-/* ================= FAQ ================= */
-function renderFaq(){
- $("#faqList").innerHTML=FAQ.map((f,i)=>`
- <div class="faq rv" style="--d:${Math.min(i*.05,.3)}s">
-   <button class="faq-q" type="button" aria-expanded="false" aria-controls="fa${i}"><span>${esc(f.q[state.lang])}</span><span class="fx">+</span></button>
-   <div class="faq-a" id="fa${i}"><div><p>${esc(f.a[state.lang])}</p></div></div>
- </div>`).join("");
- $$("#faqList .faq").forEach(el=>{
-   io.observe(el);
-   el.querySelector(".faq-q").addEventListener("click",()=>{
-     const open=el.classList.contains("open");
-     $$("#faqList .faq.open").forEach(o=>{o.classList.remove("open");o.querySelector(".faq-q").setAttribute("aria-expanded","false")});
-     if(!open){el.classList.add("open");el.querySelector(".faq-q").setAttribute("aria-expanded","true")}
-   });
- });
-}
-
-/* ================= BRIEF FORM ================= */
-const inName=$("#inName"),inBrand=$("#inBrand"),inCat=$("#inCat"),inPkg=$("#inPkg"),inNotes=$("#inNotes");
-function briefData(){
- const catKey=inCat.value?("cat_"+inCat.value):null;
- const pkgTxt=inPkg.value==="unsure"?t("bf_pkg_unsure"):(()=>{const p=PKGS.find(x=>x.id===inPkg.value);return t(p.t)+" ("+priceOf(p).now+")"})();
- return{name:inName.value.trim()||"—",brand:inBrand.value.trim(),cat:catKey?t(catKey):"—",pkg:pkgTxt,notes:inNotes.value.trim()};
-}
-function briefMsg(){return I18N[state.lang].wa_brief(briefData())}
-function updateBrief(){
- const msg=briefMsg();
- $("#msgPreview").textContent=msg;
- $("#sendWa").href=WA+"?text="+encodeURIComponent(msg);
- $("#sendMail").href="mailto:jnrwork18@gmail.com?subject="+encodeURIComponent("JNR Studio — Project Inquiry")+"&body="+encodeURIComponent(msg);
-}
-[inName,inBrand,inCat,inPkg,inNotes].forEach(el=>el.addEventListener("input",()=>{el.closest(".field").classList.remove("err");updateBrief()}));
-function validate(){
- let ok=true;
- if(!inName.value.trim()){$("#fName").classList.add("err");ok=false}
- if(!inCat.value){$("#fCat").classList.add("err");ok=false}
- if(!ok){toast(t("toast_err"),true);(!inName.value.trim()?inName:inCat).focus()}
- return ok;
-}
-$("#sendWa").addEventListener("click",e=>{if(!validate())e.preventDefault()});
-$("#copyMsg").addEventListener("click",async()=>{
- if(!validate())return;
- const msg=briefMsg();
- try{await navigator.clipboard.writeText(msg);toast(t("toast_copy"))}
- catch(e){const ta=document.createElement("textarea");ta.value=msg;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(t("toast_copy"))}catch(_){toast(t("toast_err"),true)}ta.remove()}
-});
-
-/* ================= TOAST ================= */
-let toastTimer=null;
-function toast(msg,warn){const el=$("#toast");el.textContent=msg;el.classList.toggle("warn",!!warn);el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2600)}
-
-/* ================= LANG ================= */
-function setLang(l){state.lang=l;store.set("jnr-lang",l);applyI18n();toast(t("toast_lang"))}
-$("#langEn").addEventListener("click",()=>{if(state.lang!=="en")setLang("en")});
-$("#langId").addEventListener("click",()=>{if(state.lang!=="id")setLang("id")});
-
-/* ================= NAV / MENU / SCROLL ================= */
-const nav=$("#nav"),burger=$("#burger"),menu=$("#menu");
-let locks=0;
-function lockScroll(on){locks=Math.max(0,locks+(on?1:-1));document.documentElement.style.overflow=locks?"hidden":"";document.body.style.overflow=locks?"hidden":""}
-function closeMenu(){if(!menu.classList.contains("open"))return;menu.classList.remove("open");menu.setAttribute("aria-hidden","true");burger.classList.remove("x");burger.setAttribute("aria-expanded","false");lockScroll(false)}
-burger.addEventListener("click",()=>{
- const open=!menu.classList.contains("open");
- if(open){menu.classList.add("open");menu.setAttribute("aria-hidden","false");burger.classList.add("x");burger.setAttribute("aria-expanded","true");lockScroll(true)}
- else closeMenu();
-});
-$$("#menu a").forEach(a=>a.addEventListener("click",closeMenu));
-document.addEventListener("keydown",e=>{
- if(e.key==="Escape"){if(state.lbOpen)closeLb();else closeMenu()}
- if(state.lbOpen&&e.key==="ArrowLeft")lbStep(-1);
- if(state.lbOpen&&e.key==="ArrowRight")lbStep(1);
-});
-$("#totop").addEventListener("click",()=>window.scrollTo({top:0,behavior:reduced?"auto":"smooth"}));
-
-/* reveal observer */
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target)}}),{threshold:.12});
-$$(".rv").forEach(el=>io.observe(el));
-
-/* scroll spy */
-const spy=new IntersectionObserver(es=>es.forEach(en=>{
- if(en.isIntersecting){$$(".navlinks a").forEach(a=>a.classList.toggle("act",a.dataset.spy===en.target.id))}
-}),{rootMargin:"-40% 0px -55% 0px"});
-["work","services","process","pricing","faq"].forEach(id=>{const s=document.getElementById(id);if(s)spy.observe(s)});
-
-/* ambient hue shift */
-const hue=new IntersectionObserver(es=>es.forEach(en=>{
- if(en.isIntersecting){$(".b1").style.backgroundColor=en.target.dataset.g1;$(".b2").style.backgroundColor=en.target.dataset.g2}
-}),{threshold:.25});
-$$("[data-g1]").forEach(s=>hue.observe(s));
-
-/* counters */
-const cio=new IntersectionObserver(es=>es.forEach(en=>{
- if(!en.isIntersecting)return;cio.unobserve(en.target);
- const el=en.target,end=+el.dataset.count,t0=performance.now(),dur=reduced?1:1000;
- (function tick(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e);if(p<1)requestAnimationFrame(tick)})(t0);
-}),{threshold:.6});
-$$("[data-count]").forEach(el=>cio.observe(el));
-
-/* parallax + progress + rail */
-const plx=$$("[data-plx]");const stepsEl=$("#steps"),railFill=$("#railFill"),prog=$("#progress"),totop=$("#totop");
-let ticking=false;
-function onScroll(){
- if(ticking)return;ticking=true;
- requestAnimationFrame(()=>{
-   const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
-   nav.classList.toggle("scrolled",y>8);
-   prog.style.width=(h>0?(y/h*100):0)+"%";
-   totop.classList.toggle("show",y>600);
-   if(!reduced&&innerWidth>860){plx.forEach(el=>{el.style.transform=`translate3d(0,${(y*parseFloat(el.dataset.plx)).toFixed(1)}px,0)`})}
-   if(stepsEl){const r=stepsEl.getBoundingClientRect();const p=Math.max(0,Math.min(1,(innerHeight*.72-r.top)/r.height));railFill.style.height=(p*100)+"%"}
-   ticking=false;
- });
-}
-addEventListener("scroll",onScroll,{passive:true});
-
-/* ================= HERO DUST CANVAS ================= */
-(function(){
- if(reduced)return;
- const cv=$("#dust"),hero=$("#hero");const ctx=cv.getContext("2d");
- let W=0,H=0,run=false,raf=null,parts=[];
- const DPR=Math.min(devicePixelRatio||1,1.5);
- function size(){const r=hero.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}
- function seed(){const r=rng(20261213);parts=Array.from({length:46},()=>({x:r()*W,y:r()*H,rad:.6+r()*1.8,s:.08+r()*.3,a:.12+r()*.4,ph:r()*6.28,c:["#bfe9ff","#f5d9a0","#ffffff"][Math.floor(r()*3)]}))}
- function loop(now){
-   if(!run)return;
-   ctx.clearRect(0,0,W,H);
-   const tt=now/1000;
-   parts.forEach(p=>{p.y-=p.s;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
-     ctx.globalAlpha=p.a*(.55+.45*Math.sin(tt*1.4+p.ph));ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.rad,0,6.283);ctx.fill()});
-   ctx.globalAlpha=1;raf=requestAnimationFrame(loop);
- }
- size();seed();
- new IntersectionObserver(es=>es.forEach(en=>{
-   if(en.isIntersecting&&!run){run=true;raf=requestAnimationFrame(loop)}
-   else if(!en.isIntersecting&&run){run=false;cancelAnimationFrame(raf)}
- }),{threshold:.05}).observe(hero);
- addEventListener("resize",()=>{size();seed()},{passive:true});
- document.addEventListener("visibilitychange",()=>{if(document.hidden&&run){cancelAnimationFrame(raf)}else if(!document.hidden&&run){raf=requestAnimationFrame(loop)}});
-})();
-
-/* ================= INIT ================= */
-$("#yr").textContent=new Date().getFullYear();
-buildGallery();buildMotion();applyI18n();applyFilter();onScroll();
-})();
-</script>
-</body>
-</html>
