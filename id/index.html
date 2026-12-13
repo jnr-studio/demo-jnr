@@ -1,107 +1,1383 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a0a0a" />
-  <meta name="description" content="JNR Studio — AI-assisted product visual production for ambitious brands. Product photography, cinematic product videos and curated visual campaigns." />
-  <title>JNR Studio Indonesia — Visual Produk untuk Brand</title>
-  <link rel="icon" type="image/webp" href="../assets/brand/jnr-logo.webp">
-  <link rel="apple-touch-icon" href="../assets/brand/jnr-logo.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root{--bg:#090909;--panel:#121212;--text:#f5f5f4;--muted:#a1a1aa;--line:#292929;--blue:#70a8ff;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img,video{display:block;width:100%;height:100%;object-fit:cover}.serif{font-family:'Playfair Display',serif}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
-    .topbar{background:#f5f5f4;color:#111;text-align:center;padding:10px 18px;font-size:11px;font-weight:700;letter-spacing:.04em}.topbar a{color:#155eef;text-decoration:underline;text-underline-offset:3px}
-    header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;font-weight:700;letter-spacing:.2em;font-size:14px}.brand img{width:42px;height:42px;object-fit:contain;margin-right:10px;border-radius:10px;filter:drop-shadow(0 0 12px rgba(90,160,255,.28))}.brand span span{color:var(--blue)}.navlinks{display:flex;gap:25px;color:#d4d4d8;font-size:12px}.navlinks a:hover{color:var(--blue)}.nav-cta{border:1px solid #555;padding:10px 16px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.menu-btn{display:none;background:none;border:1px solid #555;color:white;padding:8px 11px}
-    .hero{padding:100px 0 92px;background:radial-gradient(ellipse at 80% 20%,rgba(45,91,160,.2),transparent 42%),linear-gradient(180deg,#0c0c0c,#090909)}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--blue);font-weight:700}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.04;letter-spacing:-.045em;max-width:900px;margin:22px 0}.hero h1 em{font-style:normal;color:#9bbcff}.hero p{color:#b7b7bd;max-width:670px;font-size:15px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.2s}.btn-primary{background:#f5f5f4;color:#111}.btn-primary:hover{background:#cbdcff}.btn-outline{border:1px solid #555;color:#fff}.btn-outline:hover{border-color:var(--blue);color:var(--blue)}.hero-note{margin-top:23px;font-size:10px;color:#85858e}
-    .trustline{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;color:#aaa;font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-align:center}
-    section{padding:82px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 40px}.section-head h2{font-size:clamp(32px,4vw,47px);line-height:1.12;margin:12px 0}.section-head p{color:var(--muted);font-size:13px}.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.project{background:var(--panel);border:1px solid var(--line);padding:11px;min-width:0}.project-image{aspect-ratio:1.15;overflow:hidden;background:#202020}.project-image img{transition:transform .5s}.project:hover img{transform:scale(1.035)}.project h3{font:500 21px 'Playfair Display',serif;margin:13px 0 2px}.project p{font-size:12px;color:#92929a;margin:0}.tag{display:inline-block;margin-top:10px;padding:5px 8px;background:#202631;color:#a9c7ff;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.project.wide{grid-column:span 2}.project.wide .project-image{aspect-ratio:2.2}
-    .video-project{max-width:900px;margin:22px auto 0}.video-frame{aspect-ratio:16/9;background:#121212}.video-caption{padding:12px 4px 2px}.video-caption h3{margin:0;font:500 21px 'Playfair Display',serif}.video-caption p{margin:3px 0 0;color:#92929a;font-size:12px}
-    .offer{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}.price-card{background:#171717;border:1px solid #3a3a3a;padding:25px;display:flex;flex-direction:column}.price-card.featured{border-color:#6da8ff;box-shadow:0 0 0 1px rgba(109,168,255,.12)}.card-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:700}.price-card h3{font:500 24px 'Playfair Display',serif;margin:8px 0}.card-desc{font-size:11px;color:#a1a1aa;min-height:42px}.price-row{border-top:1px solid #333;margin-top:15px;padding-top:12px}.market-label{font-size:9px;color:#aaa;text-transform:uppercase;letter-spacing:.1em}.price{font-size:28px;font-weight:700;letter-spacing:-.04em;margin:2px 0}.price small{font-size:10px;color:#aaa;font-weight:500}.old-price{font-size:11px;color:#888;text-decoration:line-through;margin-left:5px}.promo-note{font-size:10px;color:#9bbcff}.price-card ul{list-style:none;padding:0;margin:16px 0 20px;color:#d4d4d8;font-size:11px;flex:1}.price-card li{padding:7px 0;border-bottom:1px solid #2b2b2b}.price-card li:before{content:'✓';color:#8bb4ff;margin-right:9px}.price-card .btn{width:100%;margin-top:auto}.fineprint{font-size:10px;color:#777;margin-top:12px}.promo-strip{max-width:800px;margin:24px auto 0;text-align:center;padding:13px 18px;border:1px solid #34465f;background:#141a24;font-size:11px;color:#c9d9ef}
-    .extras{padding:40px 0;background:#0a0a0a}.extras-inner{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}.extras h3{font:500 21px 'Playfair Display',serif;margin:0 0 4px}.extras p{font-size:11px;color:#999;margin:0}.extra-tags{display:flex;gap:8px;flex-wrap:wrap}.extra-tags span{border:1px solid #383838;padding:7px 10px;font-size:9px;color:#c6c6c6}
-    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border:1px solid var(--line);padding:20px;background:#101010}.step .num{font-size:10px;color:var(--blue);letter-spacing:.15em}.step h3{font-size:15px;margin:11px 0 6px}.step p{font-size:11px;color:var(--muted);margin:0}
-    .contact{background:linear-gradient(135deg,#101722,#0d0d0d 60%);border-top:1px solid #283448}.contact-inner{text-align:center;max-width:760px;margin:auto}.contact h2{font-size:clamp(35px,5vw,55px);line-height:1.08;margin:14px 0}.contact p{color:#b3bac5}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:27px}.contact-detail{margin-top:23px;font-size:12px;color:#9ca3af}.contact-detail a{color:#dbeafe;text-decoration:underline;text-underline-offset:3px}
-    footer{padding:30px 0;background:#070707;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font-weight:700;letter-spacing:.18em;display:flex;align-items:center;gap:10px}.footer-brand img{width:38px;height:38px;object-fit:contain;border-radius:8px}.footer-brand small{display:block;font-weight:400;letter-spacing:0;color:#777;margin-top:4px}.footer-contact{text-align:right;font-size:11px;color:#aaa}.legal{border-top:1px solid #222;margin-top:22px;padding-top:15px;text-align:center;color:#666;font-size:9px;letter-spacing:.05em}
-    @media(max-width:900px){.navlinks{gap:14px}.pricing-grid{grid-template-columns:1fr 1fr}.price-card:last-child{grid-column:span 2}.process-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:720px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0c0c0c;padding:20px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu-btn{display:block}.hero{padding:76px 0}.portfolio-grid{grid-template-columns:repeat(2,1fr)}.project.wide{grid-column:span 2}.extras-inner{align-items:flex-start;flex-direction:column}}
-    @media(max-width:520px){.container{width:min(100% - 30px,var(--max))}.topbar{font-size:9px}.hero h1{font-size:43px}.hero p{font-size:14px}.portfolio-grid{grid-template-columns:1fr}.project.wide{grid-column:auto}.project.wide .project-image{aspect-ratio:1.15}.pricing-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.process-grid{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.footer-contact{text-align:left}.contact-actions .btn{width:100%}.price-card{padding:22px}}
-  </style>
-
-  <style id="qwen-inspired-refresh">
-    :root{--bg:#050d1a;--panel:#0b1a2e;--text:#f2f8ff;--muted:#93aac0;--line:rgba(140,200,240,.14);--blue:#5ee5ff;--max:1200px}
-    html{scroll-behavior:smooth}
-    body{background:radial-gradient(ellipse at 85% 4%,rgba(47,139,255,.20),transparent 36%),radial-gradient(ellipse at 5% 65%,rgba(15,212,212,.08),transparent 32%),#050d1a;color:#f2f8ff;font-family:'Manrope',sans-serif}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.28;background-image:linear-gradient(rgba(120,180,230,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(120,180,230,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 0%,black,transparent 75%)}
-    .serif,h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
-    .topbar{background:rgba(7,22,40,.92);color:#bdeeff;border-bottom:1px solid rgba(94,229,255,.18);letter-spacing:.12em}
-    .topbar a{color:#5ee5ff}
-    header{background:rgba(5,13,26,.82);border-bottom:1px solid rgba(140,200,240,.12)}
-    .brand img{filter:drop-shadow(0 0 15px rgba(94,229,255,.32))}
-    .brand span span{color:#5ee5ff}
-    .navlinks{color:#b7cbe0}.navlinks a:hover{color:#5ee5ff}.nav-cta{border-color:rgba(94,229,255,.35);border-radius:10px;background:rgba(94,229,255,.05)}
-    .hero{position:relative;isolation:isolate;overflow:hidden;padding:125px 0 105px;background:linear-gradient(90deg,rgba(5,13,26,.98) 0%,rgba(5,13,26,.92) 48%,rgba(5,13,26,.45) 100%),url('../assets/samples/serum-hero.webp') no-repeat 88% center/auto 92%,radial-gradient(ellipse at 80% 20%,rgba(47,139,255,.2),transparent 42%),#050d1a}
-    .hero .container{position:relative;z-index:1}.hero h1{font-size:clamp(44px,6.5vw,78px);letter-spacing:-.045em;max-width:800px}.hero h1 em{color:#5ee5ff}.hero p{color:#b2c7da;max-width:620px;font-size:16px}.eyebrow{color:#5ee5ff;letter-spacing:.2em}.hero-note{color:#829bb2}
-    .btn{border-radius:11px;letter-spacing:.04em}.btn-primary{background:linear-gradient(115deg,#5ee5ff,#2f8bff);color:#04101f;box-shadow:0 10px 30px rgba(47,139,255,.25)}.btn-primary:hover{background:linear-gradient(115deg,#8ceeff,#5ca7ff);color:#04101f}.btn-outline{border:1px solid rgba(94,229,255,.35);background:rgba(94,229,255,.04);color:#eaf8ff}.btn-outline:hover{border-color:#5ee5ff;color:#5ee5ff}
-    .trustline{border-color:rgba(140,200,240,.14);background:rgba(9,20,38,.48);color:#93aac0}
-    section{scroll-margin-top:88px}.section-head h2{letter-spacing:-.035em}.section-head p{color:#93aac0}
-    .project,.step{background:linear-gradient(160deg,rgba(14,33,56,.82),rgba(8,20,38,.78));border:1px solid rgba(140,200,240,.14);border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.18)}
-    .project:hover{border-color:rgba(94,229,255,.42);transform:translateY(-4px);transition:.3s}.project-image{background:#0b1a2e}.project h3,.video-caption h3{font-family:'Space Grotesk',sans-serif}.project p{color:#9ab0c5}.tag{background:rgba(94,229,255,.09);color:#8cecff;border:1px solid rgba(94,229,255,.16);border-radius:100px}
-    .video-frame{border-radius:13px;overflow:hidden}.video-project{background:linear-gradient(160deg,rgba(14,33,56,.82),rgba(8,20,38,.78));border:1px solid rgba(140,200,240,.14);border-radius:16px;padding:12px}.video-caption{padding:16px 5px 5px}
-    .offer{background:radial-gradient(ellipse at 50% 0%,rgba(47,139,255,.11),transparent 58%),rgba(8,20,38,.68);border-color:rgba(140,200,240,.14)}
-    .price-card{background:linear-gradient(165deg,rgba(16,37,63,.82),rgba(8,18,33,.82));border:1px solid rgba(140,200,240,.16);border-radius:18px;box-shadow:0 18px 45px rgba(0,0,0,.18)}
-    .price-card.featured{border:1px solid #5ee5ff;box-shadow:0 0 55px rgba(94,229,255,.12)}.card-kicker,.market-label{color:#5ee5ff}.price{font-family:'Space Grotesk',sans-serif;color:#f2f8ff}.price-row{border-color:rgba(140,200,240,.16)}.price-card li{border-color:rgba(140,200,240,.1);color:#c3d6e8}.price-card li:before{color:#5ee5ff}.promo-note{color:#8cecff}.promo-strip{border:1px solid rgba(94,229,255,.2);background:rgba(94,229,255,.05);border-radius:12px;color:#c9e9f6}.fineprint{color:#829bb2}
-    .extras{background:rgba(8,20,38,.5)}.extras h3{font-family:'Space Grotesk',sans-serif}.extra-tags span{border-color:rgba(140,200,240,.18);border-radius:9px;background:rgba(94,229,255,.035);color:#c3d6e8}
-    .step{border-radius:15px}.step .num{color:#5ee5ff}.step h3{font-family:'Space Grotesk',sans-serif;color:#f2f8ff}.step p{color:#9ab0c5}
-    .contact{background:radial-gradient(ellipse at 50% 0%,rgba(47,139,255,.18),transparent 65%),rgba(8,18,33,.85);border-color:rgba(94,229,255,.2)}.contact h2{font-family:'Space Grotesk',sans-serif}.contact p,.contact-detail{color:#a8bfd3}.contact-detail a{color:#8cecff}
-    footer{background:rgba(5,11,20,.82);border-color:rgba(140,200,240,.14)}.legal{border-color:rgba(140,200,240,.12);color:#718ba2}
-    @media(max-width:720px){.hero{padding:90px 0 78px;background:linear-gradient(90deg,rgba(5,13,26,.96),rgba(5,13,26,.84)),url('../assets/samples/serum-hero.webp') no-repeat 75% center/cover,#050d1a}.hero h1{font-size:clamp(40px,12vw,56px)}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050d1a">
+<meta name="description" content="JNR Studio — premium product imagery and cinematic visuals. Remote-first production for brands in Indonesia and worldwide. Made to sell.">
+<title>JNR Studio — Product Visuals</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="%23061426"/><circle cx="32" cy="32" r="21" fill="none" stroke="%235de4ff" stroke-width="4"/><path d="M32 11 L43 32 L32 32Z" fill="%235de4ff"/><path d="M50 22 L39 43 L33 33Z" fill="%232f7bff"/><path d="M50 42 L26 42 L32 32Z" fill="%23f5c26b"/><path d="M32 53 L21 32 L32 32Z" fill="%235de4ff"/><path d="M14 42 L25 21 L31 31Z" fill="%232f7bff"/><path d="M14 22 L38 22 L32 32Z" fill="%23f5c26b"/></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --bg:#050d1a; --bg2:#081527; --panel:#0a1c30; --panel2:#0d2238; --line:rgba(140,205,240,.16);
+  --text:#eef7ff; --muted:#9db4c9; --dim:#6f8aa3;
+  --cyan:#5de4ff; --blue:#2f7bff; --violet:#8b7bff; --gold:#f5c26b; --amber:#ffab4a; --rose:#ff6f9c;
+  --ok:#35d99b; --warn:#ffc35c; --danger:#ff6b6b; --info:#5de4ff;
+  --glow:rgba(53,190,255,.22);
+  --disp:'Sora',Inter,system-ui,sans-serif; --body:'Inter',system-ui,-apple-system,sans-serif; --serif:'Fraunces',Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1); --nav-h:76px; --acc:var(--cyan);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.65;overflow-x:hidden}
+::selection{background:var(--cyan);color:#04121f}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+button{font-family:inherit}
+h1,h2,h3,h4{font-family:var(--disp);margin:0;letter-spacing:-.03em}
+p{margin:0}
+section{scroll-margin-top:calc(var(--nav-h) + 18px)}
+/* scrollbar in our own language */
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#04090f}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#1c4f74,#123a5e);border-radius:8px;border:2px solid #04090f}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--cyan),var(--blue))}
+*{scrollbar-width:thin;scrollbar-color:#1c4f74 #04090f}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+/* ============ AMBIENT LAYERS ============ */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;transition:background-color 1.6s ease}
+.blob.b1{width:56vw;height:56vw;top:-22vw;left:-14vw;background:#123a5e;animation:drift1 26s ease-in-out infinite alternate}
+.blob.b2{width:44vw;height:44vw;top:22vh;right:-18vw;background:#0b2a4a;animation:drift2 32s ease-in-out infinite alternate}
+.blob.b3{width:34vw;height:34vw;bottom:-16vw;left:24vw;background:#0a2036;animation:drift1 38s ease-in-out infinite alternate-reverse}
+@keyframes drift1{to{transform:translate(6vw,5vh) scale(1.08)}}
+@keyframes drift2{to{transform:translate(-5vw,-6vh) scale(1.12)}}
+.grain{position:fixed;inset:-40px;z-index:3;pointer-events:none;opacity:.05;background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="240" height="240" filter="url(%23n)" opacity="0.9"/></svg>')}
+main,footer,header{position:relative;z-index:2}
+/* ============ UTILITIES ============ */
+.wrap{width:min(1240px,calc(100% - 44px));margin:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--acc)}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--acc);opacity:.8}
+.sec{padding:110px 0;position:relative}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:34px;position:relative}
+.sec-head h2{font-size:clamp(34px,4.6vw,58px);line-height:1.04;font-weight:700;margin-top:14px}
+.sec-head h2 em{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--acc);letter-spacing:-.02em}
+.sec-head .lead{max-width:430px;color:var(--muted);font-size:13.5px;line-height:1.85}
+.sec-idx{position:absolute;right:0;top:-14px;font-family:var(--disp);font-weight:800;font-size:13px;letter-spacing:.3em;color:var(--dim);opacity:.55}
+.dot{color:var(--acc)}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(10,28,48,.6);padding:8px 14px;border-radius:100px;font-size:11.5px;color:#c7dcec;letter-spacing:.02em}
+.chip svg{width:13px;height:13px;stroke:var(--ok);flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:8px;font-family:var(--disp);font-size:12.5px;font-weight:700;letter-spacing:.05em;border:1px solid var(--line);cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s,filter .3s,border-color .3s,color .3s;background:transparent;color:var(--text)}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:linear-gradient(110deg,#3fd4f5,#2f7bff);color:#041323;border:0;box-shadow:0 10px 34px rgba(38,160,255,.28)}
+.btn.primary:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 16px 44px rgba(38,160,255,.4)}
+.btn.gold{background:linear-gradient(110deg,var(--gold),var(--amber));color:#241302;border:0;box-shadow:0 10px 34px rgba(255,171,74,.24)}
+.btn.gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+.btn .ar{transition:transform .3s var(--ease)}
+.btn:hover .ar{transform:translate(2px,-2px)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+/* ============ NAV ============ */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));z-index:60}
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:55;display:flex;align-items:center;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(5,12,22,.82);backdrop-filter:blur(16px);border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand svg{width:42px;height:42px}
+.brand b{font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.16em}
+.brand small{display:block;font-size:8.5px;letter-spacing:.34em;color:var(--cyan);font-weight:600;margin-top:1px}
+.navlinks{display:flex;gap:4px;align-items:center}
+.navlinks a{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);padding:9px 13px;border-radius:7px;position:relative;transition:color .3s}
+.navlinks a:hover{color:var(--text)}
+.navlinks a.act{color:var(--cyan)}
+.navlinks a.act::after{content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--blue))}
+.nav-right{display:flex;align-items:center;gap:12px}
+.lang{display:none;border:1px solid var(--line);border-radius:100px;padding:3px;background:rgba(8,20,36,.7)}
+.lang button{border:0;background:transparent;color:var(--dim);font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:5px 11px;border-radius:100px;cursor:pointer;transition:.3s}
+.lang button.act{background:linear-gradient(110deg,#3fd4f5,#2f7bff);color:#041323}
+.nav .btn{padding:11px 18px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:rgba(8,20,36,.7);cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--cyan);border-radius:2px;transition:.35s var(--ease)}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:25px}
+.burger.x span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.x span:nth-child(2){top:21px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:54;background:rgba(4,10,18,.94);backdrop-filter:blur(18px);display:none;padding:calc(var(--nav-h) + 26px) 26px 30px;overflow-y:auto}
+.menu.open{display:block}
+.menu a.mlink{display:flex;justify-content:space-between;align-items:center;font-family:var(--disp);font-size:26px;font-weight:700;padding:15px 4px;border-bottom:1px solid var(--line);color:var(--text);opacity:0;transform:translateY(14px);animation:mIn .5s var(--ease) forwards;animation-delay:var(--d)}
+.menu a.mlink small{font-size:10px;color:var(--dim);letter-spacing:.24em}
+@keyframes mIn{to{opacity:1;transform:none}}
+.menu .btn{width:100%;margin-top:22px}
+/* ============ HERO ============ */
+.hero{padding:calc(var(--nav-h) + 58px) 0 0;position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:center}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center}
+.hero .badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(245,194,107,.4);background:rgba(245,194,107,.08);color:var(--gold);font-size:11px;font-weight:600;letter-spacing:.1em;padding:8px 15px;border-radius:100px;text-transform:uppercase}
+.hero .badge i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+.hero h1{font-size:clamp(46px,7vw,92px);line-height:.99;font-weight:800;margin:26px 0 22px;letter-spacing:-.045em}
+.hero h1 .em{display:block;font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.02em;background:linear-gradient(100deg,#f4fbff 0%,#69e5ff 45%,#4796ff 78%,#8b7bff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:540px;color:var(--muted);font-size:15.5px;line-height:1.85}
+.hero .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.hero .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+[data-stag]{opacity:0;transform:translateY(24px);animation:stag .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes stag{to{opacity:1;transform:none}}
+.hero-visual{position:relative}
+.orbit{position:absolute;inset:-8%;border:1px dashed rgba(93,228,255,.14);border-radius:50%;animation:spin 60s linear infinite;pointer-events:none}
+.orbit.o2{inset:-16%;border-color:rgba(139,123,255,.1);animation-duration:90s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frame{position:relative;border:1px solid rgba(120,210,255,.24);border-radius:18px;background:linear-gradient(160deg,rgba(16,42,70,.85),rgba(6,15,28,.95));padding:13px;box-shadow:0 40px 110px rgba(0,0,0,.55),0 0 70px var(--glow)}
+.frame::before,.frame::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--cyan);opacity:.7}
+.frame::before{top:-7px;left:-7px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.frame::after{bottom:-7px;right:-7px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.frame-bar{display:flex;align-items:center;justify-content:space-between;padding:4px 6px 12px;font-size:9.5px;letter-spacing:.26em;color:var(--dim);font-weight:600}
+.frame-bar .dots{display:flex;gap:5px}
+.frame-bar .dots i{width:7px;height:7px;border-radius:50%;background:#1d3a57}
+.frame-bar .dots i:first-child{background:var(--rose)}.frame-bar .dots i:nth-child(2){background:var(--gold)}.frame-bar .dots i:last-child{background:var(--ok)}
+.frame-bar .rec{display:flex;align-items:center;gap:6px;color:var(--cyan)}
+.frame-bar .rec i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan);animation:pulse 1.6s infinite}
+.frame-art{border-radius:10px;overflow:hidden;position:relative}
+.frame-art svg{width:100%;height:auto}
+.frame-meta{display:flex;justify-content:space-between;padding:12px 6px 3px;font-size:9.5px;letter-spacing:.2em;color:var(--dim);font-weight:600}
+.frame-meta b{color:var(--gold);font-weight:700}
+.float-chip{position:absolute;display:flex;align-items:center;gap:9px;background:rgba(6,17,31,.88);border:1px solid var(--line);backdrop-filter:blur(12px);padding:11px 15px;border-radius:10px;font-size:11px;font-weight:600;color:#d9edfb;box-shadow:0 16px 44px rgba(0,0,0,.4);white-space:nowrap}
+.float-chip svg{width:15px;height:15px;flex:none}
+.fc1{top:9%;left:-9%;animation:bob 7s ease-in-out infinite}
+.fc2{bottom:12%;right:-7%;animation:bob 8.5s ease-in-out 1.2s infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;margin-top:64px}
+.stat b{display:flex;align-items:baseline;font-family:var(--disp);font-size:30px;font-weight:800;color:var(--cyan);letter-spacing:-.03em}
+.stat b i{font-style:normal;font-size:16px;margin-left:2px;color:var(--gold)}
+.stat span{display:block;color:var(--dim);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:5px;font-weight:600}
+.scroll-hint{display:flex;justify-content:center;padding:22px 0 18px;color:var(--dim);font-size:10px;letter-spacing:.3em;text-transform:uppercase;gap:10px;align-items:center}
+.scroll-hint i{width:1px;height:26px;background:linear-gradient(180deg,var(--cyan),transparent);animation:hint 1.8s ease-in-out infinite}
+@keyframes hint{50%{transform:translateY(6px);opacity:.4}}
+/* ============ MARQUEE ============ */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;overflow:hidden;background:rgba(7,17,31,.5)}
+.mq-track{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-track span{font-family:var(--disp);font-weight:700;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:#31506e;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq-track span::after{content:"✦";color:var(--gold);font-size:11px}
+.mq-track span:nth-child(even){color:transparent;-webkit-text-stroke:1px #3f6485}
+/* ============ WORK ============ */
+#work{--acc:var(--cyan)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:6px 0 30px}
+.filters button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(10,28,48,.65);color:#a9bfd1;padding:10px 16px;border-radius:100px;font-size:11.5px;font-weight:600;cursor:pointer;transition:.3s;letter-spacing:.02em}
+.filters button b{font-size:9.5px;background:rgba(93,228,255,.12);color:var(--cyan);padding:2px 7px;border-radius:100px;font-weight:700}
+.filters button:hover{border-color:rgba(93,228,255,.5);color:#dffaff}
+.filters button.act{background:linear-gradient(110deg,rgba(63,212,245,.16),rgba(47,123,255,.16));border-color:var(--cyan);color:#dffaff;box-shadow:0 0 22px rgba(53,190,255,.14)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--panel);border-radius:12px;cursor:zoom-in;transition:transform .5s var(--ease),border-color .4s,box-shadow .4s;margin:0}
+.card:hover{transform:translateY(-5px);border-color:rgba(93,228,255,.5);box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 34px rgba(53,190,255,.1)}
+.card .art{overflow:hidden}
+.card .art svg,.card .art img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .7s var(--ease),filter .7s}
+.card:hover .art svg,.card:hover .art img{transform:scale(1.05);filter:brightness(1.07)}
+.card .tag{position:absolute;top:12px;left:12px;font-size:8.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#0a1a2c;background:linear-gradient(100deg,var(--gold),var(--amber));padding:5px 9px;border-radius:4px}
+.card .zoom{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(5,14,26,.75);border:1px solid var(--line);display:grid;place-items:center;opacity:0;transform:translateY(-6px);transition:.4s var(--ease)}
+.card:hover .zoom{opacity:1;transform:none}
+.card .zoom svg{width:14px;height:14px;stroke:var(--cyan)}
+.card-info{padding:14px 16px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line)}
+.card-info small{display:block;color:var(--cyan);font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:5px;font-weight:700}
+.card-info strong{font-family:var(--disp);font-size:13.5px;font-weight:600;letter-spacing:-.01em}
+.card-info .go{color:var(--dim);font-size:16px;transition:.3s}
+.card:hover .go{color:var(--cyan);transform:translateX(3px)}
+.card.hide{display:none}
+.work-note{margin-top:22px;font-size:11px;color:var(--dim);display:flex;gap:8px;align-items:center}
+.work-note svg{width:13px;height:13px;stroke:var(--gold);flex:none}
+/* ============ LIGHTBOX ============ */
+.lb{position:fixed;inset:0;z-index:100;display:none;background:rgba(2,7,14,.92);backdrop-filter:blur(14px)}
+.lb.open{display:flex;align-items:center;justify-content:center;padding:26px}
+.lb-box{width:min(1060px,100%);max-height:92vh;display:grid;grid-template-columns:1.15fr .85fr;border:1px solid rgba(120,210,255,.25);border-radius:16px;background:linear-gradient(160deg,#0b2036,#060f1d);overflow:hidden;box-shadow:0 60px 160px rgba(0,0,0,.6);animation:lbIn .45s var(--ease)}
+@keyframes lbIn{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.lb-media{position:relative;background:#04090f;display:flex;align-items:center;justify-content:center;min-height:0}
+.lb-media svg,.lb-media img{width:100%;height:100%;max-height:92vh;object-fit:contain}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(5,14,26,.8);color:var(--cyan);font-size:18px;cursor:pointer;transition:.3s;display:grid;place-items:center}
+.lb-nav:hover{border-color:var(--cyan);box-shadow:0 0 20px rgba(53,190,255,.25)}
+.lb-prev{left:14px}.lb-next{right:14px}
+.lb-count{position:absolute;bottom:14px;left:16px;font-size:10px;letter-spacing:.3em;color:var(--dim);font-weight:700}
+.lb-info{padding:30px 28px;overflow-y:auto;display:flex;flex-direction:column;gap:14px}
+.lb-info .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.lb-info h3{font-size:26px;font-weight:700;line-height:1.15}
+.lb-info .brief{color:var(--muted);font-size:13px;line-height:1.85}
+.lb-info .dlabel{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-top:6px}
+.lb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.lb-chips span{border:1px solid var(--line);background:rgba(93,228,255,.06);color:#bfe3f7;font-size:10.5px;padding:6px 11px;border-radius:100px;font-weight:600}
+.lb-info .btn{margin-top:auto;width:100%}
+.lb-close{position:absolute;top:16px;right:16px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(5,14,26,.85);color:#cfe6f7;font-size:20px;cursor:pointer;transition:.3s}
+.lb-close:hover{border-color:var(--rose);color:var(--rose);transform:rotate(90deg)}
+/* ============ TRANSFORM ============ */
+#transform{--acc:var(--gold)}
+.tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tf-copy .bullets{margin-top:26px;display:flex;flex-direction:column;gap:14px}
+.tf-copy .bullets li{display:flex;gap:13px;align-items:flex-start;list-style:none;color:#c7dcec;font-size:13.5px;line-height:1.7}
+.tf-copy .bullets{padding:0}
+.tf-copy .bullets svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--gold)}
+.tf-note{margin-top:22px;font-size:11px;color:var(--dim);line-height:1.7;border-left:2px solid rgba(245,194,107,.4);padding-left:12px}
+.cmp{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(245,194,107,.3);box-shadow:0 34px 90px rgba(0,0,0,.5);aspect-ratio:4/5;touch-action:none;cursor:ew-resize;user-select:none;--pos:52%}
+.cmp .layer{position:absolute;inset:0}
+.cmp .layer svg{width:100%;height:100%}
+.cmp .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.cmp .divider{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:linear-gradient(180deg,var(--gold),var(--cyan));transform:translateX(-1px);box-shadow:0 0 18px rgba(245,194,107,.5)}
+.cmp .grip{position:absolute;top:50%;left:var(--pos);transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:linear-gradient(120deg,var(--gold),var(--amber));display:grid;place-items:center;color:#241302;font-weight:800;font-size:14px;box-shadow:0 8px 26px rgba(0,0,0,.5),0 0 0 5px rgba(245,194,107,.18);cursor:ew-resize;border:0}
+.cmp .lbl{position:absolute;top:14px;font-size:9px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:6px 11px;border-radius:5px;pointer-events:none}
+.cmp .lbl.l{left:14px;background:rgba(20,24,28,.8);color:#cfd4d9;border:1px solid rgba(255,255,255,.2)}
+.cmp .lbl.r{right:14px;background:rgba(36,19,2,.8);color:var(--gold);border:1px solid rgba(245,194,107,.5)}
+.cmp-hint{text-align:center;margin-top:14px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600}
+/* ============ MOTION ============ */
+#motion{--acc:var(--violet)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vcard{border:1px solid var(--line);background:linear-gradient(165deg,#0b1e33,#071223);border-radius:12px;padding:12px;transition:transform .5s var(--ease),border-color .4s}
+.vcard:hover{transform:translateY(-5px);border-color:rgba(139,123,255,.5)}
+.vcard .vwrap{border-radius:8px;overflow:hidden;position:relative;background:#04090f}
+.vcard .vwrap svg{width:100%;height:auto}
+.vcard .loop{position:absolute;top:10px;left:10px;display:flex;align-items:center;gap:6px;font-size:8.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#cfc7ff;background:rgba(20,14,44,.8);border:1px solid rgba(139,123,255,.4);padding:5px 9px;border-radius:4px}
+.vcard .loop i{width:6px;height:6px;border-radius:50%;background:var(--violet);box-shadow:0 0 8px var(--violet);animation:pulse 1.8s infinite}
+.vfoot{display:flex;justify-content:space-between;align-items:center;padding:13px 5px 3px;gap:10px}
+.vfoot h3{font-size:13.5px;font-weight:600}
+.vfoot p{font-size:10px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase;margin-top:3px;font-weight:600}
+.vplay{width:38px;height:38px;flex:none;border-radius:50%;border:1px solid rgba(139,123,255,.45);background:rgba(139,123,255,.1);color:var(--violet);cursor:pointer;display:grid;place-items:center;transition:.3s}
+.vplay:hover{background:rgba(139,123,255,.22);box-shadow:0 0 18px rgba(139,123,255,.3)}
+.vplay svg{width:14px;height:14px;fill:currentColor}
+/* ============ SERVICES ============ */
+#services{--acc:var(--blue)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{position:relative;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,rgba(16,45,73,.7),rgba(7,18,32,.92));padding:28px 26px;overflow:hidden;transition:transform .5s var(--ease),border-color .4s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(47,123,255,.55)}
+.svc::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue));opacity:.85}
+.svc:nth-child(2)::before{background:linear-gradient(90deg,var(--violet),var(--rose))}
+.svc:nth-child(3)::before{background:linear-gradient(90deg,var(--gold),var(--amber))}
+.svc .num{font-family:var(--disp);font-size:11px;font-weight:800;letter-spacing:.26em;color:var(--dim)}
+.svc h3{font-size:21px;font-weight:700;margin:14px 0 10px}
+.svc p{color:var(--muted);font-size:13px;line-height:1.8;min-height:88px}
+.svc .mini{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;color:#bfe3f7;display:flex;gap:8px;align-items:center}
+.svc .mini svg{width:14px;height:14px;stroke:var(--ok);flex:none}
+.svc a.slink{display:inline-flex;gap:7px;align-items:center;margin-top:16px;font-size:11.5px;font-weight:700;color:var(--cyan);letter-spacing:.06em}
+.svc a.slink:hover{text-decoration:underline}
+/* ============ PROCESS ============ */
+#process{--acc:#2fd6b5}
+.pr-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.pr-sticky{position:sticky;top:calc(var(--nav-h) + 30px)}
+.pr-sticky .lead{color:var(--muted);font-size:13.5px;line-height:1.85;margin-top:18px;max-width:400px}
+.pr-sticky .chip{margin-top:24px}
+.steps{position:relative;padding-left:44px}
+.steps .rail{position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:rgba(47,214,181,.14);border-radius:2px}
+.steps .rail i{position:absolute;top:0;left:0;width:100%;height:0;background:linear-gradient(180deg,#2fd6b5,var(--cyan));border-radius:2px;box-shadow:0 0 12px rgba(47,214,181,.5)}
+.step{position:relative;padding:0 0 40px}
+.step:last-child{padding-bottom:0}
+.step .node{position:absolute;left:-44px;top:0;width:32px;height:32px;border-radius:50%;background:#0a1c30;border:1px solid rgba(47,214,181,.45);display:grid;place-items:center;font-family:var(--disp);font-size:11px;font-weight:800;color:#2fd6b5}
+.step .who{display:inline-block;font-size:8.5px;font-weight:800;letter-spacing:.22em;color:#0a1a2c;background:linear-gradient(100deg,#2fd6b5,#5de4ff);padding:4px 9px;border-radius:4px;margin-bottom:9px}
+.step h3{font-size:18px;font-weight:700;margin-bottom:7px}
+.step p{color:var(--muted);font-size:13px;line-height:1.8;max-width:480px}
+/* ============ PRICING ============ */
+#pricing{--acc:var(--gold);background:linear-gradient(180deg,rgba(30,22,8,.16),rgba(5,13,26,0) 30%,rgba(5,13,26,0) 70%,rgba(30,22,8,.12));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.market-row{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.market{display:none;border:1px solid rgba(245,194,107,.35);border-radius:100px;padding:4px;background:rgba(20,16,8,.5)}
+.market button{border:0;background:transparent;color:var(--dim);font-family:var(--disp);font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:9px 18px;border-radius:100px;cursor:pointer;transition:.3s;display:flex;gap:8px;align-items:center}
+.market button i{width:7px;height:7px;border-radius:50%;background:#3a4a5c;transition:.3s}
+.market button.act{background:linear-gradient(110deg,var(--gold),var(--amber));color:#241302}
+.market button.act i{background:#241302}
+.pay-note{font-size:11.5px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.pay-note svg{width:14px;height:14px;stroke:var(--ok);flex:none}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.pkg{position:relative;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,rgba(16,45,73,.85),rgba(7,18,32,.96));padding:28px 26px;display:flex;flex-direction:column;transition:transform .5s var(--ease),border-color .4s,box-shadow .4s}
+.pkg:hover{transform:translateY(-6px);border-color:rgba(245,194,107,.4)}
+.pkg.feat{border-color:rgba(245,194,107,.65);box-shadow:0 0 54px rgba(255,171,74,.12);background:linear-gradient(160deg,rgba(40,32,14,.6),rgba(8,17,30,.97))}
+.pkg .ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(100deg,var(--gold),var(--amber));color:#241302;font-family:var(--disp);font-size:9.5px;font-weight:800;letter-spacing:.2em;padding:6px 15px;border-radius:100px;white-space:nowrap;box-shadow:0 8px 22px rgba(255,171,74,.3)}
+.pkg .tag{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);font-weight:700}
+.pkg.feat .tag{color:var(--gold)}
+.pkg h3{font-size:22px;font-weight:700;margin:12px 0 8px}
+.pkg .desc{color:var(--muted);font-size:12.5px;line-height:1.75;min-height:52px}
+.pkg .promo{display:inline-block;align-self:flex-start;color:#241302;background:linear-gradient(100deg,var(--gold),var(--amber));padding:4px 10px;border-radius:4px;font-size:8.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:16px 0 10px}
+.price{display:flex;align-items:baseline;gap:12px;padding:6px 0 16px;border-bottom:1px solid var(--line)}
+.price .was{color:#7d92a6;text-decoration:line-through;font-size:14px;font-weight:500}
+.price .now{font-family:var(--disp);color:var(--gold);font-size:32px;font-weight:800;letter-spacing:-.03em}
+.price .per{font-size:10px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.pkg ul{list-style:none;padding:0;margin:16px 0 24px;color:#c7d8e7;font-size:12.5px;line-height:1.7;flex:1}
+.pkg li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.045);display:flex;gap:10px;align-items:flex-start}
+.pkg li svg{width:13px;height:13px;stroke:var(--ok);flex:none;margin-top:4px}
+.pkg .btn{width:100%}
+.price-disc{font-size:11px;color:#8ca4ba;line-height:1.85;margin-top:26px;max-width:900px}
+/* ============ STANDARDS ============ */
+#standards{--acc:var(--ok)}
+.std-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.std{border:1px solid var(--line);border-radius:14px;background:rgba(10,28,48,.55);padding:26px;transition:border-color .4s,transform .5s var(--ease)}
+.std:hover{border-color:rgba(53,217,155,.4);transform:translateY(-4px)}
+.std .ic{width:42px;height:42px;border-radius:11px;background:rgba(53,217,155,.1);border:1px solid rgba(53,217,155,.3);display:grid;place-items:center;margin-bottom:16px}
+.std .ic svg{width:19px;height:19px;stroke:var(--ok)}
+.std h3{font-size:16.5px;font-weight:700;margin-bottom:9px}
+.std p{color:var(--muted);font-size:12.5px;line-height:1.85}
+/* ============ FAQ ============ */
+#faq{--acc:var(--cyan)}
+.faq-list{max-width:820px}
+.faq{border:1px solid var(--line);border-radius:12px;background:rgba(10,28,48,.5);margin-bottom:12px;overflow:hidden;transition:border-color .3s}
+.faq.open{border-color:rgba(93,228,255,.45)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;color:var(--text);font-family:var(--disp);font-size:14.5px;font-weight:600;text-align:left;padding:19px 22px;cursor:pointer;letter-spacing:-.01em}
+.faq-q .fx{width:26px;height:26px;flex:none;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--cyan);font-size:15px;transition:transform .4s var(--ease),background .3s}
+.faq.open .fx{transform:rotate(45deg);background:rgba(93,228,255,.12)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.faq.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 22px 20px;color:var(--muted);font-size:13px;line-height:1.85;max-width:700px}
+/* ============ CONTACT ============ */
+#contact{--acc:var(--cyan)}
+.ct-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+.ct-info h2{font-size:clamp(34px,4.4vw,54px);line-height:1.05;font-weight:700;margin:14px 0 18px}
+.ct-info h2 em{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--cyan)}
+.ct-info .lead{color:var(--muted);font-size:13.5px;line-height:1.85;max-width:460px}
+.direct{margin-top:28px;display:flex;flex-direction:column;gap:11px;max-width:420px}
+.direct .dlabel{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-bottom:2px}
+.dbtn{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:12px;background:rgba(10,28,48,.6);padding:15px 18px;transition:.35s var(--ease)}
+.dbtn:hover{transform:translateX(5px);border-color:rgba(93,228,255,.5);background:rgba(16,42,70,.7)}
+.dbtn .di{width:40px;height:40px;flex:none;border-radius:10px;display:grid;place-items:center}
+.dbtn .di svg{width:19px;height:19px}
+.dbtn.wa .di{background:rgba(53,217,155,.12);border:1px solid rgba(53,217,155,.35)}
+.dbtn.wa .di svg{fill:var(--ok)}
+.dbtn.em .di{background:rgba(93,228,255,.1);border:1px solid rgba(93,228,255,.35)}
+.dbtn.em .di svg{stroke:var(--cyan)}
+.dbtn.ig .di{background:rgba(255,111,156,.1);border:1px solid rgba(255,111,156,.35)}
+.dbtn.ig .di svg{stroke:var(--rose)}
+.dbtn b{font-family:var(--disp);font-size:13.5px;font-weight:700;display:block}
+.dbtn small{color:var(--dim);font-size:11px}
+.dbtn .ar{margin-left:auto;color:var(--dim)}
+.ct-loc{margin-top:22px;font-size:11px;color:var(--dim);display:flex;align-items:center;gap:8px}
+.ct-loc svg{width:13px;height:13px;stroke:var(--gold)}
+.brief{border:1px solid rgba(93,228,255,.3);border-radius:18px;background:linear-gradient(165deg,rgba(14,38,64,.85),rgba(6,14,26,.96));padding:30px;box-shadow:0 34px 90px rgba(0,0,0,.45),0 0 54px rgba(53,190,255,.07)}
+.brief h3{font-size:19px;font-weight:700;display:flex;align-items:center;gap:11px}
+.brief h3 svg{width:19px;height:19px;stroke:var(--cyan)}
+.brief .bhint{font-size:11.5px;color:var(--dim);margin:7px 0 22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.field label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{background:#081627;border:1px solid var(--line);border-radius:9px;color:var(--text);font-family:var(--body);font-size:13.5px;padding:12px 14px;transition:border-color .3s,box-shadow .3s;width:100%}
+.field textarea{resize:vertical;min-height:84px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(93,228,255,.12)}
+.field select{appearance:none;background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5" fill="none" stroke="%235de4ff" stroke-width="2" stroke-linecap="round"/></svg>');background-repeat:no-repeat;background-position:right 14px center;cursor:pointer}
+.field.err input,.field.err select{border-color:var(--danger);box-shadow:0 0 0 3px rgba(255,107,107,.12)}
+.field .fmsg{font-size:10.5px;color:var(--danger);display:none}
+.field.err .fmsg{display:block}
+.preview{border:1px dashed rgba(93,228,255,.35);border-radius:12px;background:rgba(4,12,22,.7);padding:15px 17px;margin:6px 0 18px}
+.preview .plabel{font-size:9px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);display:flex;gap:7px;align-items:center;margin-bottom:9px}
+.preview .plabel i{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.preview pre{margin:0;font-family:var(--body);font-size:12px;color:#c7dcec;line-height:1.75;white-space:pre-wrap;word-break:break-word;max-height:170px;overflow-y:auto}
+.brief .actions{display:flex;gap:11px;flex-wrap:wrap}
+.brief .actions .btn{flex:1;min-width:150px}
+.brief .alt{display:flex;gap:14px;margin-top:14px;justify-content:center}
+.brief .alt button,.brief .alt a{background:none;border:0;color:var(--dim);font-size:11.5px;font-weight:600;cursor:pointer;display:flex;gap:6px;align-items:center;transition:color .3s;padding:4px}
+.brief .alt button:hover,.brief .alt a:hover{color:var(--cyan)}
+.brief .alt svg{width:13px;height:13px;stroke:currentColor}
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px 0 30px}
+.ft-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px;padding-bottom:38px;border-bottom:1px solid var(--line)}
+.ft-brand p{color:var(--muted);font-size:12.5px;line-height:1.8;margin-top:14px;max-width:340px}
+.ft-col h4{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-bottom:16px;font-weight:700}
+.ft-col a{display:block;color:var(--muted);font-size:13px;padding:5px 0;transition:color .3s}
+.ft-col a:hover{color:var(--cyan)}
+.ft-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:24px;font-size:10.5px;color:var(--dim);line-height:1.8}
+.ft-bottom .disc{max-width:640px}
+/* ============ TOAST / TOTOP ============ */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);z-index:120;background:rgba(8,22,38,.95);border:1px solid rgba(53,217,155,.5);color:#d9f7ec;font-size:12.5px;font-weight:600;padding:13px 22px;border-radius:100px;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 26px rgba(53,217,155,.15);transition:transform .5s var(--ease),opacity .5s;opacity:0;display:flex;gap:9px;align-items:center;max-width:calc(100vw - 40px);text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.toast.warn{border-color:rgba(255,195,92,.55);color:#ffe9c4}
+.totop{position:fixed;right:22px;bottom:22px;z-index:70;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(8,22,38,.9);color:var(--cyan);font-size:17px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:.4s var(--ease);backdrop-filter:blur(10px)}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop:hover{border-color:var(--cyan);box-shadow:0 0 22px rgba(53,190,255,.3)}
+/* ============ RESPONSIVE ============ */
+@media(max-width:1080px){
+  .hero-grid{gap:36px}.gallery{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:1fr;max-width:560px;margin:auto}
+  .pkg.feat{order:-1}
+  .svc-grid{grid-template-columns:1fr;max-width:600px}
+  .svc p{min-height:0}
+  .pr-grid{grid-template-columns:1fr;gap:40px}.pr-sticky{position:static}
+  .vgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:920px){
+  .navlinks{display:none}.burger{display:block}
+  .nav .btn.cta{display:none}
+  .hero{min-height:0;padding-top:calc(var(--nav-h) + 40px)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:520px;margin:8px auto 0;width:100%}
+  .fc1{left:-4px;top:-16px}.fc2{right:-4px;bottom:-14px}
+  .tf-grid,.ct-grid{grid-template-columns:1fr;gap:40px}
+  .cmp{max-width:480px;margin:auto;width:100%}
+  .vgrid{grid-template-columns:1fr;max-width:480px;margin:auto}
+  .sec-head{display:block}.sec-head .lead{margin-top:16px}
+  .lb-box{grid-template-columns:1fr;max-height:94vh;overflow-y:auto}
+  .lb-media svg{max-height:56vh}
+  .lb-info{overflow:visible}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .sec{padding:74px 0}
+  .wrap{width:calc(100% - 32px)}
+  .stats{grid-template-columns:repeat(2,1fr);gap:22px}
+  .gallery{grid-template-columns:1fr;max-width:420px;margin:auto}
+  .std-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .float-chip{font-size:10px;padding:9px 12px}
+  .ft-grid{grid-template-columns:1fr}
+  .hero .actions .btn{flex:1;justify-content:center}
+  .brief{padding:22px}
+  .lb.open{padding:12px}
+  .market-row{flex-direction:column;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+  .rv,[data-stag]{opacity:1;transform:none}
+  .mq-track{animation:none;flex-wrap:wrap;width:auto}
+}
+</style>
 </head>
 <body>
-  <div class="topbar">JNR STUDIO · PRODUKSI VISUAL PRODUK REMOTE · <a href="#pricing">LIHAT PAKET</a></div>
-  <header><div class="container nav">
-    <a class="brand" href="#home" aria-label="JNR Studio home"><img src="../assets/brand/jnr-logo.webp" alt="JNR monogram"><span>JNR<span>.</span> STUDIO</span></a>
-    <nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#work">Portofolio></a><a href="#digital-demo">Demo Website></a><a href="#pricing">Harga></a><a href="#process">Proses></a><a href="#contact">Kontak></a></nav>
-    <div style="display:flex;align-items:center;gap:12px"><a class="nav-cta" href="#contact">Mulai Proyek></a><button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button></div>
-  </div></header>
-  <main>
-    <section class="hero" id="home"><div class="container"><div class="eyebrow">Produksi visual produk berbantuan AI></div><h1 class="serif">Visual Produk.<br><em>Dibuat untuk Menjual.</em>></h1><p>Kami membantu brand menampilkan produk melalui visual yang terarah dan konsisten — untuk halaman produk, campaign, dan media sosial.></p><div class="hero-actions"><a class="btn btn-primary" href="#work">Lihat Portofolio></a><a class="btn btn-outline" href="#pricing">Lihat Paket></a></div><div class="hero-note">Portofolio konsep JNR Studio. Proyek demonstrasi adalah konsep berbantuan AI, bukan pekerjaan pesanan klien.></div></div></section>
-    <div class="trustline">Fotografi produk · Video produk sinematik · Produksi remote></div>
-    <section id="work"><div class="container"><div class="section-head"><div class="eyebrow">Pilihan proyek konsep></div><h2 class="serif">Eksplorasi visual untuk berbagai produk.></h2><p>Pilihan konsep visual berbantuan AI yang menunjukkan berbagai mood, gaya pencahayaan, dan pendekatan presentasi produk.></p></div>
-      <div class="portfolio-grid">
-        <article class="project"><div class="project-image"><img src="../assets/samples/serum-hero.webp" alt="Skincare serum visual concept" loading="lazy"></div><h3>Botanical Serum</h3><p>Beauty & Skincare · Konsep Visual Produk></p><span class="tag">AI-assisted concept</span></article>
-        <article class="project"><div class="project-image"><img src="../assets/samples/perfume-amber.webp" alt="Amber perfume visual concept" loading="lazy"></div><h3>Amber Atelier</h3><p>Parfum · Visual Produk Editorial></p><span class="tag">AI-assisted concept</span></article>
-        <article class="project"><div class="project-image"><img src="../assets/samples/coffee-product.webp" alt="Aether Roast coffee product concept" loading="lazy"></div><h3>Aether Roast Co.</h3><p>Specialty Coffee · Product Storytelling></p><span class="tag">AI-assisted concept</span></article>
-        <article class="project"><div class="project-image"><img src="../assets/samples/gold-jewelry.webp" alt="Gold jewelry visual concept" loading="lazy"></div><h3>Golden Form</h3><p>Perhiasan · Visual Campaign Premium></p><span class="tag">AI-assisted concept</span></article>
-        <article class="project wide"><div class="project-image"><img src="../assets/samples/food-hospitality.webp" alt="Food and hospitality product visual concept" loading="lazy"></div><h3>Food & Hospitality</h3><p>Food, Beverage & Hospitality · Visual Menu dan Campaign></p><span class="tag">AI-assisted concept</span></article>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="JNR Studio — home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0a1c30" stroke="#1c4f74" stroke-width="1.5"/><circle cx="32" cy="32" r="21" fill="none" stroke="#5de4ff" stroke-width="3.4"/><path d="M32 11 L43 32 L32 32Z" fill="#5de4ff"/><path d="M50 22 L39 43 L33 33Z" fill="#2f7bff"/><path d="M50 42 L26 42 L32 32Z" fill="#f5c26b"/><path d="M32 53 L21 32 L32 32Z" fill="#5de4ff"/><path d="M14 42 L25 21 L31 31Z" fill="#2f7bff"/><path d="M14 22 L38 22 L32 32Z" fill="#f5c26b"/><circle cx="32" cy="32" r="4.5" fill="#eef7ff"/></svg>
+      <span><b>JNR</b><small>STUDIO</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="#work" data-spy="work" data-i18n="nav_work">Work</a>
+      <a href="#services" data-spy="services" data-i18n="nav_services">Services</a>
+      <a href="#process" data-spy="process" data-i18n="nav_process">Process</a>
+      <a href="#pricing" data-spy="pricing" data-i18n="nav_pricing">Pricing</a>
+      <a href="#faq" data-spy="faq" data-i18n="nav_faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button id="langEn" class="act" type="button">EN</button>
+        <button id="langId" type="button">ID</button>
       </div>
-      <article class="project video-project"><div class="video-frame"><video controls preload="metadata" poster="../assets/samples/serum-hero.webp"><source src="../05_Video/Serum_Product_Video_10s.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="video-caption"><h3>Serum Product Film</h3><p>Konsep video produk pendek · Berbantuan AI></p></div></article>
-      <p class="hero-note" style="text-align:center">Seluruh karya merupakan demonstrasi konsep. Brand fiktif tidak berafiliasi dengan perusahaan nyata.></p>
-    </div></section>
-    <section id="digital-demo"><div class="container"><div class="section-head"><div class="eyebrow">Contoh pengalaman digital></div><h2 class="serif">Contoh layanan di luar visual produk.></h2><p>Lihat demo website brand kopi fiktif ini sebagai contoh pekerjaan landing page dan desain web JNR.></p></div>
-      <article class="project" style="max-width:900px;margin:0 auto;padding:15px"><a href="../Demo-jnr.html" target="_blank" rel="noopener" aria-label="Open Aether Roast Co. website demo"><div class="project-image" style="height:auto;aspect-ratio:16/7"><img src="../assets/samples/coffee-product.webp" alt="Aether Roast Co. website concept preview" loading="lazy"></div><div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:9px 4px 2px"><div><h3 style="margin:8px 0 2px">Aether Roast Co. — Website Demo</h3><p style="margin:0;color:#92929a;font-size:12px">Website satu halaman responsif · Konsep brand fiktif></p></div><span class="btn btn-outline">Buka Demo ↗></span></div></a></article>
-    </div></section>
-    <section class="offer" id="pricing"><div class="container"><div class="section-head"><div class="eyebrow">Layanan visual produk JNR></div><h2 class="serif">Pilih visual yang dibutuhkan produk Anda.></h2><p>Harga perkenalan untuk 10 klien internasional pertama yang terkonfirmasi. Harga Indonesia berlaku untuk proyek lokal.></p></div>
-      <div class="pricing-grid">
-        <article class="price-card"><div class="card-kicker">Visual foto></div><h3>AI Product Photography</h3><div class="card-desc">Paket foto produk yang konsisten untuk e-commerce, website, dan media sosial.></div><div class="price-row"><div class="market-label">Indonesia</div><div class="price">Rp500.000</div></div><ul><li>10 foto produk resolusi tinggi></li><li>1 arahan kreatif></li><li>Maksimal 2 putaran revisi minor></li><li>Estimasi pengerjaan: 1–2 hari kerja></li></ul><a class="btn btn-outline" href="https://wa.me/6285700585687?text=Halo%20JNR%20Studio%2C%20saya%20tertarik%20dengan%20AI%20Product%20Photography." target="_blank" rel="noopener">Pesan Foto Produk></a></article>
-        <article class="price-card featured"><div class="card-kicker">Konten video></div><h3>AI Product Video</h3><div class="card-desc">Video produk sinematik pendek untuk Reels, TikTok, Shorts, dan campaign digital.></div><div class="price-row"><div class="market-label">Indonesia</div><div class="price">Rp1.500.000</div></div><ul><li>1 video produk (15–20 detik)></li><li>Arahan kreatif dan treatment visual></li><li>1 putaran revisi></li><li>Estimasi pengerjaan: 3–4 hari kerja></li></ul><a class="btn btn-primary" href="https://wa.me/6285700585687?text=Halo%20JNR%20Studio%2C%20saya%20tertarik%20dengan%20AI%20Product%20Video." target="_blank" rel="noopener">Pesan Video Produk></a></article>
-        <article class="price-card"><div class="card-kicker">Paket visual lengkap></div><h3>Photo + Video Bundle</h3><div class="card-desc">Paket foto dan video yang selaras untuk peluncuran produk atau campaign.></div><div class="price-row"><div class="market-label">Indonesia</div><div class="price">Rp1.800.000</div></div><ul><li>10 foto produk resolusi tinggi></li><li>1 video produk (15–20 detik)></li><li>Arahan kreatif yang selaras></li><li>Jadwal disepakati setelah brief></li></ul><a class="btn btn-outline" href="https://wa.me/6285700585687?text=Halo%20JNR%20Studio%2C%20saya%20tertarik%20dengan%20Photo%20%2B%20Video%20Bundle." target="_blank" rel="noopener">Pesan Paket Bundle></a></article>
+      <a class="btn primary cta" href="#contact"><span data-i18n="nav_cta">Start a project</span> <span class="ar">↗</span></a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <a class="mlink" style="--d:.05s" href="#work"><span data-i18n="nav_work">Work</span><small>01</small></a>
+  <a class="mlink" style="--d:.1s" href="#transform"><span data-i18n="m_difference">The difference</span><small>02</small></a>
+  <a class="mlink" style="--d:.15s" href="#motion"><span data-i18n="m_motion">Motion</span><small>03</small></a>
+  <a class="mlink" style="--d:.2s" href="#services"><span data-i18n="nav_services">Services</span><small>04</small></a>
+  <a class="mlink" style="--d:.25s" href="#process"><span data-i18n="nav_process">Process</span><small>05</small></a>
+  <a class="mlink" style="--d:.3s" href="#pricing"><span data-i18n="nav_pricing">Pricing</span><small>06</small></a>
+  <a class="mlink" style="--d:.35s" href="#faq"><span data-i18n="nav_faq">FAQ</span><small>07</small></a>
+  <a class="btn primary mlink-btn" style="--d:.4s" href="#contact"><span data-i18n="nav_cta">Start a project</span> ↗</a>
+</div>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero" data-g1="#123a5e" data-g2="#0b2a4a">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge" data-stag style="--d:.05s"><i></i><span data-i18n="hero_badge">Now booking · Launch offer live</span></span>
+        <h1 data-stag style="--d:.14s"><span data-i18n="hero_t1">Make products</span><span class="em" data-i18n="hero_t2">impossible to ignore.</span></h1>
+        <p class="sub" data-stag style="--d:.24s" data-i18n="hero_sub">Premium product imagery and cinematic visuals for brands that want to look distinctive, communicate value — and turn attention into desire.</p>
+        <div class="actions" data-stag style="--d:.34s">
+          <a class="btn primary" href="#work"><span data-i18n="hero_cta1">Explore selected work</span> <span class="ar">↘</span></a>
+          <a class="btn ghost" href="#contact"><span data-i18n="hero_cta2">Start a project</span> <span class="ar">↗</span></a>
+        </div>
+        <div class="chips" data-stag style="--d:.44s">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero_chip1">Remote-first — no shipping</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero_chip2">Indonesia &amp; worldwide</span></span>
+        </div>
       </div>
-      <div class="promo-strip">Penawaran harga perkenalan untuk proyek terpilih. Hubungi JNR untuk konfirmasi jadwal dan ketersediaan.</div>
-      <p class="fineprint" style="text-align:center;max-width:850px;margin:17px auto 0">Scope: satu produk / SKU utama per paket. Klien menyediakan foto referensi produk yang jelas, logo, dan informasi brand. Photoshoot fisik, talent, pengiriman, dan pengelolaan iklan berbayar tidak termasuk. Detail produk diperiksa berdasarkan referensi; reproduksi yang persis bergantung pada kualitas referensi. Pembayaran: DP 50% sebelum produksi, pelunasan 50% sebelum file final diserahkan. Scope akhir disepakati tertulis sebelum produksi.></p>
-    </div></section>
-    <section class="extras"><div class="container extras-inner"><div><h3>Butuh lebih dari visual produk?></h3><p>JNR juga menerima proyek digital terpilih dengan ruang lingkup yang jelas.></p></div><div class="extra-tags"><span>Landing Pages</span><span>Business Websites</span><span>Simple Business Apps</span><span>Workflow Automation</span></div></div></section>
-    <section id="process"><div class="container"><div class="section-head"><div class="eyebrow">Cara kerja></div><h2 class="serif">Proses yang jelas, dari brief hingga hasil akhir.></h2><p>Kolaborasi remote dengan scope, tahap pemeriksaan, dan ekspektasi pengerjaan yang jelas.></p></div><div class="process-grid"><div class="step"><div class="num">01 / BRIEF</div><h3>Kirim informasi produk></h3><p>Kirim foto produk yang jelas, aset brand, detail produk, dan referensi visual.></p></div><div class="step"><div class="num">02 / DIRECTION</div><h3>Tentukan arahan visual></h3><p>Kita menyepakati arahan kreatif sebelum produksi dimulai.></p></div><div class="step"><div class="num">03 / PRODUCTION</div><h3>Produksi dan pemeriksaan></h3><p>JNR membuat visual dan mengirimkan preview pada tahap yang disepakati.></p></div><div class="step"><div class="num">04 / DELIVERY</div><h3>Finalisasi file></h3><p>Kami menerapkan revisi yang disepakati dan menyerahkan file final.></p></div></div></div></section>
-    <section class="contact" id="contact"><div class="container contact-inner"><div class="eyebrow">Mari mulai proyek Anda></div><h2 class="serif">Siap membuat produk Anda tampil lebih menonjol?></h2><p>Ceritakan produk, tujuan, dan visual yang Anda butuhkan. Kami akan membalas untuk membahas scope, jadwal, dan langkah berikutnya.></p><div class="contact-actions"><a class="btn btn-primary" href="https://wa.me/6285700585687?text=Halo%20JNR%20Studio%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20AI%20Product%20Visual." target="_blank" rel="noopener">Hubungi JNR via WhatsApp></a><a class="btn btn-outline" href="mailto:jnrwork18@gmail.com?subject=JNR%20Studio%20Project%20Inquiry">Email JNR Studio></a></div><div class="contact-detail">Email: <a href="mailto:jnrwork18@gmail.com">jnrwork18@gmail.com</a><br>WhatsApp: <a href="https://wa.me/6285700585687" target="_blank" rel="noopener">+62 857-0058-5687</a></div></div></section>
-  </main>
-  <footer><div class="container"><div class="footer-row"><div class="footer-brand"><img src="../assets/brand/jnr-logo.webp" alt="JNR monogram"><span>JNR STUDIO<small>Produksi Visual Produk Berbantuan AI></small></span></div><div class="footer-contact"><a href="mailto:jnrwork18@gmail.com">jnrwork18@gmail.com</a><br><a href="https://wa.me/6285700585687" target="_blank" rel="noopener">WhatsApp: +62 857-0058-5687</a></div></div><div class="legal">Demonstrasi konsep oleh JNR Studio. Brand fiktif tidak berafiliasi dengan perusahaan nyata. Scope, harga, dan jadwal dikonfirmasi tertulis sebelum setiap proyek.></div></div></footer>
-  <script>
-    const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');
-    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
-  </script>
+      <div class="hero-visual" data-stag style="--d:.3s">
+        <div class="orbit" aria-hidden="true"></div><div class="orbit o2" aria-hidden="true"></div>
+        <div class="frame" data-plx="-0.03">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span>JNR · CONCEPT FRAME 01</span><span class="rec"><i></i>LIVE</span></div>
+          <div class="frame-art" id="heroArt"></div>
+          <div class="frame-meta"><span><b>AURUM</b> · EAU DE PARFUM</span><span>85 mm · ƒ/2.8 · ISO 100 · 5600 K</span></div>
+        </div>
+        <div class="float-chip fc1" data-plx="0.05"><svg viewBox="0 0 24 24" fill="none" stroke="#f5c26b" stroke-width="2"><path d="M12 3l2.4 5.3L20 9l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.6-.7z"/></svg><span data-i18n="hero_fc1">Manual finishing on every frame</span></div>
+        <div class="float-chip fc2" data-plx="-0.04"><svg viewBox="0 0 24 24" fill="none" stroke="#35d99b" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero_fc2">Web + social ready exports</span></div>
+      </div>
+    </div>
+    <div class="stats" data-stag style="--d:.55s">
+      <div class="stat"><b><span data-count="5">0</span></b><span data-i18n="stat1">final images per still set</span></div>
+      <div class="stat"><b><span data-count="15">0</span><i>s</i></b><span data-i18n="stat2">max film length</span></div>
+      <div class="stat"><b><span data-count="2">0</span></b><span data-i18n="stat3">revision rounds included</span></div>
+      <div class="stat"><b><span data-count="100">0</span><i>%</i></b><span data-i18n="stat4">remote workflow</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint"><i></i><span data-i18n="scroll">Scroll to explore</span><i></i></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+
+<!-- ============ WORK ============ -->
+<section class="sec" id="work" data-g1="#0f3a5c" data-g2="#123055">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">01 / 08</span>
+      <div><span class="eyebrow" data-i18n="work_eyebrow">The visual portfolio</span>
+      <h2><span data-i18n="work_title">Selected work</span><span class="dot">.</span></h2></div>
+      <p class="lead" data-i18n="work_lead">A curated set of AI-assisted concept studies showing JNR’s direction, styling and finishing. Commissioned projects follow this same bar — built from your product photos.</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="Filter portfolio"></div>
+    <div class="gallery" id="gallery"></div>
+    <p class="work-note rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="work_note">All pieces are illustrative concept studies — not commissioned client work. Click any frame to open the full study.</span></p>
+    <noscript><p style="color:#9db4c9">Enable JavaScript to view the interactive portfolio.</p></noscript>
+  </div>
+</section>
+
+<!-- ============ TRANSFORM ============ -->
+<section class="sec" id="transform" data-g1="#4a3413" data-g2="#3a1c30">
+  <div class="wrap">
+    <div class="tf-grid">
+      <div class="tf-copy rv"><span class="sec-idx" style="position:static;display:block;margin-bottom:10px">02 / 08</span>
+        <span class="eyebrow" data-i18n="tf_eyebrow">The JNR difference</span>
+        <h2 style="font-size:clamp(34px,4.4vw,56px);line-height:1.05;margin-top:14px"><span data-i18n="tf_t1">From snapshot</span><br><em style="font-family:var(--serif);font-style:italic;color:var(--gold)" data-i18n="tf_t2">to story.</em></h2>
+        <p class="lead" style="color:var(--muted);font-size:13.5px;line-height:1.85;margin-top:18px" data-i18n="tf_lead">You don’t need a studio, a courier, or a photographer on site. Send clear product photos — we rebuild light, material and mood around them, then finish every frame by hand.</p>
+        <ul class="bullets">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span data-i18n="tf_b1">Relit &amp; re-staged — depth, colour gels and true reflections.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/></svg><span data-i18n="tf_b2">Material truth — glass, liquid and metal behave correctly.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="tf_b3">Brand-grade finish — labels reconstructed, edges cleaned.</span></li>
+        </ul>
+        <p class="tf-note" data-i18n="tf_note">Illustrative reconstruction. Final results depend on your source photos and the agreed direction.</p>
+      </div>
+      <div class="rv" style="--d:.15s">
+        <div class="cmp" id="cmp">
+          <div class="layer after" id="cmpAfter"></div>
+          <div class="layer before" id="cmpBefore"></div>
+          <span class="lbl l" data-i18n="tf_before">Client snapshot</span>
+          <span class="lbl r" data-i18n="tf_after">JNR finish</span>
+          <div class="divider" aria-hidden="true"></div>
+          <button class="grip" id="grip" type="button" role="slider" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="52">⟷</button>
+        </div>
+        <p class="cmp-hint" data-i18n="tf_drag">Drag to compare</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOTION ============ -->
+<section class="sec" id="motion" data-g1="#2a2260" data-g2="#131f4e">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">03 / 08</span>
+      <div><span class="eyebrow" data-i18n="mo_eyebrow">Motion &amp; atmosphere</span>
+      <h2><span data-i18n="mo_title">Made to move</span><span class="dot">.</span></h2></div>
+      <p class="lead" data-i18n="mo_lead">Looping concept studies for short-form product films. Final films are delivered as edited, sound-designed video in your agreed aspect ratio.</p>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services" data-g1="#123055" data-g2="#0f3a5c">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">04 / 08</span>
+      <div><span class="eyebrow" data-i18n="sv_eyebrow">Services &amp; deliverables</span>
+      <h2><span data-i18n="sv_t1">Focused production.</span><br><em data-i18n="sv_t2">Built around your product.</em></h2></div>
+      <p class="lead" data-i18n="sv_lead">Remote-first creative production for product brands in Indonesia and worldwide. Every project starts from your references and an agreed direction.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv"><span class="num">01 · STILL</span><h3 data-i18n="sv1_t">Product Photography</h3><p data-i18n="sv1_d">Premium product imagery for e-commerce, websites and social content. Includes art direction, AI-assisted scene creation where appropriate, manual finishing, retouching and export-ready files.</p><div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sv1_m">5 final frames · 1 SKU · 5–7 business days</span></div><a class="slink" href="#pricing"><span data-i18n="sv_link">See pricing</span> ↘</a></article>
+      <article class="svc rv" style="--d:.1s"><span class="num">02 · MOTION</span><h3 data-i18n="sv2_t">Cinematic Product Video</h3><p data-i18n="sv2_d">Short product films built around details, texture, lighting and atmosphere. Includes motion design, editing, sound design and one agreed output format.</p><div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sv2_m">Up to 15 s · 3–5 scenes · 7–10 business days</span></div><a class="slink" href="#pricing"><span data-i18n="sv_link">See pricing</span> ↘</a></article>
+      <article class="svc rv" style="--d:.2s"><span class="num">03 · INTEGRATED</span><h3 data-i18n="sv3_t">Visual Campaign</h3><p data-i18n="sv3_d">A coordinated set of still and motion assets developed under one creative direction, helping your product keep a consistent visual identity across channels.</p><div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sv3_m">Stills + film · shared direction · 10–14 days</span></div><a class="slink" href="#pricing"><span data-i18n="sv_link">See pricing</span> ↘</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec" id="process" data-g1="#0e3d38" data-g2="#123055">
+  <div class="wrap">
+    <div class="pr-grid">
+      <div class="pr-sticky rv"><span class="sec-idx" style="position:static;display:block;margin-bottom:10px">05 / 08</span>
+        <span class="eyebrow" data-i18n="pr_eyebrow">How we work</span>
+        <h2 style="font-size:clamp(34px,4.2vw,52px);line-height:1.06;margin-top:14px"><span data-i18n="pr_t1">A calm,</span><br><em style="font-family:var(--serif);font-style:italic;color:#2fd6b5" data-i18n="pr_t2">controlled pipeline.</em></h2>
+        <p class="lead" data-i18n="pr_lead">You approve the direction before production and the preview before delivery. No surprises, no scope drift.</p>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="pr_chip">Written scope &amp; timeline before any payment</span></span>
+      </div>
+      <div class="steps" id="steps">
+        <div class="rail" aria-hidden="true"><i id="railFill"></i></div>
+        <div class="step rv"><span class="node">1</span><span class="who" data-i18n="pr1_w">YOU</span><h3 data-i18n="pr1_t">Share your product</h3><p data-i18n="pr1_d">Send 2–3 clear photos from multiple angles, label close-ups, brand assets and any references you love.</p></div>
+        <div class="step rv" style="--d:.08s"><span class="node">2</span><span class="who" data-i18n="pr2_w">JNR + YOU</span><h3 data-i18n="pr2_t">Direction proposal</h3><p data-i18n="pr2_d">Before you commit, we suggest 1–2 written visual directions. You pick one — or walk away, no pressure.</p></div>
+        <div class="step rv" style="--d:.16s"><span class="node">3</span><span class="who">JNR</span><h3 data-i18n="pr3_t">Production</h3><p data-i18n="pr3_d">Scenes are built AI-assisted where appropriate, then relit, retouched and finished manually. Labels reconstructed, materials corrected.</p></div>
+        <div class="step rv" style="--d:.24s"><span class="node">4</span><span class="who" data-i18n="pr4_w">YOU + JNR</span><h3 data-i18n="pr4_t">Review rounds</h3><p data-i18n="pr4_d">Two consolidated revision rounds inside the approved direction. You approve the final preview before the balance is due.</p></div>
+        <div class="step rv" style="--d:.32s"><span class="node">5</span><span class="who">JNR</span><h3 data-i18n="pr5_t">Delivery</h3><p data-i18n="pr5_d">After the balance, you receive clean high-resolution files with web and social-ready exports for your agreed usage.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="sec" id="pricing" data-g1="#4a3413" data-g2="#123055">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">06 / 08</span>
+      <div><span class="eyebrow" data-i18n="pc_eyebrow">Launch offer · limited introductory pricing</span>
+      <h2><span data-i18n="pc_title">Choose your starting point</span><span class="dot">.</span></h2></div>
+      <p class="lead" data-i18n="pc_lead">Introductory launch pricing for Indonesia and international clients. Final quotes are confirmed after reviewing your product, source materials, complexity and intended usage.</p>
+    </div>
+    <div class="market-row rv">
+      <div class="market" role="group" aria-label="Market and currency">
+        <button id="mktId" class="act" type="button"><i></i><span data-i18n="mkt_id">Indonesia · IDR</span></button>
+        <button id="mktIntl" type="button"><i></i><span data-i18n="mkt_intl">International · USD</span></button>
+      </div>
+      <span class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/></svg><span data-i18n="pc_pay">50% deposit to book · balance before clean-file delivery</span></span>
+    </div>
+    <div class="pkg-grid" id="pkgGrid"></div>
+    <p class="price-disc rv" data-i18n="pc_disc">Launch offer prices are introductory rates for standard product briefs. Crossed-out prices are the regular rates applicable after the launch offer. Prices are shown in IDR for Indonesia and USD for international projects. Additional SKUs, complex packaging reconstruction, advanced compositing, extra formats, rush delivery, extensive revisions or expanded usage requirements may require a separate quote. Applicable taxes and third-party costs, if any, are quoted separately.</p>
+  </div>
+</section>
+
+<!-- ============ STANDARDS ============ -->
+<section class="sec" id="standards" data-g1="#0e3d2c" data-g2="#0f3a5c">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">07 / 08</span>
+      <div><span class="eyebrow" data-i18n="st_eyebrow">Studio standards</span>
+      <h2><span data-i18n="st_title">Clear terms. Professional handling</span><span class="dot">.</span></h2></div>
+    </div>
+    <div class="std-grid">
+      <article class="std rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17M12 3.5c2.6 2.3 4 5.3 4 8.5s-1.4 6.2-4 8.5c-2.6-2.3-4-5.3-4-8.5s1.4-6.2 4-8.5z"/></svg></div><h3 data-i18n="st1_t">Remote production requirements</h3><p data-i18n="st1_d">Send clear, high-resolution photos from multiple angles, readable packaging/label references, brand assets and visual references. No physical shipping or on-location attendance is required for these packages.</p></article>
+      <article class="std rv" style="--d:.08s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h4"/></svg></div><h3 data-i18n="st2_t">Payment &amp; project start</h3><p data-i18n="st2_d">A 50% deposit reserves your production slot. The remaining 50% is due after you approve the final preview, before clean high-resolution files are delivered. Written scope and timeline are confirmed before any payment.</p></article>
+      <article class="std rv" style="--d:.16s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 9a8 8 0 0 1 14.5-3.5M20 15a8 8 0 0 1-14.5 3.5"/><path d="M18.5 2v4h-4M5.5 22v-4h4"/></svg></div><h3 data-i18n="st3_t">Revisions &amp; scope</h3><p data-i18n="st3_d">Two consolidated revision rounds are included within the approved direction and brief. A new concept, changed product, new deliverable or change of direction is additional scope, quoted separately.</p></article>
+      <article class="std rv" style="--d:.24s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/><path d="M9 12l2.2 2.2L15.5 9.7"/></svg></div><h3 data-i18n="st4_t">Usage &amp; concept disclosure</h3><p data-i18n="st4_d">Commissioned assets include digital commercial usage for your own brand channels, per the agreed quote. Portfolio pieces are illustrative concept studies — not commissioned client work. AI-assisted elements are reviewed and manually finished.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq" data-g1="#131f4e" data-g2="#2a2260">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-idx">08 / 08</span>
+      <div><span class="eyebrow" data-i18n="fq_eyebrow">Before you ask</span>
+      <h2><span data-i18n="fq_title">Questions, answered</span><span class="dot">.</span></h2></div>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec" id="contact" data-g1="#0f3a5c" data-g2="#4a3413">
+  <div class="wrap">
+    <div class="ct-grid">
+      <div class="ct-info rv">
+        <span class="eyebrow" data-i18n="ct_eyebrow">Have a product in mind?</span>
+        <h2><span data-i18n="ct_t1">Let’s create its</span><br><em data-i18n="ct_t2">next visual story.</em></h2>
+        <p class="lead" data-i18n="ct_lead">Share 2–3 product photos and your brand references. We can suggest 1–2 written visual direction ideas before you decide whether to commission a project. This introductory direction is not free visual production.</p>
+        <div class="direct">
+          <span class="dlabel" data-i18n="ct_direct">Prefer direct?</span>
+          <a class="dbtn wa" href="https://wa.me/6285700585687" target="_blank" rel="noopener"><span class="di"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span><span><b>WhatsApp</b><small>+62 857-0058-5687</small></span><span class="ar">↗</span></a>
+          <a class="dbtn em" href="mailto:jnrwork18@gmail.com?subject=JNR%20Studio%20%E2%80%94%20Project%20Inquiry"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span><b>Email</b><small>jnrwork18@gmail.com</small></span><span class="ar">↗</span></a>
+          <a class="dbtn ig" href="https://instagram.com/rebontot" target="_blank" rel="noopener"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span><span><b>Instagram</b><small>@rebontot</small></span><span class="ar">↗</span></a>
+        </div>
+        <p class="ct-loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="ct_loc">Remote studio · Based in Indonesia (WIB) · Serving worldwide</span></p>
+      </div>
+      <div class="brief rv" style="--d:.12s">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span data-i18n="bf_title">Build your brief</span></h3>
+        <p class="bhint" data-i18n="bf_hint">Fill this in — we compose the message, you send it in one tap.</p>
+        <div class="frow">
+          <div class="field" id="fName"><label for="inName" data-i18n="bf_name">Your name *</label><input id="inName" type="text" autocomplete="name" data-i18n-ph="bf_name_ph" placeholder="e.g. Sinta"><span class="fmsg" data-i18n="bf_name_err">Add your name</span></div>
+          <div class="field"><label for="inBrand" data-i18n="bf_brand">Brand / @instagram</label><input id="inBrand" type="text" data-i18n-ph="bf_brand_ph" placeholder="e.g. @aurum.id"></div>
+        </div>
+        <div class="frow">
+          <div class="field" id="fCat"><label for="inCat" data-i18n="bf_cat">Product category *</label>
+            <select id="inCat">
+              <option value="" data-i18n="bf_cat_ph">Choose a category…</option>
+              <option value="pv" data-i18n="cat_pv">Product Visuals</option>
+              <option value="bs" data-i18n="cat_bs">Beauty &amp; Skincare</option>
+              <option value="ja" data-i18n="cat_ja">Jewelry &amp; Accessories</option>
+              <option value="fh" data-i18n="cat_fh">Food &amp; Hospitality</option>
+              <option value="ot" data-i18n="cat_ot">Other</option>
+            </select><span class="fmsg" data-i18n="bf_cat_err">Pick a category</span></div>
+          <div class="field"><label for="inPkg" data-i18n="bf_pkg">Package</label>
+            <select id="inPkg">
+              <option value="unsure" data-i18n="bf_pkg_unsure">Not sure yet — advise me</option>
+              <option value="p1" data-i18n="pkg1_t">Product Photography</option>
+              <option value="p2" data-i18n="pkg2_t">Cinematic Product Video</option>
+              <option value="p3" data-i18n="pkg3_t">Visual Campaign</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="inNotes" data-i18n="bf_notes">Notes</label><textarea id="inNotes" rows="3" data-i18n-ph="bf_notes_ph" placeholder="Tell us about the product, the mood you want, deadline…"></textarea></div>
+        <div class="preview"><span class="plabel"><i></i><span data-i18n="bf_preview">Message preview</span></span><pre id="msgPreview"></pre></div>
+        <div class="actions">
+          <a class="btn primary" id="sendWa" href="https://wa.me/6285700585687" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="#041323"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-i18n="bf_send">Send via WhatsApp</span></a>
+        </div>
+        <div class="alt">
+          <button id="copyMsg" type="button"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span data-i18n="bf_copy">Copy message</span></button>
+          <a id="sendMail" href="mailto:jnrwork18@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><span data-i18n="bf_mail">Email instead</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="brand" href="#top"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0a1c30" stroke="#1c4f74" stroke-width="1.5"/><circle cx="32" cy="32" r="21" fill="none" stroke="#5de4ff" stroke-width="3.4"/><path d="M32 11 L43 32 L32 32Z" fill="#5de4ff"/><path d="M50 22 L39 43 L33 33Z" fill="#2f7bff"/><path d="M50 42 L26 42 L32 32Z" fill="#f5c26b"/><path d="M32 53 L21 32 L32 32Z" fill="#5de4ff"/><path d="M14 42 L25 21 L31 31Z" fill="#2f7bff"/><path d="M14 22 L38 22 L32 32Z" fill="#f5c26b"/><circle cx="32" cy="32" r="4.5" fill="#eef7ff"/></svg><span><b>JNR</b><small>STUDIO</small></span></a>
+        <p data-i18n="ft_tag">Product visuals. Made to sell. Premium imagery and cinematic motion for brands in Indonesia and worldwide — produced entirely remote.</p>
+      </div>
+      <div class="ft-col"><h4 data-i18n="ft_explore">Explore</h4>
+        <a href="#work" data-i18n="nav_work">Work</a><a href="#transform" data-i18n="m_difference">The difference</a><a href="#motion" data-i18n="m_motion">Motion</a><a href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </div>
+      <div class="ft-col"><h4 data-i18n="ft_contact">Contact</h4>
+        <a href="https://wa.me/6285700585687" target="_blank" rel="noopener">WhatsApp · +62 857-0058-5687</a>
+        <a href="mailto:jnrwork18@gmail.com">jnrwork18@gmail.com</a>
+        <a href="https://instagram.com/rebontot" target="_blank" rel="noopener">Instagram · @rebontot</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© <span id="yr">2026</span> JNR Studio. <span data-i18n="ft_rights">All rights reserved.</span></span>
+      <span class="disc" data-i18n="ft_disc">All portfolio pieces are illustrative concept studies, not commissioned client work. AI-assisted elements are reviewed and manually finished.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Portfolio study">
+  <div class="lb-box">
+    <div class="lb-media">
+      <button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button>
+      <div id="lbArt" style="width:100%;display:flex;justify-content:center"></div>
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button>
+      <span class="lb-count" id="lbCount">01 / 09</span>
+    </div>
+    <div class="lb-info">
+      <span class="cat" id="lbCat"></span>
+      <h3 id="lbTitle"></h3>
+      <p class="brief" id="lbBrief"></p>
+      <span class="dlabel" data-i18n="lb_deliver">Typical deliverables</span>
+      <div class="lb-chips" id="lbChips"></div>
+      <a class="btn gold" id="lbCta" href="https://wa.me/6285700585687" target="_blank" rel="noopener"><span data-i18n="lb_cta">Commission a similar visual</span> ↗</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+"use strict";
+/* ================= HELPERS / STATE ================= */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const state={lang:"id", market:"idr", filter:"all", lbList:[], lbPos:0, lbOpen:false};
+const WA="https://wa.me/6285700585687";
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function hash(s){let h=1779033703;for(let i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19}return h>>>0}
+function rng(seed){let a=seed;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+/* ================= I18N ================= */
+const I18N={
+en:{nav_work:"Work",nav_services:"Services",nav_process:"Process",nav_pricing:"Pricing",nav_faq:"FAQ",nav_cta:"Start a project",m_difference:"The difference",m_motion:"Motion",
+hero_badge:"Now booking · Launch offer live",hero_t1:"Make products",hero_t2:"impossible to ignore.",hero_sub:"Premium product imagery and cinematic visuals for brands that want to look distinctive, communicate value — and turn attention into desire.",hero_cta1:"Explore selected work",hero_cta2:"Start a project",hero_chip1:"Remote-first — no shipping",hero_chip2:"Indonesia & worldwide",hero_fc1:"Manual finishing on every frame",hero_fc2:"Web + social ready exports",
+stat1:"final images per still set",stat2:"max film length",stat3:"revision rounds included",stat4:"remote workflow",scroll:"Scroll to explore",
+work_eyebrow:"The visual portfolio",work_title:"Selected work",work_lead:"A curated set of AI-assisted concept studies showing JNR’s direction, styling and finishing. Commissioned projects follow this same bar — built from your product photos.",work_note:"All pieces are illustrative concept studies — not commissioned client work. Click any frame to open the full study.",
+f_all:"All work",cat_pv:"Product Visuals",cat_bs:"Beauty & Skincare",cat_ja:"Jewelry & Accessories",cat_fh:"Food & Hospitality",cat_ot:"Other",concept:"Concept study",
+tf_eyebrow:"The JNR difference",tf_t1:"From snapshot",tf_t2:"to story.",tf_lead:"You don’t need a studio, a courier, or a photographer on site. Send clear product photos — we rebuild light, material and mood around them, then finish every frame by hand.",tf_b1:"Relit & re-staged — depth, colour gels and true reflections.",tf_b2:"Material truth — glass, liquid and metal behave correctly.",tf_b3:"Brand-grade finish — labels reconstructed, edges cleaned.",tf_note:"Illustrative reconstruction. Final results depend on your source photos and the agreed direction.",tf_before:"Client snapshot",tf_after:"JNR finish",tf_drag:"Drag to compare",
+mo_eyebrow:"Motion & atmosphere",mo_title:"Made to move",mo_lead:"Looping concept studies for short-form product films. Final films are delivered as edited, sound-designed video in your agreed aspect ratio.",mo_loop:"Loop · concept",mo_pause:"Pause",mo_play:"Play",
+sv_eyebrow:"Services & deliverables",sv_t1:"Focused production.",sv_t2:"Built around your product.",sv_lead:"Remote-first creative production for product brands in Indonesia and worldwide. Every project starts from your references and an agreed direction.",sv1_t:"Product Photography",sv1_d:"Premium product imagery for e-commerce, websites and social content. Includes art direction, AI-assisted scene creation where appropriate, manual finishing, retouching and export-ready files.",sv1_m:"5 final frames · 1 SKU · 5–7 business days",sv2_t:"Cinematic Product Video",sv2_d:"Short product films built around details, texture, lighting and atmosphere. Includes motion design, editing, sound design and one agreed output format.",sv2_m:"Up to 15 s · 3–5 scenes · 7–10 business days",sv3_t:"Visual Campaign",sv3_d:"A coordinated set of still and motion assets developed under one creative direction, helping your product keep a consistent visual identity across channels.",sv3_m:"Stills + film · shared direction · 10–14 days",sv_link:"See pricing",
+pr_eyebrow:"How we work",pr_t1:"A calm,",pr_t2:"controlled pipeline.",pr_lead:"You approve the direction before production and the preview before delivery. No surprises, no scope drift.",pr_chip:"Written scope & timeline before any payment",pr1_w:"YOU",pr1_t:"Share your product",pr1_d:"Send 2–3 clear photos from multiple angles, label close-ups, brand assets and any references you love.",pr2_w:"JNR + YOU",pr2_t:"Direction proposal",pr2_d:"Before you commit, we suggest 1–2 written visual directions. You pick one — or walk away, no pressure.",pr3_t:"Production",pr3_d:"Scenes are built AI-assisted where appropriate, then relit, retouched and finished manually. Labels reconstructed, materials corrected.",pr4_w:"YOU + JNR",pr4_t:"Review rounds",pr4_d:"Two consolidated revision rounds inside the approved direction. You approve the final preview before the balance is due.",pr5_t:"Delivery",pr5_d:"After the balance, you receive clean high-resolution files with web and social-ready exports for your agreed usage.",
+pc_eyebrow:"Launch offer · limited introductory pricing",pc_title:"Choose your starting point",pc_lead:"Harga khusus klien Indonesia. Penawaran akhir dikonfirmasi setelah kami meninjau produk, foto sumber, tingkat kompleksitas, dan kebutuhan penggunaan.",mkt_id:"Indonesia · IDR",mkt_intl:"International · USD",pc_pay:"50% deposit to book · balance before clean-file delivery",pc_promo:"Launch offer",pc_best:"Best value",pc_cta:"Request this package",pc_per:"per project",
+pc_disc:"Harga berlaku untuk brief produk standar. SKU tambahan, rekonstruksi kemasan kompleks, compositing lanjutan, format ekstra, pengerjaan kilat, revisi di luar paket, atau perluasan hak guna dapat memerlukan penawaran terpisah. Pajak dan biaya pihak ketiga, bila ada, akan diinformasikan sebelum proyek dimulai.",
+st_eyebrow:"Studio standards",st_title:"Clear terms. Professional handling",st1_t:"Remote production requirements",st1_d:"Send clear, high-resolution photos from multiple angles, readable packaging/label references, brand assets and visual references. No physical shipping or on-location attendance is required for these packages.",st2_t:"Payment & project start",st2_d:"A 50% deposit reserves your production slot. The remaining 50% is due after you approve the final preview, before clean high-resolution files are delivered. Written scope and timeline are confirmed before any payment.",st3_t:"Revisions & scope",st3_d:"Two consolidated revision rounds are included within the approved direction and brief. A new concept, changed product, new deliverable or change of direction is additional scope, quoted separately.",st4_t:"Usage & concept disclosure",st4_d:"Commissioned assets include digital commercial usage for your own brand channels, per the agreed quote. Portfolio pieces are illustrative concept studies — not commissioned client work. AI-assisted elements are reviewed and manually finished.",
+fq_eyebrow:"Before you ask",fq_title:"Questions, answered",
+ct_eyebrow:"Have a product in mind?",ct_t1:"Let’s create its",ct_t2:"next visual story.",ct_lead:"Share 2–3 product photos and your brand references. We can suggest 1–2 written visual direction ideas before you decide whether to commission a project. This introductory direction is not free visual production.",ct_direct:"Prefer direct?",ct_loc:"Remote studio · Based in Indonesia (WIB) · Serving worldwide",
+bf_title:"Build your brief",bf_hint:"Fill this in — we compose the message, you send it in one tap.",bf_name:"Your name *",bf_name_ph:"e.g. Sinta",bf_name_err:"Add your name",bf_brand:"Brand / @instagram",bf_brand_ph:"e.g. @aurum.id",bf_cat:"Product category *",bf_cat_ph:"Choose a category…",bf_cat_err:"Pick a category",bf_pkg:"Package",bf_pkg_unsure:"Not sure yet — advise me",bf_notes:"Notes",bf_notes_ph:"Tell us about the product, the mood you want, deadline…",bf_preview:"Message preview",bf_send:"Send via WhatsApp",bf_copy:"Copy message",bf_mail:"Email instead",
+lb_deliver:"Typical deliverables",lb_cta:"Commission a similar visual",
+ft_tag:"Product visuals. Made to sell. Premium imagery and cinematic motion for brands in Indonesia and worldwide — produced entirely remote.",ft_explore:"Explore",ft_contact:"Contact",ft_rights:"All rights reserved.",ft_disc:"All portfolio pieces are illustrative concept studies, not commissioned client work. AI-assisted elements are reviewed and manually finished.",
+toast_copy:"Message copied — paste it anywhere ✓",toast_err:"Complete the highlighted fields",toast_lang:"Language: English",
+mq:["Product Visuals","Beauty & Skincare","Jewelry & Accessories","Cosmetics","Food & Hospitality","E-commerce","Campaign Motion"],
+wa_pkg:(p,pr)=>`Hello JNR Studio! I'm interested in the ${p} package (${pr}). Could you share the next available slot and what photos you need from me?`,
+wa_sim:t=>`Hello JNR Studio! I'd like a visual similar to "${t}" for my own product. I can send product photos — what do you need from me?`,
+wa_brief:d=>`Hello JNR Studio! I'd like to start a project.\n\n• Name: ${d.name}\n• Brand: ${d.brand||"—"}\n• Category: ${d.cat}\n• Package: ${d.pkg}\n• Notes: ${d.notes||"—"}\n\nI can attach 2–3 product photos in this chat.`},
+id:{nav_work:"Karya",nav_services:"Layanan",nav_process:"Proses",nav_pricing:"Harga",nav_faq:"FAQ",nav_cta:"Mulai proyek",m_difference:"Perbedaannya",m_motion:"Motion",
+hero_badge:"Slot terbuka · Harga launch aktif",hero_t1:"Buat produkmu",hero_t2:"mustahil diabaikan.",hero_sub:"Citra produk premium dan visual sinematik untuk brand yang ingin tampil berbeda, mengomunikasikan nilai — dan mengubah perhatian menjadi keinginan.",hero_cta1:"Lihat karya pilihan",hero_cta2:"Mulai proyek",hero_chip1:"Sepenuh remote — tanpa kirim produk",hero_chip2:"Indonesia & internasional",hero_fc1:"Finishing manual di setiap frame",hero_fc2:"Ekspor siap web + media sosial",
+stat1:"gambar final per set foto",stat2:"durasi maks film",stat3:"ronde revisi termasuk",stat4:"alur kerja remote",scroll:"Gulir untuk menjelajah",
+work_eyebrow:"Portofolio visual",work_title:"Karya pilihan",work_lead:"Kumpulan studi konsep berbasis AI yang menunjukkan arah visual, styling, dan finishing JNR. Proyek klien mengikuti standar yang sama — dibangun dari foto produkmu.",work_note:"Semua karya adalah studi konsep ilustratif — bukan proyek klien. Klik frame mana pun untuk membuka studi lengkapnya.",
+f_all:"Semua",cat_pv:"Visual Produk",cat_bs:"Kecantikan & Skincare",cat_ja:"Perhiasan & Aksesori",cat_fh:"Kuliner & Hospitality",cat_ot:"Lainnya",concept:"Studi konsep",
+tf_eyebrow:"Perbedaan JNR",tf_t1:"Dari foto biasa",tf_t2:"jadi cerita.",tf_lead:"Kamu tidak butuh studio, kurir, atau fotografer di lokasi. Kirim foto produk yang jelas — kami bangun ulang cahaya, material, dan suasana di sekitarnya, lalu finishing manual setiap frame.",tf_b1:"Pencahayaan & panggung baru — kedalaman, gel warna, refleksi nyata.",tf_b2:"Material jujur — kaca, cairan, dan metal berperilaku benar.",tf_b3:"Finishing kelas brand — label direkonstruksi, tepi dibersihkan.",tf_note:"Rekonstruksi ilustratif. Hasil akhir bergantung pada foto sumber dan arah visual yang disepakati.",tf_before:"Foto klien",tf_after:"Hasil JNR",tf_drag:"Geser untuk membandingkan",
+mo_eyebrow:"Motion & suasana",mo_title:"Dibuat untuk bergerak",mo_lead:"Studi konsep berulang untuk film produk short-form. Film final dikirim sebagai video hasil editing dan sound design sesuai rasio aspek yang disepakati.",mo_loop:"Loop · konsep",mo_pause:"Jeda",mo_play:"Putar",
+sv_eyebrow:"Layanan & deliverables",sv_t1:"Produksi terfokus.",sv_t2:"Dibangun di sekitar produkmu.",sv_lead:"Produksi kreatif remote-first untuk brand produk di Indonesia dan seluruh dunia. Setiap proyek dimulai dari referensimu dan arah visual yang disepakati.",sv1_t:"Product Photography",sv1_d:"Citra produk premium untuk e-commerce, website, dan konten media sosial. Termasuk art direction, pembuatan scene berbasis AI bila sesuai, finishing manual, retouching, dan file siap ekspor.",sv1_m:"5 frame final · 1 SKU · 5–7 hari kerja",sv2_t:"Cinematic Product Video",sv2_d:"Film produk pendek yang dibangun dari detail, tekstur, pencahayaan, dan suasana. Termasuk motion design, editing, sound design, dan satu format output yang disepakati.",sv2_m:"Hingga 15 dtk · 3–5 scene · 7–10 hari kerja",sv3_t:"Visual Campaign",sv3_d:"Set aset foto dan motion yang terkoordinasi dalam satu arah kreatif, menjaga identitas visual produkmu konsisten di semua kanal.",sv3_m:"Foto + film · arah bersama · 10–14 hari",sv_link:"Lihat harga",
+pr_eyebrow:"Cara kerja",pr_t1:"Alur kerja yang",pr_t2:"tenang & terkontrol.",pr_lead:"Kamu menyetujui arah sebelum produksi dan preview sebelum pengiriman. Tanpa kejutan, tanpa pelebaran scope.",pr_chip:"Scope & timeline tertulis sebelum pembayaran",pr1_w:"KAMU",pr1_t:"Kirim produkmu",pr1_d:"Kirim 2–3 foto jelas dari berbagai sudut, close-up label, aset brand, dan referensi yang kamu suka.",pr2_w:"JNR + KAMU",pr2_t:"Proposal arah visual",pr2_d:"Sebelum berkomitmen, kami mengusulkan 1–2 arah visual tertulis. Kamu pilih salah satu — atau mundur, tanpa tekanan.",pr3_t:"Produksi",pr3_d:"Scene dibangun berbasis AI bila sesuai, lalu di-relight, retouch, dan diselesaikan manual. Label direkonstruksi, material dikoreksi.",pr4_w:"KAMU + JNR",pr4_t:"Ronde review",pr4_d:"Dua ronde revisi terkoordinasi dalam arah yang disetujui. Kamu menyetujui preview final sebelum pelunasan.",pr5_t:"Pengiriman",pr5_d:"Setelah pelunasan, kamu menerima file bersih resolusi tinggi dengan ekspor siap web dan media sosial sesuai penggunaan yang disepakati.",
+pc_eyebrow:"Penawaran launch · harga perkenalan terbatas",pc_title:"Pilih titik mulaimu",pc_lead:"Harga khusus klien Indonesia. Penawaran akhir dikonfirmasi setelah kami meninjau produk, foto sumber, tingkat kompleksitas, dan kebutuhan penggunaan.",mkt_id:"Indonesia · IDR",mkt_intl:"Internasional · USD",pc_pay:"DP 50% untuk booking · pelunasan sebelum file bersih dikirim",pc_promo:"Harga launch",pc_best:"Nilai terbaik",pc_cta:"Ajukan paket ini",pc_per:"per proyek",
+pc_disc:"Harga berlaku untuk brief produk standar. SKU tambahan, rekonstruksi kemasan kompleks, compositing lanjutan, format ekstra, pengerjaan kilat, revisi di luar paket, atau perluasan hak guna dapat memerlukan penawaran terpisah. Pajak dan biaya pihak ketiga, bila ada, akan diinformasikan sebelum proyek dimulai.",
+st_eyebrow:"Standar studio",st_title:"Ketentuan jelas. Penanganan profesional",st1_t:"Kebutuhan produksi remote",st1_d:"Kirim foto resolusi tinggi yang jelas dari berbagai sudut, referensi kemasan/label yang terbaca, aset brand, dan referensi visual. Paket ini tidak memerlukan pengiriman fisik produk atau kehadiran di lokasi.",st2_t:"Pembayaran & mulai proyek",st2_d:"DP 50% mengamankan slot produksimu. Sisa 50% jatuh tempo setelah kamu menyetujui preview final, sebelum file bersih resolusi tinggi dikirim. Scope dan timeline tertulis dikonfirmasi sebelum pembayaran apa pun.",st3_t:"Revisi & scope",st3_d:"Dua ronde revisi terkoordinasi termasuk dalam arah dan brief yang disetujui. Konsep baru, pergantian produk, deliverable baru, atau perubahan arah adalah scope tambahan yang di-quote terpisah.",st4_t:"Hak guna & keterbukaan konsep",st4_d:"Aset yang dipesan mencakup hak guna komersial digital untuk kanal brand-mu sendiri, sesuai quote yang disepakati. Karya portofolio adalah studi konsep ilustratif — bukan proyek klien. Elemen berbasis AI ditinjau dan diselesaikan secara manual.",
+fq_eyebrow:"Sebelum kamu bertanya",fq_title:"Pertanyaan, terjawab",
+ct_eyebrow:"Punya produk di pikiran?",ct_t1:"Mari ciptakan",ct_t2:"cerita visual berikutnya.",ct_lead:"Kirim 2–3 foto produk dan referensi brand-mu. Kami bisa mengusulkan 1–2 ide arah visual tertulis sebelum kamu memutuskan untuk memesan proyek. Arah perkenalan ini bukan produksi visual gratis.",ct_direct:"Lebih suka langsung?",ct_loc:"Studio remote · Berbasis di Indonesia (WIB) · Melayani seluruh dunia",
+bf_title:"Susun brief kamu",bf_hint:"Isi ini — kami susun pesannya, kamu kirim dalam satu ketukan.",bf_name:"Nama kamu *",bf_name_ph:"mis. Sinta",bf_name_err:"Isi namamu",bf_brand:"Brand / @instagram",bf_brand_ph:"mis. @aurum.id",bf_cat:"Kategori produk *",bf_cat_ph:"Pilih kategori…",bf_cat_err:"Pilih kategori",bf_pkg:"Paket",bf_pkg_unsure:"Belum yakin — sarankan saya",bf_notes:"Catatan",bf_notes_ph:"Ceritakan produknya, suasana yang diinginkan, tenggat…",bf_preview:"Pratinjau pesan",bf_send:"Kirim via WhatsApp",bf_copy:"Salin pesan",bf_mail:"Kirim via email",
+lb_deliver:"Deliverables umum",lb_cta:"Pesan visual serupa",
+ft_tag:"Visual produk. Dibuat untuk menjual. Citra premium dan motion sinematik untuk brand di Indonesia dan seluruh dunia — diproduksi sepenuhnya remote.",ft_explore:"Jelajahi",ft_contact:"Kontak",ft_rights:"Hak cipta dilindungi.",ft_disc:"Semua karya portofolio adalah studi konsep ilustratif, bukan proyek klien. Elemen berbasis AI ditinjau dan diselesaikan secara manual.",
+toast_copy:"Pesan disalin — tempel di mana saja ✓",toast_err:"Lengkapi kolom yang ditandai",toast_lang:"Bahasa: Indonesia",
+mq:["Visual Produk","Kecantikan & Skincare","Perhiasan & Aksesori","Fashion & Hijab","Kuliner & Hospitality","E-commerce","Motion Kampanye"],
+wa_pkg:(p,pr)=>`Halo JNR Studio! Saya tertarik dengan paket ${p} (${pr}). Boleh info slot terdekat dan foto apa saja yang perlu saya kirim?`,
+wa_sim:t=>`Halo JNR Studio! Saya ingin visual serupa "${t}" untuk produk saya sendiri. Saya bisa kirim foto produk — apa saja yang dibutuhkan?`,
+wa_brief:d=>`Halo JNR Studio! Saya ingin memulai proyek.\n\n• Nama: ${d.name}\n• Brand: ${d.brand||"—"}\n• Kategori: ${d.cat}\n• Paket: ${d.pkg}\n• Catatan: ${d.notes||"—"}\n\nSaya bisa lampirkan 2–3 foto produk di chat ini.`}
+};
+const t=k=>I18N[state.lang][k]??I18N.en[k]??k;
+
+/* ================= SVG SCENE ENGINE ================= */
+const FLOOR=780;
+function star(cx,cy,r,o){return `<path d="M${cx} ${cy-r} L${cx+r*.22} ${cy-r*.22} L${cx+r} ${cy} L${cx+r*.22} ${cy+r*.22} L${cx} ${cy+r} L${cx-r*.22} ${cy+r*.22} L${cx-r} ${cy} L${cx-r*.22} ${cy-r*.22}Z" fill="#fff" opacity="${o}"/>`}
+function commonDefs(u,g1,g2){return `
+<linearGradient id="${u}-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1e33"/><stop offset=".55" stop-color="#071223"/><stop offset="1" stop-color="#04080f"/></linearGradient>
+<radialGradient id="${u}-ga"><stop offset="0" stop-color="${g1}" stop-opacity=".5"/><stop offset="1" stop-color="${g1}" stop-opacity="0"/></radialGradient>
+<radialGradient id="${u}-gb"><stop offset="0" stop-color="${g2}" stop-opacity=".45"/><stop offset="1" stop-color="${g2}" stop-opacity="0"/></radialGradient>
+<linearGradient id="${u}-fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e2338"/><stop offset="1" stop-color="#04090f"/></linearGradient>
+<radialGradient id="${u}-sh"><stop offset="0" stop-color="#000" stop-opacity=".62"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="${u}-vg" cx=".5" cy=".42" r=".78"><stop offset="0" stop-color="#020610" stop-opacity="0"/><stop offset=".68" stop-color="#020610" stop-opacity="0"/><stop offset="1" stop-color="#020610" stop-opacity=".8"/></radialGradient>
+<linearGradient id="${u}-fd" x1="0" y1="${FLOOR}" x2="0" y2="990" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="${u}-rm"><rect x="0" y="${FLOOR}" width="800" height="220" fill="url(#${u}-fd)"/></mask>
+<linearGradient id="${u}-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e7b6"/><stop offset=".5" stop-color="#d9ab55"/><stop offset="1" stop-color="#8a6420"/></linearGradient>
+<linearGradient id="${u}-goldH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6420"/><stop offset=".45" stop-color="#f4dfa8"/><stop offset="1" stop-color="#a67c2e"/></linearGradient>`}
+function dustStr(u,seed){const r=rng(hash(u+seed));let s="";for(let i=0;i<16;i++){const x=60+r()*680,y=60+r()*640,rad=.8+r()*1.7,o=(.1+r()*.35).toFixed(2);const c=["#bfe9ff","#f5d9a0","#ffffff"][Math.floor(r()*3)];s+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${rad.toFixed(1)}" fill="${c}" opacity="${o}"/>`}return s}
+
+/* --- product bodies (each returns {defs, body, shadow:{cx,rx}}) --- */
+function pPerfume(u){return{shadow:{cx:400,rx:200},defs:`
+<linearGradient id="${u}-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98f"/><stop offset=".45" stop-color="#e08a2e"/><stop offset="1" stop-color="#7a3d10"/></linearGradient>
+<linearGradient id="${u}-gls" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+<radialGradient id="${u}-cau"><stop offset="0" stop-color="#ffbf5e" stop-opacity=".4"/><stop offset="1" stop-color="#ffbf5e" stop-opacity="0"/></radialGradient>`,
+body:`<ellipse cx="400" cy="778" rx="160" ry="18" fill="url(#${u}-cau)"/>
+<rect x="290" y="430" width="220" height="350" rx="26" fill="url(#${u}-gls)" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.5"/>
+<rect x="301" y="502" width="198" height="268" rx="20" fill="url(#${u}-liq)" opacity=".95"/>
+<ellipse cx="400" cy="503" rx="98" ry="13" fill="#ffe3a6" opacity=".9"/>
+<path d="M320 430 C320 402 350 386 372 381 L428 381 C450 386 480 402 480 430 Z" fill="url(#${u}-gls)" stroke="#fff" stroke-opacity=".22"/>
+<rect x="372" y="345" width="56" height="40" fill="#fff" opacity=".13" stroke="#fff" stroke-opacity=".2"/>
+<rect x="362" y="268" width="76" height="82" rx="10" fill="url(#${u}-gold)"/>
+<rect x="362" y="286" width="76" height="4" fill="#000" opacity=".22"/><rect x="362" y="304" width="76" height="4" fill="#000" opacity=".22"/><rect x="362" y="322" width="76" height="4" fill="#000" opacity=".22"/>
+<ellipse cx="400" cy="268" rx="38" ry="7" fill="#f8e7b6"/>
+<rect x="317" y="452" width="13" height="300" rx="6" fill="#fff" opacity=".3"/>
+<rect x="478" y="470" width="6" height="270" rx="3" fill="#fff" opacity=".14"/>
+<rect x="330" y="560" width="140" height="112" rx="7" fill="#0b1626" opacity=".9" stroke="#d9ab55" stroke-opacity=".65"/>
+<text x="400" y="602" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="26" letter-spacing="6" fill="#f2d9a0">AURUM</text>
+<line x1="352" y1="618" x2="448" y2="618" stroke="#d9ab55" stroke-opacity=".6"/>
+<text x="400" y="638" text-anchor="middle" font-family="Sora,Inter,sans-serif" font-size="9" letter-spacing="3" fill="#c9b98f">EAU DE PARFUM</text>
+<text x="400" y="656" text-anchor="middle" font-family="Sora,Inter,sans-serif" font-size="8" letter-spacing="2" fill="#8f8368">50 ml · Nº 01</text>
+${star(452,258,10,.9)}${star(348,300,6,.6)}`}}
+function pBag(u){return{shadow:{cx:400,rx:215},defs:`
+<linearGradient id="${u}-lth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343b46"/><stop offset=".5" stop-color="#1c212b"/><stop offset="1" stop-color="#101319"/></linearGradient>
+<linearGradient id="${u}-flp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4754"/><stop offset="1" stop-color="#20252f"/></linearGradient>`,
+body:`<path d="M320 522 C320 438 480 438 480 522" fill="none" stroke="url(#${u}-lth)" stroke-width="15"/>
+<path d="M320 522 C320 442 480 442 480 522" fill="none" stroke="#4d5665" stroke-width="4" opacity=".8"/>
+<circle cx="320" cy="522" r="9" fill="none" stroke="url(#${u}-goldH)" stroke-width="5"/><circle cx="480" cy="522" r="9" fill="none" stroke="url(#${u}-goldH)" stroke-width="5"/>
+<path d="M252 520 L548 520 L584 758 Q586 780 564 780 L236 780 Q214 780 216 758 Z" fill="url(#${u}-lth)" stroke="#000" stroke-opacity=".5"/>
+<path d="M252 520 L548 520 L539 622 Q400 654 261 622 Z" fill="url(#${u}-flp)"/>
+<path d="M262 618 Q400 650 538 618" fill="none" stroke="#d9b36a" stroke-width="1.6" stroke-dasharray="5 4" opacity=".65"/>
+<path d="M256 528 L544 528" stroke="#d9b36a" stroke-width="1.4" stroke-dasharray="5 4" opacity=".4"/>
+<rect x="381" y="600" width="38" height="28" rx="7" fill="url(#${u}-gold)"/><circle cx="400" cy="614" r="5.5" fill="#6d4e18"/>
+<path d="M232 690 L568 690" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+<rect x="365" y="698" width="70" height="17" rx="4" fill="url(#${u}-goldH)" opacity=".95"/>
+<text x="400" y="710" text-anchor="middle" font-family="Sora,sans-serif" font-size="9" letter-spacing="4" fill="#3a2a0c">NOIR</text>
+<path d="M262 540 L306 780" stroke="#fff" stroke-width="20" opacity=".05"/>
+<circle cx="272" cy="778" r="5" fill="url(#${u}-gold)"/><circle cx="352" cy="781" r="5" fill="url(#${u}-gold)"/><circle cx="448" cy="781" r="5" fill="url(#${u}-gold)"/><circle cx="528" cy="778" r="5" fill="url(#${u}-gold)"/>`}}
+function pSilk(u){return{shadow:{cx:400,rx:205},defs:`
+<linearGradient id="${u}-slk" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#f8ddca"/><stop offset=".45" stop-color="#e8a7b8"/><stop offset="1" stop-color="#8e4a63"/></linearGradient>
+<linearGradient id="${u}-slk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9d9"/><stop offset="1" stop-color="#c97d95"/></linearGradient>`,
+body:`<circle cx="400" cy="192" r="32" fill="none" stroke="url(#${u}-goldH)" stroke-width="8"/>
+<path d="M400 225 C300 300 330 420 265 520 C215 600 285 690 235 780 L565 780 C520 700 585 610 540 520 C495 430 505 310 400 225 Z" fill="url(#${u}-slk)"/>
+<path d="M400 225 C360 330 380 470 330 580 C300 650 340 720 315 780 L372 780 C395 700 360 620 395 540 C430 450 420 330 400 225 Z" fill="#6d3049" opacity=".38"/>
+<path d="M400 225 C450 320 430 460 470 560 C500 640 470 710 495 780 L540 780 C560 700 520 620 545 530 C570 440 505 320 400 225 Z" fill="url(#${u}-slk2)" opacity=".5"/>
+<path d="M389 250 C340 340 356 470 305 570" fill="none" stroke="#fff" stroke-width="3.5" opacity=".5" stroke-linecap="round"/>
+<path d="M418 252 C452 340 440 470 478 566" fill="none" stroke="#fff" stroke-width="2.5" opacity=".35" stroke-linecap="round"/>
+<path d="M300 640 C280 700 300 745 282 778" fill="none" stroke="#ffd9c9" stroke-width="2.5" opacity=".4"/>
+<ellipse cx="400" cy="778" rx="192" ry="17" fill="#a05a74" opacity=".55"/>
+<ellipse cx="400" cy="774" rx="150" ry="11" fill="#e8a7b8" opacity=".5"/>
+<circle cx="400" cy="232" r="11" fill="url(#${u}-gold)"/><circle cx="400" cy="232" r="4" fill="#fff" opacity=".85"/>
+<circle cx="388" cy="226" r="4.5" fill="url(#${u}-gold)"/><circle cx="412" cy="226" r="4.5" fill="url(#${u}-gold)"/><circle cx="392" cy="243" r="4.5" fill="url(#${u}-gold)"/><circle cx="408" cy="243" r="4.5" fill="url(#${u}-gold)"/>
+${star(470,330,7,.6)}`}}
+function pCream(u){return{shadow:{cx:410,rx:225},defs:`
+<linearGradient id="${u}-frs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3ec" stop-opacity=".95"/><stop offset="1" stop-color="#e2beb5" stop-opacity=".85"/></linearGradient>
+<linearGradient id="${u}-rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cdb4"/><stop offset=".5" stop-color="#cd9070"/><stop offset="1" stop-color="#8a5a40"/></linearGradient>
+<linearGradient id="${u}-crm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf6ef"/><stop offset="1" stop-color="#e3c8bc"/></linearGradient>`,
+body:`<rect x="300" y="562" width="200" height="218" rx="26" fill="url(#${u}-frs)" stroke="#fff" stroke-opacity=".4"/>
+<rect x="312" y="574" width="16" height="190" rx="8" fill="#fff" opacity=".5"/>
+<rect x="292" y="502" width="216" height="66" rx="15" fill="url(#${u}-rg)"/>
+<ellipse cx="400" cy="503" rx="108" ry="10" fill="#f8d9c2"/>
+<path d="M300 522 h200 M300 538 h200 M300 554 h200" stroke="#000" stroke-opacity=".14" stroke-width="2.5"/>
+<text x="400" y="652" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="25" letter-spacing="4" fill="#6d4436">VELVET</text>
+<line x1="345" y1="668" x2="455" y2="668" stroke="#a06a52" stroke-opacity=".7"/>
+<text x="400" y="688" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" letter-spacing="2.5" fill="#8a5c48">RENEWAL · NIGHT CREAM</text>
+<text x="400" y="706" text-anchor="middle" font-family="Sora,sans-serif" font-size="8" letter-spacing="2" fill="#a97f68">50 g</text>
+<ellipse cx="565" cy="756" rx="36" ry="14" fill="url(#${u}-crm)"/><ellipse cx="565" cy="739" rx="28" ry="12" fill="url(#${u}-crm)"/><ellipse cx="565" cy="724" rx="19" ry="10" fill="url(#${u}-crm)"/>
+<path d="M553 716 Q565 696 577 716 Q565 708 553 716 Z" fill="#fdf6ef"/>
+<path d="M545 750 q10 -6 22 -2" stroke="#c99e8e" stroke-width="2" fill="none" opacity=".6"/>
+<ellipse cx="252" cy="768" rx="26" ry="11" fill="#c96a86" opacity=".8" transform="rotate(-18 252 768)"/>
+<ellipse cx="286" cy="778" rx="20" ry="8" fill="#a04a66" opacity=".8" transform="rotate(12 286 778)"/>
+${star(505,540,7,.55)}`}}
+function pSerum(u,anim){const drop=anim?
+`<g transform="translate(565,470)"><g><path d="M0 -16 C10 -4 12 4 12 10 A12 12 0 1 1 -12 10 C-12 4 -10 -4 0 -16Z" fill="url(#${u}-sr)"/><circle cx="-4" cy="6" r="3" fill="#fff" opacity=".85"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 282" dur="2.4s" calcMode="spline" keySplines=".5 0 .9 .45" keyTimes="0;1" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.86;1" dur="2.4s" repeatCount="indefinite"/></g></g>
+<ellipse cx="565" cy="778" rx="10" ry="3" fill="none" stroke="#7fe6ff" stroke-width="2">
+<animate attributeName="rx" values="8;58" dur="2.4s" begin="1.95s" repeatCount="indefinite"/><animate attributeName="ry" values="2;13" dur="2.4s" begin="1.95s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0" dur="2.4s" begin="1.95s" repeatCount="indefinite"/></ellipse>`:
+`<g transform="translate(565,540)"><path d="M0 -16 C10 -4 12 4 12 10 A12 12 0 1 1 -12 10 C-12 4 -10 -4 0 -16Z" fill="url(#${u}-sr)"/><circle cx="-4" cy="6" r="3" fill="#fff" opacity=".85"/></g>
+<ellipse cx="565" cy="778" rx="34" ry="8" fill="none" stroke="#7fe6ff" stroke-width="1.6" opacity=".35"/><ellipse cx="565" cy="778" rx="55" ry="12" fill="none" stroke="#7fe6ff" stroke-width="1.2" opacity=".16"/>`;
+return{shadow:{cx:415,rx:220},defs:`
+<linearGradient id="${u}-sr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5f1ff"/><stop offset=".5" stop-color="#31b6d8"/><stop offset="1" stop-color="#0b5e7a"/></linearGradient>
+<linearGradient id="${u}-sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bff1ff" stop-opacity=".2"/><stop offset="1" stop-color="#4db6d8" stop-opacity=".08"/></linearGradient>`,
+body:`<rect x="330" y="470" width="140" height="310" rx="18" fill="url(#${u}-sg)" stroke="#bef0ff" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="340" y="562" width="120" height="208" rx="13" fill="url(#${u}-sr)" opacity=".92"/>
+<ellipse cx="400" cy="563" rx="59" ry="8" fill="#c9f6ff" opacity=".85"/>
+<rect x="392" y="474" width="16" height="252" rx="7" fill="#fff" opacity=".22"/>
+<rect x="352" y="380" width="96" height="96" rx="13" fill="#0d1b2a" stroke="#5de4ff" stroke-opacity=".35"/>
+<ellipse cx="400" cy="381" rx="48" ry="8" fill="#16283c"/>
+<rect x="368" y="345" width="64" height="42" rx="14" fill="#101f30" stroke="#5de4ff" stroke-opacity=".25"/>
+<rect x="342" y="486" width="10" height="270" rx="5" fill="#fff" opacity=".32"/>
+<text x="400" y="694" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" letter-spacing="4" fill="#d9f8ff">DEW Nº04</text>
+<text x="400" y="714" text-anchor="middle" font-family="Sora,sans-serif" font-size="7.5" letter-spacing="2" fill="#8fd6e8">HYALURONIC + B5 · 30 ml</text>
+${drop}${star(478,432,8,.6)}`}}
+function pRing(u){return{shadow:{cx:400,rx:165},defs:`
+<linearGradient id="${u}-vlv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171130"/><stop offset="1" stop-color="#0c0a1c"/></linearGradient>`,
+body:`<rect x="322" y="688" width="156" height="92" rx="13" fill="url(#${u}-vlv)" stroke="#3a2f63" stroke-opacity=".6"/>
+<ellipse cx="400" cy="690" rx="78" ry="11" fill="#221a44"/>
+<circle cx="400" cy="640" r="95" fill="none" stroke="url(#${u}-gold)" stroke-width="20"/>
+<path d="M318 594 A95 95 0 0 1 400 545" fill="none" stroke="#fff2c8" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+<path d="M470 700 A95 95 0 0 1 400 735" fill="none" stroke="#5e4212" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+<rect x="352" y="524" width="9" height="20" rx="3" fill="url(#${u}-gold)" transform="rotate(-16 356 534)"/>
+<rect x="439" y="524" width="9" height="20" rx="3" fill="url(#${u}-gold)" transform="rotate(16 444 534)"/>
+<polygon points="378,506 422,506 414,517 386,517" fill="#ffffff" opacity=".96"/>
+<polygon points="378,506 386,517 352,534" fill="#cfeeff"/>
+<polygon points="422,506 448,534 414,517" fill="#a8dcf6"/>
+<polygon points="386,517 414,517 400,534" fill="#e8f7ff"/>
+<polygon points="352,534 400,534 400,556" fill="#bfe9ff"/>
+<polygon points="448,534 400,534 400,556" fill="#7cc4e8"/>
+<line x1="352" y1="534" x2="448" y2="534" stroke="#fff" stroke-width="1.4" opacity=".8"/>
+${star(432,500,15,.95)}${star(362,545,8,.7)}${star(455,556,5,.5)}`}}
+function pWatch(u,anim){let ticks="";for(let i=0;i<60;i++){const a=i*6*Math.PI/180,maj=i%5===0,r1=127,r2=maj?112:120;const x1=(400+r1*Math.sin(a)).toFixed(1),y1=(560-r1*Math.cos(a)).toFixed(1),x2=(400+r2*Math.sin(a)).toFixed(1),y2=(560-r2*Math.cos(a)).toFixed(1);ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${maj?"#d7e6f2":"#46607a"}" stroke-width="${maj?3:1.2}"/>`}
+let burst="";for(let i=0;i<36;i++){const a=i*10*Math.PI/180;burst+=`<line x1="${(400+22*Math.sin(a)).toFixed(1)}" y1="${(560-22*Math.cos(a)).toFixed(1)}" x2="${(400+132*Math.sin(a)).toFixed(1)}" y2="${(560-132*Math.cos(a)).toFixed(1)}" stroke="#fff" stroke-opacity=".05" stroke-width="1.5"/>`}
+const sec=anim?`<g transform="translate(400,560)"><g><rect x="-1.6" y="-120" width="3.2" height="138" rx="1.6" fill="#5de4ff"/><circle cy="16" r="6" fill="#5de4ff"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></g></g>`
+:`<g transform="translate(400,560) rotate(130)"><rect x="-1.6" y="-120" width="3.2" height="138" rx="1.6" fill="#5de4ff"/><circle cy="16" r="6" fill="#5de4ff"/></g>`;
+const sweep=anim?`<g transform="translate(400,560)"><path d="M0 0 L-34 -132 A136 136 0 0 1 34 -132 Z" fill="#fff" opacity=".06"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></path></g>`:"";
+return{shadow:{cx:400,rx:175},defs:`
+<linearGradient id="${u}-stl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f8"/><stop offset=".5" stop-color="#9fb0bf"/><stop offset="1" stop-color="#5b6b7a"/></linearGradient>
+<radialGradient id="${u}-dl"><stop offset="0" stop-color="#1b3050"/><stop offset="1" stop-color="#060d18"/></radialGradient>
+<linearGradient id="${u}-stp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f3743"/><stop offset=".5" stop-color="#1a2029"/><stop offset="1" stop-color="#262e39"/></linearGradient>`,
+body:`<rect x="372" y="262" width="56" height="152" rx="14" fill="url(#${u}-stp)"/><rect x="372" y="704" width="56" height="72" rx="12" fill="url(#${u}-stp)"/>
+<path d="M380 270 v136 M420 270 v136 M380 712 v56 M420 712 v56" stroke="#d9b36a" stroke-width="1.3" stroke-dasharray="4 4" opacity=".45"/>
+<rect x="548" y="546" width="17" height="28" rx="5" fill="url(#${u}-gold)"/><path d="M552 550 v20 M557 550 v20" stroke="#6d4e18" stroke-width="1.5"/>
+<circle cx="400" cy="560" r="150" fill="url(#${u}-stl)"/>
+<circle cx="400" cy="560" r="137" fill="#0b1220" stroke="#cfd9e2" stroke-width="2"/>
+<circle cx="400" cy="560" r="132" fill="url(#${u}-dl)"/>${burst}${ticks}
+<text x="400" y="502" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" letter-spacing="5" fill="#dfe9f2">MERIDIAN</text>
+<text x="400" y="624" text-anchor="middle" font-family="Sora,sans-serif" font-size="7" letter-spacing="3" fill="#7f95a8">AUTOMATIC</text>
+<rect x="463" y="550" width="27" height="20" rx="3" fill="#0a141f" stroke="#46607a"/><text x="476.5" y="564.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="10" fill="#cfe3f2">13</text>
+<g transform="translate(400,560) rotate(-60)"><rect x="-4.5" y="-80" width="9" height="88" rx="4" fill="#e8f2fa"/></g>
+<g transform="translate(400,560) rotate(48)"><rect x="-3.5" y="-114" width="7" height="122" rx="3.5" fill="#e8f2fa"/></g>
+${sec}<circle cx="400" cy="560" r="9" fill="url(#${u}-gold)" stroke="#0a141f" stroke-width="2"/>
+<path d="M312 468 A160 160 0 0 1 508 452" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".09"/>${sweep}`}}
+function pCoffee(u,anim){const steamPaths=[[368,0],[400,1.3],[432,2.6]].map(([x,b],i)=>anim?
+`<g transform="translate(${x},568)" opacity="0"><path d="M0 0 C-14 -24 14 -44 0 -70 C-12 -92 8 -108 2 -126" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+<animateTransform attributeName="transform" type="translate" values="${x} 578;${x} 522" dur="4s" begin="${b}s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;.42;0" keyTimes="0;.4;1" dur="4s" begin="${b}s" repeatCount="indefinite"/></g>`:
+`<path d="M${x} 568 C${x-14} 544 ${x+14} 524 ${x} 498 C${x-12} 476 ${x+8} 460 ${x+2} 442" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" opacity="${i===1?.2:.12}"/>`).join("");
+const swirlIn=`<path d="M0 0 C14 -10 34 -4 34 12 C34 30 10 36 -6 28 C-26 18 -22 -12 2 -22 C30 -34 58 -12 56 16 C54 44 20 58 -12 48" stroke="#e9c9a0" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/>`;
+const swirl=anim?`<g transform="translate(400,600) scale(1,.3)"><g>${swirlIn}<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/></g></g>`
+:`<g transform="translate(400,600) scale(1,.3)">${swirlIn}</g>`;
+const bean=(x,y,r)=>`<g transform="translate(${x},${y}) rotate(${r})"><ellipse rx="16" ry="11" fill="#4a2b15"/><path d="M-11 0 Q0 7 11 0" stroke="#241206" stroke-width="3" fill="none"/></g>`;
+return{shadow:{cx:400,rx:215},defs:`
+<linearGradient id="${u}-cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7efe6"/><stop offset="1" stop-color="#d0bba6"/></linearGradient>
+<linearGradient id="${u}-sau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe4d6"/><stop offset="1" stop-color="#bda88f"/></linearGradient>
+<radialGradient id="${u}-cre"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#7c4a20"/></radialGradient>`,
+body:`<ellipse cx="400" cy="764" rx="200" ry="30" fill="url(#${u}-sau)"/><ellipse cx="400" cy="758" rx="150" ry="20" fill="#a08a70" opacity=".55"/>
+<path d="M500 622 C562 618 562 692 498 698" fill="none" stroke="#c9b39c" stroke-width="16"/>
+<path d="M500 622 C558 620 558 690 498 696" fill="none" stroke="#f2e7db" stroke-width="9"/>
+<path d="M300 600 L500 600 L481 742 Q400 764 319 742 Z" fill="url(#${u}-cup)"/>
+<path d="M312 612 L326 738" stroke="#fff" stroke-width="10" opacity=".4" stroke-linecap="round"/>
+<ellipse cx="400" cy="600" rx="100" ry="26" fill="#efe4d8"/>
+<ellipse cx="400" cy="600" rx="88" ry="20" fill="url(#${u}-cre)"/>
+${swirl}${steamPaths}
+${bean(238,772,-24)}${bean(268,786,18)}${bean(560,778,40)}${bean(596,764,-12)}${bean(540,790,75)}`}}
+function pHoney(u){let hex="";const r=rng(hash(u+"hx"));for(let i=0;i<9;i++){const cx=80+r()*640,cy=80+r()*520,rad=26+r()*36;let pts="";for(let k=0;k<6;k++){const a=(k*60+30)*Math.PI/180;pts+=`${(cx+rad*Math.cos(a)).toFixed(0)},${(cy+rad*Math.sin(a)).toFixed(0)} `}hex+=`<polygon points="${pts}" fill="none" stroke="#f5c26b" stroke-opacity=".07" stroke-width="1.5"/>`}
+return{shadow:{cx:440,rx:235},defs:`
+<linearGradient id="${u}-hn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd66e"/><stop offset=".5" stop-color="#e09a1f"/><stop offset="1" stop-color="#8a5a0a"/></linearGradient>
+<linearGradient id="${u}-wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c49a66"/><stop offset="1" stop-color="#7a5432"/></linearGradient>
+<linearGradient id="${u}-hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe3a0" stop-opacity=".3"/><stop offset="1" stop-color="#e09a1f" stop-opacity=".12"/></linearGradient>`,
+body:`${hex}
+<path d="M320 520 L480 520 L500 562 L500 740 Q500 780 460 780 L340 780 Q300 780 300 740 L300 562 Z" fill="url(#${u}-hg)" stroke="#ffd98f" stroke-opacity=".4" stroke-width="1.5"/>
+<path d="M310 574 L490 574 L492 740 Q492 772 458 772 L342 772 Q308 772 308 740 Z" fill="url(#${u}-hn)" opacity=".95"/>
+<ellipse cx="400" cy="575" rx="90" ry="10" fill="#ffe3a0" opacity=".85"/><rect x="312" y="468" width="176" height="56" rx="11" fill="url(#${u}-wd)"/>
+<path d="M320 482 q80 8 160 0 M320 498 q80 -8 160 0 M320 512 q80 6 160 0" stroke="#5e3f22" stroke-width="1.6" fill="none" opacity=".6"/>
+<polygon points="400,606 434,626 434,664 400,684 366,664 366,626" fill="#0e1a2b" opacity=".92" stroke="#f5c26b" stroke-opacity=".65"/>
+<text x="400" y="642" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="15" letter-spacing="2" fill="#f2d9a0">GOLDEN</text>
+<text x="400" y="660" text-anchor="middle" font-family="Sora,sans-serif" font-size="7" letter-spacing="2" fill="#c9a86a">RAW HONEY</text>
+<rect x="316" y="584" width="10" height="160" rx="5" fill="#fff" opacity=".28"/>
+<rect x="569" y="474" width="12" height="298" rx="6" fill="url(#${u}-wd)"/>
+<ellipse cx="575" cy="436" rx="24" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="450" rx="29" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="464" rx="25" ry="9" fill="url(#${u}-wd)"/><ellipse cx="575" cy="477" rx="19" ry="8" fill="url(#${u}-wd)"/>
+<path d="M575 484 C570 540 581 600 575 660 C572 706 580 744 575 772" stroke="url(#${u}-hn)" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M597 560 C603 570 604 576 604 581 A8 8 0 1 1 588 581 C588 576 591 570 597 560Z" fill="url(#${u}-hn)"/>
+<ellipse cx="575" cy="777" rx="38" ry="8" fill="#e09a1f" opacity=".85"/>
+${star(490,500,8,.6)}`}}
+function pFlat(u){return{defs:"",body:`
+<rect x="0" y="0" width="800" height="780" fill="#c3c9ce"/>
+<rect x="0" y="700" width="800" height="300" fill="#9a9186"/>
+<line x1="0" y1="700" x2="800" y2="700" stroke="#7d766c" stroke-width="3"/>
+<radialGradient id="${u}-fl2"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<ellipse cx="230" cy="180" rx="260" ry="220" fill="url(#${u}-fl2)"/>
+<ellipse cx="470" cy="712" rx="170" ry="22" fill="#3a352e" opacity=".55"/>
+<g transform="rotate(-3 400 600)">
+<rect x="290" y="430" width="220" height="280" rx="20" fill="#dde3e7" stroke="#aab3ba" stroke-width="2"/>
+<rect x="301" y="470" width="198" height="230" rx="14" fill="#d99a3f"/>
+<path d="M320 430 C320 405 350 390 372 386 L428 386 C450 390 480 405 480 430 Z" fill="#dde3e7" stroke="#aab3ba" stroke-width="2"/>
+<rect x="372" y="352" width="56" height="36" fill="#cfd6db"/>
+<rect x="362" y="276" width="76" height="80" rx="8" fill="#caa14e"/>
+<rect x="330" y="520" width="140" height="100" rx="4" fill="#f4f4f2"/>
+<text x="400" y="562" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="4" fill="#8a8f94">AURUM</text>
+<text x="400" y="590" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#a4a9ae">EAU DE PARFUM</text>
+<rect x="310" y="446" width="26" height="240" fill="#fff" opacity=".55"/>
+</g>
+<path d="M40 760 C140 720 200 790 320 758" stroke="#5c564d" stroke-width="9" fill="none" opacity=".8"/>
+<polygon points="600,730 700,712 726,760 640,782" fill="#e8e6e1"/><polygon points="640,782 726,760 700,796 620,798" fill="#d5d2cb"/>
+<rect x="620" y="120" width="120" height="160" rx="6" fill="#b3b9bf"/><rect x="632" y="132" width="96" height="136" fill="#a7adb4"/>
+<text x="30" y="52" font-family="Arial,sans-serif" font-size="22" fill="#7d848b">IMG_2041 · auto</text>`}}
+
+const BUILD={perfume:pPerfume,bag:pBag,silk:pSilk,cream:pCream,serum:pSerum,ring:pRing,watch:pWatch,coffee:pCoffee,honey:pHoney};
+function makeScene(key,u,opts={}){
+ const gels={perfume:["#1f7fae","#c98a2e"],bag:["#b07a2e","#2f6fae"],silk:["#c95f82","#d9a05a"],cream:["#c95f82","#c9834a"],serum:["#1f9fbf","#2f6fdf"],ring:["#6b4fd8","#1f8fbf"],watch:["#1f8fbf","#3a5fd8"],coffee:["#c97a2e","#a04a1f"],honey:["#d8a02e","#c97a2e"]}[key]||["#1f7fae","#c98a2e"];
+ const p=BUILD[key](u,!!opts.anim);
+ const arcs=opts.hero?`<circle cx="400" cy="470" r="300" fill="none" stroke="#5de4ff" stroke-opacity=".09" stroke-dasharray="3 7"/><circle cx="400" cy="470" r="345" fill="none" stroke="#8b7bff" stroke-opacity=".07" stroke-dasharray="2 9"/>`:"";
+ return `<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${key} concept visual"><defs>${commonDefs(u,gels[0],gels[1])}${p.defs}</defs>
+<rect width="800" height="1000" fill="url(#${u}-bg)"/>
+<ellipse cx="150" cy="300" rx="360" ry="330" fill="url(#${u}-ga)"/><ellipse cx="670" cy="430" rx="360" ry="330" fill="url(#${u}-gb)"/>${arcs}
+<rect y="${FLOOR}" width="800" height="220" fill="url(#${u}-fl)"/>
+<line x1="0" y1="${FLOOR}" x2="800" y2="${FLOOR}" stroke="#96dcff" stroke-opacity=".13"/>
+<ellipse cx="${p.shadow.cx}" cy="${FLOOR+3}" rx="${p.shadow.rx}" ry="26" fill="url(#${u}-sh)"/>
+<g id="${u}-p">${p.body}</g>
+<g mask="url(#${u}-rm)" opacity=".17"><use href="#${u}-p" transform="translate(0,${FLOOR*2}) scale(1,-1)"/></g>
+${dustStr(u,key)}
+<rect width="800" height="1000" fill="url(#${u}-vg)"/></svg>`}
+function makeFlat(u){const p=pFlat(u);return `<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Client snapshot illustration"><defs>${p.defs}</defs>${p.body}<radialGradient id="${u}-fv" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#20242a" stop-opacity=".35"/></radialGradient><rect width="800" height="1000" fill="url(#${u}-fv)"/></svg>`}
+
+/* ================= DATA ================= */
+const CATS={pv:"cat_pv",bs:"cat_bs",ja:"cat_ja",fh:"cat_fh"};
+const SCENES=[
+{key:"perfume",image:"../assets/samples/perfume-amber.webp",cat:"pv",title:"Aurum — Amber Parfum",brief:{en:"Amber-glass parfum study. Cross-lit cyan and warm gels rebuild the glass, liquid and gold hardware into a launch-ready hero frame.",id:"Studi parfum kaca amber. Gel silang cyan dan hangat membangun ulang kaca, cairan, dan detail emas menjadi frame hero siap launch."},deliver:{en:["5-frame still set","15 s concept film"],id:["Set foto 5 frame","Film konsep 15 dtk"]}},
+{key:"serum",cat:"bs",title:"Lumière — Hydration Serum",brief:{en:"A clean clinical serum concept with cool reflections, glass detail and a fresh water atmosphere.",id:"Konsep serum klinis dengan refleksi dingin, detail kaca, dan suasana air yang segar."},deliver:{en:["5-frame still set","Web + social exports"],id:["Set foto 5 frame","Ekspor web + sosial"]}},
+{key:"cream",cat:"bs",title:"Velora — Botanical Face Cream",brief:{en:"A premium cream concept focused on tactile texture, soft highlights and clean packaging presentation.",id:"Konsep krim premium yang menonjolkan tekstur, highlight lembut, dan presentasi kemasan yang bersih."},deliver:{en:["5-frame still set","Texture macro frames"],id:["Set foto 5 frame","Frame makro tekstur"]}},
+{key:"cream",cat:"bs",title:"Velvet Renewal — Night Cream",brief:{en:"Night-cream jar with texture dollop. Rose-gel lighting keeps the formula readable and the packaging premium.",id:"Jar krim malam dengan dollop tekstur. Pencahayaan gel rose menjaga formula terbaca dan kemasan tetap premium."},deliver:{en:["5-frame still set","Texture macro frames"],id:["Set foto 5 frame","Frame makro tekstur"]}},
+{key:"serum",image:"../assets/samples/serum-hero.webp",cat:"bs",title:"Dew Nº04 — Hyaluronic Serum",brief:{en:"Clinical-clean serum study. A suspended drop and measured ripples communicate actives without a single word.",id:"Studi serum bersih-klinis. Tetesan melayang dan riak terukur mengomunikasikan kandungan aktif tanpa sepatah kata pun."},deliver:{en:["5-frame still set","15 s drop-loop film"],id:["Set foto 5 frame","Film loop tetes 15 dtk"]}},
+{key:"ring",image:"../assets/samples/gold-jewelry.webp",cat:"ja",title:"Solstice — Solitaire Ring",brief:{en:"Solitaire on velvet. Facet mapping and controlled sparkle flares keep the stone brilliant — never plastic.",id:"Solitaire di atas velvet. Pemetaan faset dan flare kilau terkontrol menjaga batu tetap cemerlang — tidak pernah terlihat plastik."},deliver:{en:["5-frame still set","Macro detail frames"],id:["Set foto 5 frame","Frame detail makro"]}},
+{key:"watch",cat:"ja",title:"Meridian — Automatic Watch",brief:{en:"Automatic dial at 10:08. Sunburst texture, applied indices and a cyan rim separate it from flat catalog shots.",id:"Dial automatic pada 10:08. Tekstur sunburst, indeks teraplikasi, dan rim cyan membedakannya dari foto katalog yang datar."},deliver:{en:["5-frame still set","15 s sweep film"],id:["Set foto 5 frame","Film sweep 15 dtk"]}},
+{key:"coffee",image:"../assets/samples/coffee-product.webp",cat:"fh",title:"First Pour — Specialty Coffee",brief:{en:"First-pour ritual for specialty cafés. Crema swirl and warm steam build appetite appeal in a single frame.",id:"Ritual tuangan pertama untuk kafe specialty. Swirl crema dan uap hangat membangun selera dalam satu frame."},deliver:{en:["5-frame still set","15 s steam film"],id:["Set foto 5 frame","Film uap 15 dtk"]}},
+{key:"honey",image:"../assets/samples/food-hospitality.webp",cat:"fh",title:"Table Stories — Food & Hospitality",brief:{en:"A food and hospitality concept framed around rich texture, warm light and an appetising editorial finish.",id:"Konsep kuliner dan hospitality yang menonjolkan tekstur, cahaya hangat, dan finishing editorial yang menggugah selera."},deliver:{en:["5-frame still set","Web + social exports"],id:["Set foto 5 frame","Ekspor web + sosial"]}}
+];
+const PKGS=[
+{id:"p1",tag:{en:"01 · Still imagery",id:"01 · Citra diam"},t:"sv1_t",desc:{en:"A focused visual refresh for one product or SKU.",id:"Refresh visual terfokus untuk satu produk atau SKU."},
+ feat:{en:["5 final product images","1 product / SKU","1 approved visual direction","Web and social-ready exports","Up to 2 revision rounds","Delivery: 5–7 business days"],id:["5 gambar produk final","1 produk / SKU","1 arah visual disetujui","Ekspor siap web & media sosial","Hingga 2 ronde revisi","Pengiriman: 5–7 hari kerja"]},
+ idr:{now:"Rp500.000",was:""},usd:{now:"US$49",was:"US$99"}},
+{id:"p2",tag:{en:"02 · Motion",id:"02 · Motion"},t:"sv2_t",desc:{en:"A short cinematic film that brings your product’s details and character to life.",id:"Film sinematik pendek yang menghidupkan detail dan karakter produkmu."},
+ feat:{en:["1 product film, up to 15 seconds","1 product / SKU","3–5 visual scenes, per brief","Editing and sound design","1 agreed aspect ratio","Up to 2 revision rounds","Delivery: 7–10 business days"],id:["1 film produk, hingga 15 detik","1 produk / SKU","3–5 scene visual, sesuai brief","Editing dan sound design","1 rasio aspek disepakati","Hingga 2 ronde revisi","Pengiriman: 7–10 hari kerja"]},
+ idr:{now:"Rp1.500.000",was:""},usd:{now:"US$149",was:"US$299"}},
+{id:"p3",feat:true,tag:{en:"03 · Complete set",id:"03 · Set lengkap"},t:"sv3_t",desc:{en:"A cohesive photo and motion set produced under one visual direction.",id:"Set foto dan motion yang kohesif, diproduksi dalam satu arah visual."},
+ feat:{en:["5 final product images","1 product film, up to 15 seconds","1 product / SKU","Shared campaign visual direction","Web and social-ready exports","Up to 2 revision rounds","Delivery: 10–14 business days"],id:["5 gambar produk final","1 film produk, hingga 15 detik","1 produk / SKU","Arah visual kampanye bersama","Ekspor siap web & media sosial","Hingga 2 ronde revisi","Pengiriman: 10–14 hari kerja"]},
+ idr:{now:"Rp1.800.000",was:""},usd:{now:"US$179",was:""}}
+];
+const FAQ=[
+{q:{en:"Do I need to ship my product to you?",id:"Apakah saya perlu mengirim produk fisik?"},a:{en:"No. The entire pipeline is remote. You send clear, high-resolution photos from multiple angles plus readable label close-ups — no courier, no studio visit, no risk to your stock.",id:"Tidak. Seluruh alur kerja remote. Kamu cukup mengirim foto resolusi tinggi yang jelas dari berbagai sudut plus close-up label yang terbaca — tanpa kurir, tanpa kunjungan studio, tanpa risiko pada stokmu."}},
+{q:{en:"What photos do you need from me?",id:"Foto seperti apa yang dibutuhkan?"},a:{en:"2–3 sharp photos of the product from different angles, close-ups of packaging and labels, your brand assets (logo, colours) and any visual references you like. Phone photos are fine if they’re sharp and well-lit.",id:"2–3 foto tajam produk dari berbagai sudut, close-up kemasan dan label, aset brand (logo, warna), serta referensi visual yang kamu suka. Foto HP pun bisa selama tajam dan cukup cahaya."}},
+{q:{en:"Is this AI-generated imagery?",id:"Apakah ini gambar buatan AI?"},a:{en:"Scenes are AI-assisted where appropriate, then every element is reviewed, relit, retouched and manually finished. Portfolio pieces are openly labelled as concept studies — your commissioned work is built from your real product photos.",id:"Scene dibuat berbasis AI bila sesuai, lalu setiap elemen ditinjau, di-relight, retouch, dan diselesaikan manual. Karya portofolio dilabeli terbuka sebagai studi konsep — proyekmu dibangun dari foto produk aslimu."}},
+{q:{en:"Who owns the final files?",id:"Siapa yang memiliki file final?"},a:{en:"Commissioned assets include digital commercial usage for your own brand channels, per the agreed quote. Expanded usage (paid ads at scale, retail, licensing) is quoted separately so terms stay clear.",id:"Aset yang dipesan mencakup hak guna komersial digital untuk kanal brand-mu sendiri, sesuai quote. Penggunaan yang diperluas (iklan berbayar skala besar, retail, lisensi) di-quote terpisah agar ketentuannya jelas."}},
+{q:{en:"How does payment work?",id:"Bagaimana sistem pembayarannya?"},a:{en:"A 50% deposit reserves your production slot after the written scope and timeline are confirmed. The remaining 50% is due only after you approve the final preview — before clean high-resolution files are delivered.",id:"DP 50% mengamankan slot produksi setelah scope dan timeline tertulis dikonfirmasi. Sisa 50% jatuh tempo hanya setelah kamu menyetujui preview final — sebelum file bersih resolusi tinggi dikirim."}},
+{q:{en:"What if I want changes?",id:"Bagaimana jika saya ingin perubahan?"},a:{en:"Two consolidated revision rounds are included within the approved direction. A new concept, different product or changed direction is treated as additional scope and quoted separately — no surprise invoices.",id:"Dua ronde revisi terkoordinasi termasuk dalam arah yang disetujui. Konsep baru, produk berbeda, atau perubahan arah diperlakukan sebagai scope tambahan dan di-quote terpisah — tanpa tagihan kejutan."}},
+{q:{en:"Do you work with international brands?",id:"Apakah melayani brand internasional?"},a:{en:"Yes. The studio is remote-first with international USD pricing, English communication and export-ready deliverables. Time-zone friendly async updates keep projects moving wherever you are.",id:"Ya. Studio ini remote-first dengan harga USD internasional, komunikasi bahasa Inggris, dan deliverables siap ekspor. Update async yang ramah zona waktu menjaga proyek tetap berjalan di mana pun kamu berada."}},
+{q:{en:"Can you handle multiple SKUs?",id:"Bisa menangani banyak SKU?"},a:{en:"Yes — additional SKUs are quoted separately, and a Visual Campaign keeps every product under one shared visual direction so your catalog stays consistent.",id:"Bisa — SKU tambahan di-quote terpisah, dan Visual Campaign menjaga semua produk dalam satu arah visual bersama agar katalogmu konsisten."}}
+];
+
+/* ================= RENDER: STATIC I18N ================= */
+function applyI18n(){
+ document.documentElement.lang=state.lang;
+ document.title=state.lang==="id"?"JNR Studio — Visual produk. Dibuat untuk menjual.":"JNR Studio — Product visuals. Made to sell.";
+ $$("[data-i18n]").forEach(el=>{el.textContent=t(el.dataset.i18n)});
+ $$("[data-i18n-ph]").forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
+ $("#langEn").classList.toggle("act",state.lang==="en");
+ $("#langId").classList.toggle("act",state.lang==="id");
+ renderMarquee();renderGalleryInfo();renderFilters();renderPackages();renderMotionCaptions();renderFaq();updateBrief();
+ if(state.lbOpen)renderLbInfo();
+}
+function renderMarquee(){const items=t("mq");const one=items.map(x=>`<span>${esc(x)}</span>`).join("");$("#mq").innerHTML=one+one}
+
+/* ================= RENDER: GALLERY / FILTERS ================= */
+function buildGallery(){
+ $("#gallery").innerHTML=SCENES.map((s,i)=>`
+ <figure class="card rv" style="--d:${(i%3)*.08}s" data-idx="${i}" data-cat="${s.cat}" tabindex="0" role="button" aria-label="${esc(s.title)}">
+   <div class="art">${s.image?`<img src="${s.image}" alt="${esc(s.title)} product visual" loading="lazy">`:makeScene(s.key,"g"+i)}</div>
+   <span class="tag" data-role="concept">${esc(t("concept"))}</span>
+   <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+   <figcaption class="card-info"><span><small data-role="cat">${esc(t(CATS[s.cat]))}</small><strong>${esc(s.title)}</strong></span><span class="go">→</span></figcaption>
+ </figure>`).join("");
+ $$("#gallery .card").forEach(c=>{
+   c.addEventListener("click",()=>openLb(+c.dataset.idx));
+   c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(+c.dataset.idx)}});
+   io.observe(c);
+ });
+}
+function renderGalleryInfo(){$$("#gallery .card").forEach(c=>{const s=SCENES[+c.dataset.idx];c.querySelector('[data-role="cat"]').textContent=t(CATS[s.cat]);c.querySelector('[data-role="concept"]').textContent=t("concept")})}
+function renderFilters(){
+ const counts={all:SCENES.length};SCENES.forEach(s=>counts[s.cat]=(counts[s.cat]||0)+1);
+ const defs=[["all","f_all"],["pv","cat_pv"],["bs","cat_bs"],["ja","cat_ja"],["fh","cat_fh"]];
+ $("#filters").innerHTML=defs.map(([k,lab])=>`<button type="button" data-f="${k}" class="${state.filter===k?"act":""}">${esc(t(lab))} <b>${counts[k]||0}</b></button>`).join("");
+ $$("#filters button").forEach(b=>b.addEventListener("click",()=>{state.filter=b.dataset.f;renderFilters();applyFilter()}));
+}
+function applyFilter(){
+ $$("#gallery .card").forEach(c=>{
+   const show=state.filter==="all"||c.dataset.cat===state.filter;
+   c.classList.toggle("hide",!show);
+   if(show){c.classList.remove("on");requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.add("on")))}
+ });
+}
+
+/* ================= LIGHTBOX ================= */
+const lb=$("#lb");let lastFocus=null;
+function filteredIdx(){return SCENES.map((s,i)=>i).filter(i=>state.filter==="all"||SCENES[i].cat===state.filter)}
+function openLb(idx){
+ state.lbList=filteredIdx();state.lbPos=Math.max(0,state.lbList.indexOf(idx));state.lbOpen=true;lastFocus=document.activeElement;
+ renderLbScene();renderLbInfo();
+ lb.classList.add("open");lockScroll(true);$("#lbClose").focus();
+}
+function renderLbScene(){const s=SCENES[state.lbList[state.lbPos]];$("#lbArt").innerHTML=s.image?`<img src="${s.image}" alt="${esc(s.title)} product visual">`:makeScene(s.key,"lb");$("#lbCount").textContent=String(state.lbPos+1).padStart(2,"0")+" / "+String(state.lbList.length).padStart(2,"0")}
+function renderLbInfo(){
+ const s=SCENES[state.lbList[state.lbPos]];
+ $("#lbCat").textContent=t(CATS[s.cat])+" · "+t("concept");
+ $("#lbTitle").textContent=s.title;
+ $("#lbBrief").textContent=s.brief[state.lang];
+ $("#lbChips").innerHTML=s.deliver[state.lang].map(d=>`<span>${esc(d)}</span>`).join("");
+ $("#lbCta").href=WA+"?text="+encodeURIComponent(I18N[state.lang].wa_sim(s.title));
+}
+function lbStep(d){state.lbPos=(state.lbPos+d+state.lbList.length)%state.lbList.length;renderLbScene();renderLbInfo()}
+function closeLb(){lb.classList.remove("open");state.lbOpen=false;lockScroll(false);if(lastFocus)lastFocus.focus()}
+$("#lbClose").addEventListener("click",closeLb);
+$("#lbPrev").addEventListener("click",()=>lbStep(-1));
+$("#lbNext").addEventListener("click",()=>lbStep(1));
+lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
+lb.addEventListener("keydown",e=>{
+ if(e.key==="Tab"){const f=[...lb.querySelectorAll("button,a")].filter(x=>x.offsetParent!==null);const i=f.indexOf(document.activeElement);
+   if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}
+});
+
+/* ================= TRANSFORM SLIDER ================= */
+$("#heroArt").innerHTML=makeScene("perfume","hx",{hero:true});
+$("#cmpAfter").innerHTML=makeScene("perfume","ba");
+$("#cmpBefore").innerHTML=makeFlat("bf");
+const cmp=$("#cmp"),grip=$("#grip");let dragging=false;
+function setPos(pct){pct=Math.max(3,Math.min(97,pct));cmp.style.setProperty("--pos",pct+"%");grip.setAttribute("aria-valuenow",Math.round(pct))}
+function posFromEvent(e){const r=cmp.getBoundingClientRect();setPos((e.clientX-r.left)/r.width*100)}
+cmp.addEventListener("pointerdown",e=>{dragging=true;cmp.setPointerCapture(e.pointerId);posFromEvent(e)});
+cmp.addEventListener("pointermove",e=>{if(dragging)posFromEvent(e)});
+cmp.addEventListener("pointerup",()=>dragging=false);
+cmp.addEventListener("pointercancel",()=>dragging=false);
+grip.addEventListener("keydown",e=>{
+ const cur=parseFloat(getComputedStyle(cmp).getPropertyValue("--pos"))||52;
+ if(e.key==="ArrowLeft"){e.preventDefault();setPos(cur-4)}
+ if(e.key==="ArrowRight"){e.preventDefault();setPos(cur+4)}
+ if(e.key==="Home"){e.preventDefault();setPos(3)}
+ if(e.key==="End"){e.preventDefault();setPos(97)}
+});
+setPos(52);
+
+/* ================= MOTION ================= */
+const MOTION=[{key:"watch",t:{en:"Meridian — sweep second",id:"Meridian — jarum detik"}},{key:"serum",t:{en:"Dew Nº04 — drop & ripple",id:"Dew Nº04 — tetes & riak"}},{key:"coffee",t:{en:"First Pour — steam study",id:"First Pour — studi uap"}}];
+const motionRefs=[];
+function buildMotion(){
+ $("#vgrid").innerHTML=MOTION.map((m,i)=>`
+ <article class="vcard rv" style="--d:${i*.1}s">
+   <div class="vwrap">${makeScene(m.key,"m"+i,{anim:true})}<span class="loop"><i></i><span data-i18n="mo_loop">${esc(t("mo_loop"))}</span></span></div>
+   <div class="vfoot"><div><h3 data-mo="${i}">${esc(m.t[state.lang])}</h3><p data-role="state"></p></div>
+   <button class="vplay" type="button" data-mo-btn="${i}" aria-pressed="false"></button></div>
+ </article>`).join("");
+ $$("#vgrid .vcard").forEach((c,i)=>{
+   const svg=c.querySelector("svg"),btn=c.querySelector(".vplay");
+   motionRefs[i]={svg,btn,paused:false};
+   btn.addEventListener("click",()=>toggleMotion(i));
+   io.observe(c);
+   if(reduced)toggleMotion(i,true);else setMotionUI(i);
+ });
+}
+function toggleMotion(i,forcePause){
+ const m=motionRefs[i];m.paused=forcePause===true?true:!m.paused;
+ try{m.paused?m.svg.pauseAnimations():m.svg.unpauseAnimations()}catch(e){}
+ setMotionUI(i);
+}
+function setMotionUI(i){
+ const m=motionRefs[i];if(!m)return;
+ m.btn.innerHTML=m.paused?'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>':'<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+ m.btn.setAttribute("aria-pressed",String(m.paused));
+ m.btn.setAttribute("aria-label",m.paused?t("mo_play"):t("mo_pause"));
+ const st=m.btn.closest(".vcard").querySelector('[data-role="state"]');
+ st.textContent=(m.paused?t("mo_play"):t("mo_pause"))+" · 0"+(i+1);
+}
+function renderMotionCaptions(){MOTION.forEach((m,i)=>{const h=$(`[data-mo="${i}"]`);if(h)h.textContent=m.t[state.lang];setMotionUI(i)})}
+
+/* ================= PRICING ================= */
+const check='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+function priceOf(p){return p[state.market]}
+function renderPackages(){
+ $("#pkgGrid").innerHTML=PKGS.map((p,i)=>{const pr=priceOf(p);return `
+ <article class="pkg rv ${p.feat?"feat":""}" style="--d:${i*.08}s">
+   ${p.feat?`<span class="ribbon">★ ${esc(t("pc_best")).toUpperCase()}</span>`:""}
+   <span class="tag">${esc(p.tag[state.lang])}</span>
+   <h3>${esc(t(p.t))}</h3>
+   <p class="desc">${esc(p.desc[state.lang])}</p>
+   <span class="promo">${esc(t("pc_promo"))}</span>
+   <div class="price">${pr.was?`<span class="was">${esc(pr.was)}</span>`:""}<span class="now">${esc(pr.now)}</span><span class="per">${esc(t("pc_per"))}</span></div>
+   <ul>${p.feat[state.lang].map(f=>`<li>${check}<span>${esc(f)}</span></li>`).join("")}</ul>
+   <a class="btn ${p.feat?"gold":"ghost"}" data-pkg-cta="${p.id}" href="#" target="_blank" rel="noopener">${esc(t("pc_cta"))} ↗</a>
+ </article>`}).join("");
+ $$("#pkgGrid .pkg").forEach(el=>io.observe(el));
+ $$("#pkgGrid [data-pkg-cta]").forEach(a=>{
+   const p=PKGS.find(x=>x.id===a.dataset.pkgCta);const pr=priceOf(p);
+   a.href=WA+"?text="+encodeURIComponent(I18N[state.lang].wa_pkg(t(p.t),pr.now));
+ });
+ $("#mktId").classList.toggle("act",state.market==="id");
+ $("#mktIntl").classList.toggle("act",state.market==="intl");
+}
+$("#mktId").addEventListener("click",()=>{state.market="id";store.set("jnr-market","id");renderPackages();updateBrief()});
+$("#mktIntl").addEventListener("click",()=>{state.market="intl";store.set("jnr-market","intl");renderPackages();updateBrief()});
+
+/* ================= FAQ ================= */
+function renderFaq(){
+ $("#faqList").innerHTML=FAQ.map((f,i)=>`
+ <div class="faq rv" style="--d:${Math.min(i*.05,.3)}s">
+   <button class="faq-q" type="button" aria-expanded="false" aria-controls="fa${i}"><span>${esc(f.q[state.lang])}</span><span class="fx">+</span></button>
+   <div class="faq-a" id="fa${i}"><div><p>${esc(f.a[state.lang])}</p></div></div>
+ </div>`).join("");
+ $$("#faqList .faq").forEach(el=>{
+   io.observe(el);
+   el.querySelector(".faq-q").addEventListener("click",()=>{
+     const open=el.classList.contains("open");
+     $$("#faqList .faq.open").forEach(o=>{o.classList.remove("open");o.querySelector(".faq-q").setAttribute("aria-expanded","false")});
+     if(!open){el.classList.add("open");el.querySelector(".faq-q").setAttribute("aria-expanded","true")}
+   });
+ });
+}
+
+/* ================= BRIEF FORM ================= */
+const inName=$("#inName"),inBrand=$("#inBrand"),inCat=$("#inCat"),inPkg=$("#inPkg"),inNotes=$("#inNotes");
+function briefData(){
+ const catKey=inCat.value?("cat_"+inCat.value):null;
+ const pkgTxt=inPkg.value==="unsure"?t("bf_pkg_unsure"):(()=>{const p=PKGS.find(x=>x.id===inPkg.value);return t(p.t)+" ("+priceOf(p).now+")"})();
+ return{name:inName.value.trim()||"—",brand:inBrand.value.trim(),cat:catKey?t(catKey):"—",pkg:pkgTxt,notes:inNotes.value.trim()};
+}
+function briefMsg(){return I18N[state.lang].wa_brief(briefData())}
+function updateBrief(){
+ const msg=briefMsg();
+ $("#msgPreview").textContent=msg;
+ $("#sendWa").href=WA+"?text="+encodeURIComponent(msg);
+ $("#sendMail").href="mailto:jnrwork18@gmail.com?subject="+encodeURIComponent("JNR Studio — Project Inquiry")+"&body="+encodeURIComponent(msg);
+}
+[inName,inBrand,inCat,inPkg,inNotes].forEach(el=>el.addEventListener("input",()=>{el.closest(".field").classList.remove("err");updateBrief()}));
+function validate(){
+ let ok=true;
+ if(!inName.value.trim()){$("#fName").classList.add("err");ok=false}
+ if(!inCat.value){$("#fCat").classList.add("err");ok=false}
+ if(!ok){toast(t("toast_err"),true);(!inName.value.trim()?inName:inCat).focus()}
+ return ok;
+}
+$("#sendWa").addEventListener("click",e=>{if(!validate())e.preventDefault()});
+$("#copyMsg").addEventListener("click",async()=>{
+ if(!validate())return;
+ const msg=briefMsg();
+ try{await navigator.clipboard.writeText(msg);toast(t("toast_copy"))}
+ catch(e){const ta=document.createElement("textarea");ta.value=msg;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(t("toast_copy"))}catch(_){toast(t("toast_err"),true)}ta.remove()}
+});
+
+/* ================= TOAST ================= */
+let toastTimer=null;
+function toast(msg,warn){const el=$("#toast");el.textContent=msg;el.classList.toggle("warn",!!warn);el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2600)}
+
+/* ================= LANG ================= */
+function setLang(l){state.lang=l;store.set("jnr-lang",l);applyI18n();toast(t("toast_lang"))}
+$("#langEn").addEventListener("click",()=>{if(state.lang!=="en")setLang("en")});
+$("#langId").addEventListener("click",()=>{if(state.lang!=="id")setLang("id")});
+
+/* ================= NAV / MENU / SCROLL ================= */
+const nav=$("#nav"),burger=$("#burger"),menu=$("#menu");
+let locks=0;
+function lockScroll(on){locks=Math.max(0,locks+(on?1:-1));document.documentElement.style.overflow=locks?"hidden":"";document.body.style.overflow=locks?"hidden":""}
+function closeMenu(){if(!menu.classList.contains("open"))return;menu.classList.remove("open");menu.setAttribute("aria-hidden","true");burger.classList.remove("x");burger.setAttribute("aria-expanded","false");lockScroll(false)}
+burger.addEventListener("click",()=>{
+ const open=!menu.classList.contains("open");
+ if(open){menu.classList.add("open");menu.setAttribute("aria-hidden","false");burger.classList.add("x");burger.setAttribute("aria-expanded","true");lockScroll(true)}
+ else closeMenu();
+});
+$$("#menu a").forEach(a=>a.addEventListener("click",closeMenu));
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){if(state.lbOpen)closeLb();else closeMenu()}
+ if(state.lbOpen&&e.key==="ArrowLeft")lbStep(-1);
+ if(state.lbOpen&&e.key==="ArrowRight")lbStep(1);
+});
+$("#totop").addEventListener("click",()=>window.scrollTo({top:0,behavior:reduced?"auto":"smooth"}));
+
+/* reveal observer */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target)}}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+
+/* scroll spy */
+const spy=new IntersectionObserver(es=>es.forEach(en=>{
+ if(en.isIntersecting){$$(".navlinks a").forEach(a=>a.classList.toggle("act",a.dataset.spy===en.target.id))}
+}),{rootMargin:"-40% 0px -55% 0px"});
+["work","services","process","pricing","faq"].forEach(id=>{const s=document.getElementById(id);if(s)spy.observe(s)});
+
+/* ambient hue shift */
+const hue=new IntersectionObserver(es=>es.forEach(en=>{
+ if(en.isIntersecting){$(".b1").style.backgroundColor=en.target.dataset.g1;$(".b2").style.backgroundColor=en.target.dataset.g2}
+}),{threshold:.25});
+$$("[data-g1]").forEach(s=>hue.observe(s));
+
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(en=>{
+ if(!en.isIntersecting)return;cio.unobserve(en.target);
+ const el=en.target,end=+el.dataset.count,t0=performance.now(),dur=reduced?1:1000;
+ (function tick(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e);if(p<1)requestAnimationFrame(tick)})(t0);
+}),{threshold:.6});
+$$("[data-count]").forEach(el=>cio.observe(el));
+
+/* parallax + progress + rail */
+const plx=$$("[data-plx]");const stepsEl=$("#steps"),railFill=$("#railFill"),prog=$("#progress"),totop=$("#totop");
+let ticking=false;
+function onScroll(){
+ if(ticking)return;ticking=true;
+ requestAnimationFrame(()=>{
+   const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+   nav.classList.toggle("scrolled",y>8);
+   prog.style.width=(h>0?(y/h*100):0)+"%";
+   totop.classList.toggle("show",y>600);
+   if(!reduced&&innerWidth>860){plx.forEach(el=>{el.style.transform=`translate3d(0,${(y*parseFloat(el.dataset.plx)).toFixed(1)}px,0)`})}
+   if(stepsEl){const r=stepsEl.getBoundingClientRect();const p=Math.max(0,Math.min(1,(innerHeight*.72-r.top)/r.height));railFill.style.height=(p*100)+"%"}
+   ticking=false;
+ });
+}
+addEventListener("scroll",onScroll,{passive:true});
+
+/* ================= HERO DUST CANVAS ================= */
+(function(){
+ if(reduced)return;
+ const cv=$("#dust"),hero=$("#hero");const ctx=cv.getContext("2d");
+ let W=0,H=0,run=false,raf=null,parts=[];
+ const DPR=Math.min(devicePixelRatio||1,1.5);
+ function size(){const r=hero.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}
+ function seed(){const r=rng(20261213);parts=Array.from({length:46},()=>({x:r()*W,y:r()*H,rad:.6+r()*1.8,s:.08+r()*.3,a:.12+r()*.4,ph:r()*6.28,c:["#bfe9ff","#f5d9a0","#ffffff"][Math.floor(r()*3)]}))}
+ function loop(now){
+   if(!run)return;
+   ctx.clearRect(0,0,W,H);
+   const tt=now/1000;
+   parts.forEach(p=>{p.y-=p.s;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
+     ctx.globalAlpha=p.a*(.55+.45*Math.sin(tt*1.4+p.ph));ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.rad,0,6.283);ctx.fill()});
+   ctx.globalAlpha=1;raf=requestAnimationFrame(loop);
+ }
+ size();seed();
+ new IntersectionObserver(es=>es.forEach(en=>{
+   if(en.isIntersecting&&!run){run=true;raf=requestAnimationFrame(loop)}
+   else if(!en.isIntersecting&&run){run=false;cancelAnimationFrame(raf)}
+ }),{threshold:.05}).observe(hero);
+ addEventListener("resize",()=>{size();seed()},{passive:true});
+ document.addEventListener("visibilitychange",()=>{if(document.hidden&&run){cancelAnimationFrame(raf)}else if(!document.hidden&&run){raf=requestAnimationFrame(loop)}});
+})();
+
+/* ================= INIT ================= */
+$("#yr").textContent=new Date().getFullYear();
+buildGallery();buildMotion();applyI18n();applyFilter();onScroll();
+})();
+</script>
 </body>
 </html>
