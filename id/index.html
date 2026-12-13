@@ -1048,7 +1048,7 @@ function makeFlat(u){const p=pFlat(u);return `<svg viewBox="0 0 800 1000" xmlns=
 const CATS={pv:"cat_pv",bs:"cat_bs",ja:"cat_ja",fh:"cat_fh"};
 const SCENES=[
  {key:"perfume",image:"../assets/samples/perfume-amber.webp",cat:"pv",title:"Aurum — Amber Parfum",brief:{en:"Amber-glass parfum concept with cinematic reflections, warm highlights and a premium editorial finish.",id:"Konsep parfum kaca amber dengan refleksi sinematik, highlight hangat, dan hasil editorial premium."},deliver:{en:["5 final product images","15 s concept film"],id:["5 foto produk final","Film konsep 15 detik"]}},
- {key:"serum",image:"../assets/samples/serum-lumiera.webp",cat:"bs",title:"Lumière — Hydration Serum",brief:{en:"A clean skincare serum concept with cool reflections, water atmosphere and clear product focus.",id:"Konsep serum skincare dengan refleksi dingin, atmosfer air, dan fokus produk yang jelas."},deliver:{en:["5 final product images","Web + social exports"],id:["5 foto produk final","Ekspor web + sosial"]}},
+ {key:"serum",image:"../assets/samples/serum-hero.webp",cat:"bs",title:"Lumière — Hydration Serum",brief:{en:"A clean skincare serum concept with cool reflections, water atmosphere and clear product focus.",id:"Konsep serum skincare dengan refleksi dingin, atmosfer air, dan fokus produk yang jelas."},deliver:{en:["5 final product images","Web + social exports"],id:["5 foto produk final","Ekspor web + sosial"]}},
  {key:"cream",image:"../assets/samples/cream-lumiera.webp",cat:"bs",title:"Velora — Botanical Face Cream",brief:{en:"A botanical cream concept focused on tactile texture, soft highlights and a calm premium mood.",id:"Konsep krim botanical yang menonjolkan tekstur, highlight lembut, dan nuansa premium."},deliver:{en:["5 final product images","Texture detail frames"],id:["5 foto produk final","Frame detail tekstur"]}},
  {key:"ring",image:"../assets/samples/gold-jewelry.webp",cat:"ja",title:"Solstice — Gold Jewellery",brief:{en:"Gold jewellery editorial with warm light, delicate detail and sculptural styling.",id:"Editorial perhiasan emas dengan cahaya hangat, detail halus, dan styling yang kuat."},deliver:{en:["5 final product images","Macro detail frames"],id:["5 foto produk final","Frame detail makro"]}},
  {key:"coffee",image:"../assets/samples/coffee-product.webp",cat:"fh",title:"First Pour — Specialty Coffee",brief:{en:"Specialty coffee product study with rich tones, warm light and a crafted café atmosphere.",id:"Studi produk kopi specialty dengan tone kaya, cahaya hangat, dan atmosfer kafe."},deliver:{en:["5 final product images","15 s concept film"],id:["5 foto produk final","Film konsep 15 detik"]}},
@@ -1147,7 +1147,7 @@ lb.addEventListener("keydown",e=>{
 
 /* ================= TRANSFORM SLIDER ================= */
 $("#heroArt").innerHTML=`<img src="../assets/samples/perfume-amber.webp" alt="Aurum amber parfum concept" fetchpriority="high">`;
-$("#cmpAfter").innerHTML=`<img src="../assets/samples/serum-lumiera.webp" alt="JNR finished skincare product visual">`;
+$("#cmpAfter").innerHTML=`<img src="../assets/samples/serum-hero.webp" alt="JNR finished skincare product visual">`;
 $("#cmpBefore").innerHTML=`<img src="../assets/samples/serum-hero.webp" alt="Original product photograph before finishing">`;
 const cmp=$("#cmp"),grip=$("#grip");let dragging=false;
 function setPos(pct){pct=Math.max(3,Math.min(97,pct));cmp.style.setProperty("--pos",pct+"%");grip.setAttribute("aria-valuenow",Math.round(pct))}
