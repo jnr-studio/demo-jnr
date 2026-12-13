@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="../assets/brand/jnr-logo.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root{--bg:#090909;--panel:#121212;--text:#f5f5f4;--muted:#a1a1aa;--line:#292929;--blue:#70a8ff;--max:1160px}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img,video{display:block;width:100%;height:100%;object-fit:cover}.serif{font-family:'Playfair Display',serif}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
@@ -29,9 +29,39 @@
     @media(max-width:720px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0c0c0c;padding:20px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu-btn{display:block}.hero{padding:76px 0}.portfolio-grid{grid-template-columns:repeat(2,1fr)}.project.wide{grid-column:span 2}.extras-inner{align-items:flex-start;flex-direction:column}}
     @media(max-width:520px){.container{width:min(100% - 30px,var(--max))}.topbar{font-size:9px}.hero h1{font-size:43px}.hero p{font-size:14px}.portfolio-grid{grid-template-columns:1fr}.project.wide{grid-column:auto}.project.wide .project-image{aspect-ratio:1.15}.pricing-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.process-grid{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.footer-contact{text-align:left}.contact-actions .btn{width:100%}.price-card{padding:22px}}
   </style>
+
+  <style id="qwen-inspired-refresh">
+    :root{--bg:#050d1a;--panel:#0b1a2e;--text:#f2f8ff;--muted:#93aac0;--line:rgba(140,200,240,.14);--blue:#5ee5ff;--max:1200px}
+    html{scroll-behavior:smooth}
+    body{background:radial-gradient(ellipse at 85% 4%,rgba(47,139,255,.20),transparent 36%),radial-gradient(ellipse at 5% 65%,rgba(15,212,212,.08),transparent 32%),#050d1a;color:#f2f8ff;font-family:'Manrope',sans-serif}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.28;background-image:linear-gradient(rgba(120,180,230,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(120,180,230,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 0%,black,transparent 75%)}
+    .serif,h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
+    .topbar{background:rgba(7,22,40,.92);color:#bdeeff;border-bottom:1px solid rgba(94,229,255,.18);letter-spacing:.12em}
+    .topbar a{color:#5ee5ff}
+    header{background:rgba(5,13,26,.82);border-bottom:1px solid rgba(140,200,240,.12)}
+    .brand img{filter:drop-shadow(0 0 15px rgba(94,229,255,.32))}
+    .brand span span{color:#5ee5ff}
+    .navlinks{color:#b7cbe0}.navlinks a:hover{color:#5ee5ff}.nav-cta{border-color:rgba(94,229,255,.35);border-radius:10px;background:rgba(94,229,255,.05)}
+    .hero{position:relative;isolation:isolate;overflow:hidden;padding:125px 0 105px;background:linear-gradient(90deg,rgba(5,13,26,.98) 0%,rgba(5,13,26,.92) 48%,rgba(5,13,26,.45) 100%),url('../assets/samples/serum-hero.webp') no-repeat 88% center/auto 92%,radial-gradient(ellipse at 80% 20%,rgba(47,139,255,.2),transparent 42%),#050d1a}
+    .hero .container{position:relative;z-index:1}.hero h1{font-size:clamp(44px,6.5vw,78px);letter-spacing:-.045em;max-width:800px}.hero h1 em{color:#5ee5ff}.hero p{color:#b2c7da;max-width:620px;font-size:16px}.eyebrow{color:#5ee5ff;letter-spacing:.2em}.hero-note{color:#829bb2}
+    .btn{border-radius:11px;letter-spacing:.04em}.btn-primary{background:linear-gradient(115deg,#5ee5ff,#2f8bff);color:#04101f;box-shadow:0 10px 30px rgba(47,139,255,.25)}.btn-primary:hover{background:linear-gradient(115deg,#8ceeff,#5ca7ff);color:#04101f}.btn-outline{border:1px solid rgba(94,229,255,.35);background:rgba(94,229,255,.04);color:#eaf8ff}.btn-outline:hover{border-color:#5ee5ff;color:#5ee5ff}
+    .trustline{border-color:rgba(140,200,240,.14);background:rgba(9,20,38,.48);color:#93aac0}
+    section{scroll-margin-top:88px}.section-head h2{letter-spacing:-.035em}.section-head p{color:#93aac0}
+    .project,.step{background:linear-gradient(160deg,rgba(14,33,56,.82),rgba(8,20,38,.78));border:1px solid rgba(140,200,240,.14);border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+    .project:hover{border-color:rgba(94,229,255,.42);transform:translateY(-4px);transition:.3s}.project-image{background:#0b1a2e}.project h3,.video-caption h3{font-family:'Space Grotesk',sans-serif}.project p{color:#9ab0c5}.tag{background:rgba(94,229,255,.09);color:#8cecff;border:1px solid rgba(94,229,255,.16);border-radius:100px}
+    .video-frame{border-radius:13px;overflow:hidden}.video-project{background:linear-gradient(160deg,rgba(14,33,56,.82),rgba(8,20,38,.78));border:1px solid rgba(140,200,240,.14);border-radius:16px;padding:12px}.video-caption{padding:16px 5px 5px}
+    .offer{background:radial-gradient(ellipse at 50% 0%,rgba(47,139,255,.11),transparent 58%),rgba(8,20,38,.68);border-color:rgba(140,200,240,.14)}
+    .price-card{background:linear-gradient(165deg,rgba(16,37,63,.82),rgba(8,18,33,.82));border:1px solid rgba(140,200,240,.16);border-radius:18px;box-shadow:0 18px 45px rgba(0,0,0,.18)}
+    .price-card.featured{border:1px solid #5ee5ff;box-shadow:0 0 55px rgba(94,229,255,.12)}.card-kicker,.market-label{color:#5ee5ff}.price{font-family:'Space Grotesk',sans-serif;color:#f2f8ff}.price-row{border-color:rgba(140,200,240,.16)}.price-card li{border-color:rgba(140,200,240,.1);color:#c3d6e8}.price-card li:before{color:#5ee5ff}.promo-note{color:#8cecff}.promo-strip{border:1px solid rgba(94,229,255,.2);background:rgba(94,229,255,.05);border-radius:12px;color:#c9e9f6}.fineprint{color:#829bb2}
+    .extras{background:rgba(8,20,38,.5)}.extras h3{font-family:'Space Grotesk',sans-serif}.extra-tags span{border-color:rgba(140,200,240,.18);border-radius:9px;background:rgba(94,229,255,.035);color:#c3d6e8}
+    .step{border-radius:15px}.step .num{color:#5ee5ff}.step h3{font-family:'Space Grotesk',sans-serif;color:#f2f8ff}.step p{color:#9ab0c5}
+    .contact{background:radial-gradient(ellipse at 50% 0%,rgba(47,139,255,.18),transparent 65%),rgba(8,18,33,.85);border-color:rgba(94,229,255,.2)}.contact h2{font-family:'Space Grotesk',sans-serif}.contact p,.contact-detail{color:#a8bfd3}.contact-detail a{color:#8cecff}
+    footer{background:rgba(5,11,20,.82);border-color:rgba(140,200,240,.14)}.legal{border-color:rgba(140,200,240,.12);color:#718ba2}
+    @media(max-width:720px){.hero{padding:90px 0 78px;background:linear-gradient(90deg,rgba(5,13,26,.96),rgba(5,13,26,.84)),url('../assets/samples/serum-hero.webp') no-repeat 75% center/cover,#050d1a}.hero h1{font-size:clamp(40px,12vw,56px)}}
+  </style>
 </head>
 <body>
-  <div class="topbar">PENAWARAN KLIEN BARU · FOTO PRODUK MULAI DARI <strong>RP500.000</strong> · <a href="#pricing">LIHAT PAKET</a></div>
+  <div class="topbar">JNR STUDIO · PRODUKSI VISUAL PRODUK REMOTE · <a href="#pricing">LIHAT PAKET</a></div>
   <header><div class="container nav">
     <a class="brand" href="#home" aria-label="JNR Studio home"><img src="../assets/brand/jnr-logo.webp" alt="JNR monogram"><span>JNR<span>.</span> STUDIO</span></a>
     <nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#work">Portofolio></a><a href="#digital-demo">Demo Website></a><a href="#pricing">Harga></a><a href="#process">Proses></a><a href="#contact">Kontak></a></nav>
@@ -48,7 +78,7 @@
         <article class="project"><div class="project-image"><img src="../assets/samples/gold-jewelry.webp" alt="Gold jewelry visual concept" loading="lazy"></div><h3>Golden Form</h3><p>Perhiasan · Visual Campaign Premium></p><span class="tag">AI-assisted concept</span></article>
         <article class="project wide"><div class="project-image"><img src="../assets/samples/food-hospitality.webp" alt="Food and hospitality product visual concept" loading="lazy"></div><h3>Food & Hospitality</h3><p>Food, Beverage & Hospitality · Visual Menu dan Campaign></p><span class="tag">AI-assisted concept</span></article>
       </div>
-      <article class="project video-project"><div class="video-frame"><video controls preload="metadata" poster="assets/samples/serum-hero.webp"><source src="../05_Video/Serum_Product_Video_10s.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="video-caption"><h3>Serum Product Film</h3><p>Konsep video produk pendek · Berbantuan AI></p></div></article>
+      <article class="project video-project"><div class="video-frame"><video controls preload="metadata" poster="../assets/samples/serum-hero.webp"><source src="../05_Video/Serum_Product_Video_10s.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="video-caption"><h3>Serum Product Film</h3><p>Konsep video produk pendek · Berbantuan AI></p></div></article>
       <p class="hero-note" style="text-align:center">Seluruh karya merupakan demonstrasi konsep. Brand fiktif tidak berafiliasi dengan perusahaan nyata.></p>
     </div></section>
     <section id="digital-demo"><div class="container"><div class="section-head"><div class="eyebrow">Contoh pengalaman digital></div><h2 class="serif">Contoh layanan di luar visual produk.></h2><p>Lihat demo website brand kopi fiktif ini sebagai contoh pekerjaan landing page dan desain web JNR.></p></div>
