@@ -79,7 +79,7 @@ main,footer,header{position:relative;z-index:2}
 .nav.scrolled{background:rgba(5,12,22,.82);backdrop-filter:blur(16px);border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:11px}
-.brand svg{width:42px;height:42px}
+.brand svg,.brand img{width:42px;height:42px;object-fit:contain;flex:none}
 .brand b{font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.16em}
 .brand small{display:block;font-size:8.5px;letter-spacing:.34em;color:var(--cyan);font-weight:600;margin-top:1px}
 .navlinks{display:flex;gap:4px;align-items:center}
@@ -435,7 +435,7 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="JNR Studio — home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0a1c30" stroke="#1c4f74" stroke-width="1.5"/><circle cx="32" cy="32" r="21" fill="none" stroke="#5de4ff" stroke-width="3.4"/><path d="M32 11 L43 32 L32 32Z" fill="#5de4ff"/><path d="M50 22 L39 43 L33 33Z" fill="#2f7bff"/><path d="M50 42 L26 42 L32 32Z" fill="#f5c26b"/><path d="M32 53 L21 32 L32 32Z" fill="#5de4ff"/><path d="M14 42 L25 21 L31 31Z" fill="#2f7bff"/><path d="M14 22 L38 22 L32 32Z" fill="#f5c26b"/><circle cx="32" cy="32" r="4.5" fill="#eef7ff"/></svg>
+      <img src="../assets/brand/jnr-logo.webp" alt="JNR Studio logo" width="42" height="42">
       <span><b>JNR</b><small>STUDIO</small></span>
     </a>
     <nav class="navlinks" aria-label="Primary">
