@@ -1212,7 +1212,7 @@ function renderMotionCaptions(){MOTION.forEach((m,i)=>{const h=$(`[data-mo="${i}
 
 /* ================= PRICING ================= */
 const check='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg>';
-function priceOf(p){return p.id}
+function priceOf(p){return p.idr}
 function renderPackages(){
  $("#pkgGrid").innerHTML=PKGS.map((p,i)=>{const pr=priceOf(p);return `
  <article class="pkg rv ${p.feat?"feat":""}" style="--d:${i*.08}s">
