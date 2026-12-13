@@ -423,7 +423,8 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
   .rv,[data-stag]{opacity:1;transform:none}
   .mq-track{animation:none;flex-wrap:wrap;width:auto}
 }
-.hero-photo{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;border-radius:8px}.vwrap img{border-radius:8px}\n</style>
+.hero-photo{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;border-radius:8px}.vwrap img{border-radius:8px}\n.market-fixed{display:inline-flex;align-items:center;border:1px solid rgba(93,228,255,.28);background:rgba(93,228,255,.07);color:var(--cyan);padding:8px 14px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.market-row{justify-content:space-between;gap:16px}
+</style>
 </head>
 <body>
 <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -626,13 +627,11 @@ footer{border-top:1px solid var(--line);background:rgba(4,10,18,.7);padding:54px
       <p class="lead" data-i18n="pc_lead">Introductory launch pricing for Indonesia and international clients. Final quotes are confirmed after reviewing your product, source materials, complexity and intended usage.</p>
     </div>
     <div class="market-row rv">
-      <div class="market" role="group" aria-label="Market and currency">
-        <button id="mktId" class="act" type="button"><i></i><span data-i18n="mkt_id">Indonesia · IDR</span></button>
-        <button id="mktIntl" type="button"><i></i><span data-i18n="mkt_intl">International · USD</span></button>
-      </div>
+      <div class="market-fixed">INDONESIA · IDR</div>
+      
       <span class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/></svg><span data-i18n="pc_pay">50% deposit to book · balance before clean-file delivery</span></span>
     </div>
-    <div class="pkg-grid" id="pkgGrid"></div>
+    <div class="pkg-grid" id="pkgGrid"><article class="pkg rv " style="--d:0s"><span class="tag">01 · STILL</span><h3>Product Photography</h3><p class="desc">Foto produk premium untuk e-commerce, website, dan media sosial.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp500.000</span><span class="per">per project</span></div><ul><li>5 gambar produk final</li><li>1 produk / SKU</li><li>Hingga 2 ronde revisi</li><li>5–7 hari kerja</li></ul><a class="btn ghost" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Product%20Photography%20package%20(Rp500.000)." target="_blank" rel="noopener">Request this package ↗</a></article><article class="pkg rv " style="--d:0.08s"><span class="tag">02 · MOTION</span><h3>Cinematic Product Video</h3><p class="desc">Film produk sinematik pendek, lengkap dengan editing dan sound design.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp1.500.000</span><span class="per">per project</span></div><ul><li>1 film produk hingga 15 detik</li><li>3–5 scene visual</li><li>Hingga 2 ronde revisi</li><li>7–10 hari kerja</li></ul><a class="btn ghost" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Cinematic%20Product%20Video%20package%20(Rp1.500.000)." target="_blank" rel="noopener">Request this package ↗</a></article><article class="pkg rv feat" style="--d:0.16s"><span class="tag">03 · COMPLETE</span><span class="ribbon">★ BEST VALUE</span><h3>Photo + Video Bundle</h3><p class="desc">Paket foto dan video produk dalam satu arah visual.</p><span class="promo">LAUNCH OFFER</span><div class="price"><span class="now">Rp1.800.000</span><span class="per">per project</span></div><ul><li>5 gambar produk final</li><li>1 film produk hingga 15 detik</li><li>Hingga 2 ronde revisi</li><li>10–14 hari kerja</li></ul><a class="btn gold" href="https://wa.me/6285700585687?text=Hello%20JNR%20Studio%2C%20I'm%20interested%20in%20the%20Photo%20%2B%20Video%20Bundle%20package%20(Rp1.800.000)." target="_blank" rel="noopener">Request this package ↗</a></article></div>
     <p class="price-disc rv" data-i18n="pc_disc">Launch offer prices are introductory rates for standard product briefs. Crossed-out prices are the regular rates applicable after the launch offer. Prices are shown in IDR for Indonesia and USD for international projects. Additional SKUs, complex packaging reconstruction, advanced compositing, extra formats, rush delivery, extensive revisions or expanded usage requirements may require a separate quote. Applicable taxes and third-party costs, if any, are quoted separately.</p>
   </div>
 </section>
@@ -1213,7 +1212,7 @@ function renderMotionCaptions(){MOTION.forEach((m,i)=>{const h=$(`[data-mo="${i}
 
 /* ================= PRICING ================= */
 const check='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg>';
-function priceOf(p){return p[state.market]}
+function priceOf(p){return p.id}
 function renderPackages(){
  $("#pkgGrid").innerHTML=PKGS.map((p,i)=>{const pr=priceOf(p);return `
  <article class="pkg rv ${p.feat?"feat":""}" style="--d:${i*.08}s">
@@ -1231,11 +1230,11 @@ function renderPackages(){
    const p=PKGS.find(x=>x.id===a.dataset.pkgCta);const pr=priceOf(p);
    a.href=WA+"?text="+encodeURIComponent(I18N[state.lang].wa_pkg(t(p.t),pr.now));
  });
- $("#mktId").classList.toggle("act",state.market==="id");
- $("#mktIntl").classList.toggle("act",state.market==="intl");
+ 
+ 
 }
-$("#mktId").addEventListener("click",()=>{state.market="id";store.set("jnr-market","id");renderPackages();updateBrief()});
-$("#mktIntl").addEventListener("click",()=>{state.market="intl";store.set("jnr-market","intl");renderPackages();updateBrief()});
+
+
 
 /* ================= FAQ ================= */
 function renderFaq(){
